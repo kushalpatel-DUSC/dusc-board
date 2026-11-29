@@ -545,7 +545,7 @@
   ],
   "createdAt": "2026-11-18T01:25:01.445Z",
   "doneAt": null,
-  "due": "2026-11-27",
+  "due": "2026-11-29",
   "id": "c-mwlfvkau-mmhwk",
   "later": false,
   "note": null,
@@ -557,12 +557,14 @@
   "raised": "2026-11-18",
   "source": "Added by hand",
   "sourceUrl": null,
-  "status": "todo",
+  "status": "doing",
   "title": "Reach out to Media Group to sort out Winter Registrations",
-  "updatedAt": "2026-11-27T21:18:11.266Z",
+  "updatedAt": "2026-11-29T02:53:53.682Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null
+  "waitingSince": null,
+  "time": null,
+  "mins": null
  },
  "c-mwlgl014-ihksl": {
   "area": null,
