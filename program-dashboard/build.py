@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the password-protected copy of the DUSC Weekly Program Dashboard for GitHub Pages.
+"""Build the password-protected copy of the DUSC Finance Dashboard for GitHub Pages.
 
   First time (sets the admin password, writes index.html and vault.json):
       DASH_ADMIN_PASSWORD='...' python3 -I build.py init PAGE_HTML DATA_DIR OUT_DIR "Nov 29, 2026" D3_MIN_JS
@@ -66,7 +66,7 @@ def check_sealed(text, data, extra=''):
 # The dashboard's script expects the dashboard runtime. This small stand-in gives it the same calls over the data sealed with it.
 SHIM = r'''
 const dash = (() => {
-  const DATA = __DATA__, calcs = {}, made = {}, draws = [], before = [];
+  const DATA = __DATA__, calcs = {}, made = {}, draws = [], before = [], picks = {};
   const one = ([name, fn]) => document.querySelectorAll('[data-draw="' + name + '"]').forEach((el) => { if (el.closest('[hidden]')) return; try { fn(el); } catch (e) { console.error('draw ' + name, e); } });
   return {
     colors: ['#FA6B0D', '#2F6FD0', '#3DDC97', '#9FB0CC'],
@@ -84,7 +84,7 @@ const dash = (() => {
     draw(name, fn) { if (fn === undefined) { draws.filter((d) => d[0] === name).forEach(one); return; } draws.push([name, typeof fn === 'function' ? fn : fn.update]); },
     onData(fn) { before.push(fn); },
     setLink(id) { try { history.replaceState(null, '', '#' + id); } catch (e) { /* no history here */ } },
-    params() { return {}; }, setParams() {}, resetParams() {},
+    params() { return picks; }, setParams(o) { Object.assign(picks, o || {}); setTimeout(() => this.run(), 0); }, resetParams() { Object.keys(picks).forEach((k) => { delete picks[k]; }); setTimeout(() => this.run(), 0); },
     run() { before.forEach((f) => { try { f(); } catch (e) { console.error(e); } }); draws.forEach(one); },
   };
 })();
@@ -113,7 +113,7 @@ SHELL = r'''<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
-<title>DUSC Program Dashboard</title>
+<title>DUSC Finance Dashboard</title>
 <link rel="icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -157,7 +157,7 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
 <body>
 <main class="gate" id="gate">
   <div class="gate-card">
-    <div class="gate-band"><p>Downtown United Soccer Club</p><h1>Weekly Program Dashboard</h1></div>
+    <div class="gate-band"><p>Downtown United Soccer Club</p><h1>DUSC Finance Dashboard</h1></div>
     <div class="gate-body">
       <p>This page is private. Enter the password to open it.</p>
       <form id="gate-form">
@@ -328,17 +328,17 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
   el('board-save').addEventListener('click', () => {
     const pw = el('board-pw').value.trim();
     if (pw.length < 12) { say('board-msg', 'Use at least 12 characters.', 'bad'); return; }
-    act(el('board-save'), 'Save board password', 'Saving', 'board-msg', {board: pw}, 'Program dashboard: set the board password', 'Saved. Give the board this password. It can take a few minutes to start working, and the old one stops.');
+    act(el('board-save'), 'Save board password', 'Saving', 'board-msg', {board: pw}, 'Finance dashboard: set the board password', 'Saved. Give the board this password. It can take a few minutes to start working, and the old one stops.');
   });
   el('board-off').addEventListener('click', () => {
     const b = el('board-off');
     if (!b.dataset.sure) { b.dataset.sure = '1'; b.textContent = 'Press again to turn it off'; return; }
-    act(b, 'Turn off board access', 'Saving', 'board-msg', {board: null}, 'Program dashboard: turn off board access', 'Board access is off. Only the admin password opens this page now.');
+    act(b, 'Turn off board access', 'Saving', 'board-msg', {board: null}, 'Finance dashboard: turn off board access', 'Board access is off. Only the admin password opens this page now.');
   });
   el('admin-save').addEventListener('click', () => {
     const pw = el('admin-pw').value.trim();
     if (pw.length < 16) { say('admin-msg', 'Use at least 16 characters.', 'bad'); return; }
-    act(el('admin-save'), 'Save admin password', 'Saving', 'admin-msg', {admin: pw}, 'Program dashboard: change the admin password', 'Saved. Use the new admin password from now on.');
+    act(el('admin-save'), 'Save admin password', 'Saving', 'admin-msg', {admin: pw}, 'Finance dashboard: change the admin password', 'Saved. Use the new admin password from now on.');
   });
   el('token-save').addEventListener('click', () => { const t = el('token').value.trim(); if (!t) return; try { localStorage.setItem(CFG.tokenKey, t); } catch (e) { /* cannot keep it */ } el('token').value = ''; status(); });
   el('gate-form').addEventListener('submit', async (ev) => {

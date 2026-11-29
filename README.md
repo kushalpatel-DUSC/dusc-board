@@ -19,9 +19,9 @@ GitHub, so anyone with the link sees the current board with no sign-in. A device
 token (Contents: read and write on this repo) to make changes; it is pasted once into the board's
 "Connect to edit" box and kept in that browser.
 
-## Program dashboard (password protected)
+## Finance dashboard (password protected)
 
-`program-dashboard/` is a snapshot of the DUSC Weekly Program Dashboard (Overview, Academy / D League, Rec and Classes
+`program-dashboard/` is a snapshot of the DUSC Finance Dashboard (Overview, Academy / D League, Rec and Classes
 registrations). It holds counts and totals only, no player or family names.
 
 - `index.html` is the page shell: the sign-in, the admin panel and the d3 charting library. It holds no dashboard content.
