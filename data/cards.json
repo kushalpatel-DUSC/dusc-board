@@ -2724,7 +2724,7 @@
    "academy"
   ],
   "createdAt": "2026-11-21T13:06:58Z",
-  "doneAt": null,
+  "doneAt": "2026-11-29T02:24:45.061Z",
   "due": "2026-11-27",
   "id": "roster-file-link-andy",
   "later": false,
@@ -2738,9 +2738,9 @@
   "source": "Email: Board Finances Report",
   "sourceKind": "email",
   "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-a:r2957386278553151711",
-  "status": "todo",
+  "status": "done",
   "title": "Send Andy the link to the current Academy/D League roster file that Alex and Jason work from (the one Simon keeps up to date)",
-  "updatedAt": "2026-11-27T21:17:48.024Z",
+  "updatedAt": "2026-11-29T02:24:45.061Z",
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
