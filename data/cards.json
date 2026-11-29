@@ -41,6 +41,32 @@
   "updatedAt": "2026-11-04T23:45:00Z",
   "userEdited": false
  },
+ "academy-dleague-receivables-paul": {
+  "cats": [
+   "finance",
+   "academy"
+  ],
+  "createdAt": "2026-11-29T23:05:34Z",
+  "doneAt": null,
+  "due": null,
+  "id": "academy-dleague-receivables-paul",
+  "note": "Paul adds it to the collections through Nov 13 in KP's spreadsheet to forecast the full year; he also needs Leanne's latest GA Winter Showcase estimates.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Reporting to Andy, Paul and the Board",
+  "raised": "2026-11-29",
+  "source": "Email: Forecast worksheet",
+  "sourceKind": "email",
+  "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1883233885292295268",
+  "status": "todo",
+  "title": "Send Paul the total Academy and D-League receivables, including the remaining January 1 payment, for his forecast worksheet",
+  "updatedAt": "2026-11-29T23:05:34Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "academy-roster-gaps-jason-alex": {
   "area": "Programs",
   "cats": [
@@ -550,6 +576,7 @@
   "due": "2026-11-29",
   "id": "c-mwlfvkau-mmhwk",
   "later": false,
+  "mins": null,
   "note": null,
   "owner": "KP",
   "pinned": false,
@@ -560,13 +587,12 @@
   "source": "Added by hand",
   "sourceUrl": null,
   "status": "doing",
+  "time": null,
   "title": "Reach out to Media Group to sort out Winter Registrations",
   "updatedAt": "2026-11-29T02:53:53.682Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "time": null,
-  "mins": null
+  "waitingSince": null
  },
  "c-mwlgl014-ihksl": {
   "area": null,
@@ -1002,6 +1028,7 @@
   "doneAt": null,
   "due": "2026-12-03",
   "id": "community-planning-meeting-prep",
+  "mins": null,
   "note": "Topics: classes, Rec schedules, facilities, prices, curriculum, coach list and experience, school programs, spring and summer camps, media needs through summer 2027, a plan for NEST.",
   "owner": "KP",
   "pinned": false,
@@ -1012,13 +1039,12 @@
   "source": "Ops Weekly Call — Nov 24 (Gemini)",
   "sourceUrl": "https://docs.google.com/document/d/13IW3tMS0oKvPntPj8vXqA5-p6_dI7hKrfCJv25YLxQE/edit?usp=drivesdk&ouid=114282482648379906347",
   "status": "doing",
+  "time": null,
   "title": "Email the community programming group what to bring to the Dec 15 planning meeting",
   "updatedAt": "2026-11-29T02:57:01.340Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "time": null,
-  "mins": null
+  "waitingSince": null
  },
  "confirm-registrant-counts": {
   "area": "Finance",
@@ -1267,6 +1293,7 @@
   "doneAt": null,
   "due": "2026-11-27",
   "id": "finance-role-requirements",
+  "mins": null,
   "note": "Two weeks agreed on 11/13 to define the role and gather candidates.",
   "owner": "KP",
   "pinned": false,
@@ -1277,14 +1304,13 @@
   "source": "Weekly Finance Call — Nov 13 (Gemini)",
   "sourceUrl": "https://docs.google.com/document/d/1LufAlqvH9ALsiVAL8v2PAq1XkKuX1Lb9GfKIAXfVk3I/edit?usp=drivesdk&ouid=114282482648379906347",
   "status": "doing",
+  "time": null,
   "title": "Write the job requirements for the finance role by 11/27, ahead of December interviews for a January start",
   "triage": null,
   "updatedAt": "2026-11-29T02:56:00.849Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "time": null,
-  "mins": null
+  "waitingSince": null
  },
  "finance-staffing": {
   "area": "People",
@@ -1535,6 +1561,7 @@
   "due": "2026-11-29",
   "id": "immaculate-conception-winter-bookings",
   "later": false,
+  "mins": null,
   "note": "Ballroom: Girls U14 on Thursday nights and Girls U11 on Friday nights; Girls U9 and U10 Blue on Mondays and Wednesdays 5:00–6:30.",
   "owner": "KP",
   "pinned": false,
@@ -1545,13 +1572,12 @@
   "source": "Futsal Spaces — Nov 20 (Gemini)",
   "sourceUrl": "https://docs.google.com/document/d/1cCHfE4-6xwNe9LCiBz5G8K-B_hyQ2ve_OxOmSSwkiYE/edit?usp=drivesdk&ouid=114282482648379906347",
   "status": "todo",
+  "time": null,
   "title": "Secure the gym and ballroom at Immaculate Conception for the winter training sessions",
   "updatedAt": "2026-11-29T02:33:58.540Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "time": null,
-  "mins": null
+  "waitingSince": null
  },
  "indoor-space-budget-total": {
   "area": "Finance",
@@ -1882,6 +1908,7 @@
   "doneAt": null,
   "due": null,
   "id": "manhattan-univ-tom-meeting",
+  "mins": null,
   "note": "Turf renovation is delayed; a meeting was expected the week of 11/16.",
   "owner": "KP",
   "pinned": false,
@@ -1892,14 +1919,13 @@
   "source": "Ops Weekly Call — Nov 11 (Gemini)",
   "sourceUrl": "https://docs.google.com/document/d/1Yjp_F2bd1aySYpm3dHyOSGrfMQICEq2B4TgSV6hj_Kc/edit?usp=drivesdk&ouid=114282482648379906347",
   "status": "doing",
+  "time": null,
   "title": "Meet Tom about Manhattan University field access for spring and propose paying to secure more time",
   "triage": null,
   "updatedAt": "2026-11-29T02:58:52.427Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "time": null,
-  "mins": null
+  "waitingSince": null
  },
  "media-day-email": {
   "area": "Media Day",
@@ -2076,21 +2102,21 @@
   "id": "nest-call",
   "later": true,
   "laterAt": "2026-11-27T03:32:02.062Z",
+  "mins": null,
   "note": null,
   "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
   "priority": null,
   "project": "Partnerships",
   "raised": "2026-11-04",
   "source": "DUSC Ops Meeting",
   "sourceUrl": "https://docs.google.com/document/d/1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg/edit",
   "status": "doing",
+  "time": null,
   "title": "Follow Up on NEST - What do we want?",
   "updatedAt": "2026-11-29T02:59:22.272Z",
   "userEdited": true,
-  "time": null,
-  "mins": null,
-  "pinned": false,
-  "pinnedAt": null,
   "waitingOn": null,
   "waitingSince": null
  },
@@ -2179,6 +2205,7 @@
   "doneAt": null,
   "due": null,
   "id": "open-enrollment-staff-notice",
+  "mins": null,
   "note": "Paul asked you, Nirmala and Kristen to step in because he does not trust Paychex to communicate it; first confirm with Paychex that enrollment is open and when it closes.",
   "owner": "KP",
   "pinned": false,
@@ -2190,13 +2217,12 @@
   "sourceKind": "email",
   "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1882872615319111783",
   "status": "doing",
+  "time": null,
   "title": "With Nirmala and Kristen, tell the full-time staff that medical open enrollment has started, where to find the plan information and how to sign up",
   "updatedAt": "2026-11-29T02:56:24.523Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "time": null,
-  "mins": null
+  "waitingSince": null
  },
  "oumou-saturday-plan": {
   "area": "Programs",
@@ -2276,6 +2302,7 @@
   "doneAt": null,
   "due": "2027-01-05",
   "id": "per-diem-reimbursement-procedures",
+  "mins": null,
   "note": "Reviews found travel meal and transport claims above policy limits.",
   "owner": "KP",
   "pinned": false,
@@ -2286,14 +2313,13 @@
   "source": "Weekly Finance Call Andy+Paul — Nov 20 (Gemini)",
   "sourceUrl": "https://docs.google.com/document/d/1RKWNOsV9DTHMCvXY2pgoVWp8VBQi8r--2_E_cIp1PJk/edit?usp=drivesdk&ouid=114282482648379906347",
   "status": "todo",
+  "time": null,
   "title": "Meet Kyle to write new per diem reimbursement procedures before the spring season",
   "triage": null,
   "updatedAt": "2026-11-29T02:59:38.844Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "time": null,
-  "mins": null
+  "waitingSince": null
  },
  "playbook-immaculate-conception-proposal": {
   "area": "Facilities",
@@ -2674,6 +2700,7 @@
   "due": "2026-12-05",
   "id": "reimbursement-policies-system",
   "later": false,
+  "mins": null,
   "note": "From your own 'Things I need to fix' list.",
   "owner": "KP",
   "pinned": false,
@@ -2684,14 +2711,13 @@
   "source": "Things I need to fix (scratch list)",
   "sourceUrl": "https://docs.google.com/document/d/1VlIlCwpd-FOGIniNGhS1irdUhji22mTBQNbYWzsAd2I/edit?usp=drivesdk&ouid=114282482648379906347",
   "status": "todo",
+  "time": null,
   "title": "Fix the reimbursement policies and the system for handling reimbursements",
   "triage": null,
   "updatedAt": "2026-11-29T02:48:26.745Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "time": null,
-  "mins": null
+  "waitingSince": null
  },
  "reporting-workflow-automation": {
   "area": "Systems",
@@ -3164,6 +3190,7 @@
   "due": "2026-11-27",
   "id": "winter-registration-process-email",
   "later": false,
+  "mins": null,
   "note": null,
   "owner": "KP",
   "pinned": false,
@@ -3174,13 +3201,12 @@
   "source": "Ops Weekly Call — Nov 11 (Gemini)",
   "sourceUrl": "https://docs.google.com/document/d/1Yjp_F2bd1aySYpm3dHyOSGrfMQICEq2B4TgSV6hj_Kc/edit?usp=drivesdk&ouid=114282482648379906347",
   "status": "doing",
+  "time": null,
   "title": "Send one organized email setting out the winter registration process and the Constant Contact setup",
   "triage": null,
   "updatedAt": "2026-11-29T02:55:34.962Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "time": null,
-  "mins": null
+  "waitingSince": null
  }
 }
