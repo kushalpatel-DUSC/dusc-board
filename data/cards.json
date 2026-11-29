@@ -921,7 +921,7 @@
    "staff"
   ],
   "createdAt": "2026-11-04T23:45:00Z",
-  "doneAt": null,
+  "doneAt": "2026-11-29T02:59:46.118Z",
   "due": null,
   "id": "coach-assignments-review",
   "note": null,
@@ -931,10 +931,12 @@
   "raised": "2026-10-08",
   "source": "Field + Budget (Gemini, Oct 8)",
   "sourceUrl": "https://docs.google.com/document/d/1sjYKOn_PG3XNR0byWJGZt7nwZJLQ_05BssFMckikMcs/edit",
-  "status": "todo",
+  "status": "done",
   "title": "Review coach assignments across all teams — does staffing allow more flexible scheduling?",
-  "updatedAt": "2026-11-04T23:45:00Z",
-  "userEdited": false
+  "updatedAt": "2026-11-29T02:59:46.118Z",
+  "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
  },
  "coach-director-pay-guidelines": {
   "area": "Finance",
