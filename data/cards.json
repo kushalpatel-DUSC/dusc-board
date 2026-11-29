@@ -1554,7 +1554,6 @@
  "indoor-space-budget-total": {
   "area": "Finance",
   "cats": [
-   "finance",
    "fields"
   ],
   "createdAt": "2026-11-24T19:07:18Z",
@@ -1573,7 +1572,7 @@
   "sourceUrl": "https://docs.google.com/document/d/13IW3tMS0oKvPntPj8vXqA5-p6_dI7hKrfCJv25YLxQE/edit?usp=drivesdk&ouid=114282482648379906347",
   "status": "todo",
   "title": "Put together the full winter indoor space budget over the break: every contract, hours and cost",
-  "updatedAt": "2026-11-27T21:18:12.588Z",
+  "updatedAt": "2026-11-29T03:00:22.555Z",
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
