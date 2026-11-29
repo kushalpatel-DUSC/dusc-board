@@ -60,25 +60,25 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-11-29T10:50:23Z",
+  "at": "2026-11-29T16:48:37Z",
   "date": "2026-11-29",
   "items": [
    {
-    "cardId": "finance-role-requirements",
-    "mins": 60,
-    "start": "09:00",
-    "why": "Overdue; on Monday's agenda with Kyle"
-   },
-   {
     "cardId": "open-enrollment-staff-notice",
     "mins": 30,
-    "start": "10:15",
+    "start": "12:15",
     "why": "Urgent: before Monday's 3:00 plan review"
+   },
+   {
+    "cardId": "finance-role-requirements",
+    "mins": 60,
+    "start": "13:15",
+    "why": "Overdue; on Monday's agenda with Kyle"
    },
    {
     "cardId": "travel-spending-guidelines-kyle",
     "mins": 45,
-    "start": "11:00",
+    "start": "15:00",
     "why": "Draft before Monday's 2:00 with Kyle"
    }
   ],
@@ -134,7 +134,7 @@
     "why": "Bring a draft to Friday's finance call"
    }
   ],
-  "summary": "Sunday is light: finish what Monday's calls need, the finance role requirements, the open enrollment notice and the travel guidelines for Kyle. The other overdue to-dos are spread across the week."
+  "summary": "Sunday afternoon is clear: finish what Monday's calls need, the open enrollment notice, the finance role requirements and the travel guidelines for Kyle. The other overdue to-dos are spread across the week."
  },
  "inbox": {
   "added": 0,
@@ -355,7 +355,7 @@
    }
   ],
   "headline": "Monday still turns on the 1:00 audit draft review, then Kyle at 2:00 and the all-staff health plan review at 3:00. The 1:30 Finance Weekly is off the calendar.",
-  "lastRun": "2026-11-29T10:50:23Z",
+  "lastRun": "2026-11-29T16:48:37Z",
   "lastRunStatus": "ok",
   "meetingsRefreshed": 14,
   "notesScanned": 48,
