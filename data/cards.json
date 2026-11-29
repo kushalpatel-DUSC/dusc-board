@@ -1355,7 +1355,7 @@
    "finance"
   ],
   "createdAt": "2026-11-25T15:07:07Z",
-  "doneAt": null,
+  "doneAt": "2026-11-29T02:56:04.275Z",
   "due": "2026-11-30",
   "id": "financials-tie-to-audit-draft",
   "note": "Andy asked Nirmala, Paul and you jointly; he wants it in the format of the May YTD package and the October Board estimates he attached.",
@@ -1368,10 +1368,10 @@
   "source": "Email: FY 2025/2026 Audit Draft Review",
   "sourceKind": "email",
   "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1882673921773155424",
-  "status": "todo",
+  "status": "done",
   "title": "Get Andy a complete set of financials that ties to the audit draft's Net Operating Income (about $148k) before Monday's auditor call",
-  "updatedAt": "2026-11-25T15:07:07Z",
-  "userEdited": false,
+  "updatedAt": "2026-11-29T02:56:04.275Z",
+  "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
  },
