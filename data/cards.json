@@ -1624,33 +1624,6 @@
   "waitingOn": null,
   "waitingSince": null
  },
- "jetblue-showcase-reimbursements": {
-  "area": "Finance",
-  "cats": [
-   "finance",
-   "academy"
-  ],
-  "createdAt": "2026-11-16T20:49:32Z",
-  "doneAt": null,
-  "due": null,
-  "id": "jetblue-showcase-reimbursements",
-  "note": "December showcase flights to California and Arizona; MLS Next and GA showcase invoices total about $132,000.",
-  "owner": "KP",
-  "pinned": false,
-  "pinnedAt": null,
-  "priority": null,
-  "project": "Audit and year-end",
-  "raised": "2026-11-16",
-  "source": "Finance Weekly — Nov 16 (Gemini)",
-  "sourceUrl": "https://docs.google.com/document/d/1ju38U_RTmGeF7iYstWewu06YqKgfp9TAPxdC_JvVHKg/edit?usp=drivesdk&ouid=114282482648379906347",
-  "status": "todo",
-  "title": "Add the JetBlue showcase flight costs (about $40,000, to be reimbursed) to the financial records",
-  "triage": null,
-  "updatedAt": "2026-11-18T01:27:02.458Z",
-  "userEdited": true,
-  "waitingOn": null,
-  "waitingSince": null
- },
  "john-jay-kevin-mccarthy": {
   "area": "Facilities",
   "cats": [
