@@ -2064,10 +2064,12 @@
  },
  "nest-call": {
   "area": "Programs",
-  "cats": [],
+  "cats": [
+   "classes"
+  ],
   "createdAt": "2026-11-04T23:45:00Z",
   "doneAt": null,
-  "due": null,
+  "due": "2026-12-08",
   "id": "nest-call",
   "later": true,
   "laterAt": "2026-11-27T03:32:02.062Z",
@@ -2078,10 +2080,16 @@
   "raised": "2026-11-04",
   "source": "DUSC Ops Meeting",
   "sourceUrl": "https://docs.google.com/document/d/1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg/edit",
-  "status": "todo",
-  "title": "Separate call on NEST",
-  "updatedAt": "2026-11-27T03:32:02.062Z",
-  "userEdited": true
+  "status": "doing",
+  "title": "Follow Up on NEST - What do we want?",
+  "updatedAt": "2026-11-29T02:59:22.272Z",
+  "userEdited": true,
+  "time": null,
+  "mins": null,
+  "pinned": false,
+  "pinnedAt": null,
+  "waitingOn": null,
+  "waitingSince": null
  },
  "nirmala-930-reconciliation-sources": {
   "area": "Finance",
