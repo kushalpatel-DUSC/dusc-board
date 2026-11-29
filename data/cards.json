@@ -994,7 +994,7 @@
   ],
   "createdAt": "2026-11-24T19:07:18Z",
   "doneAt": null,
-  "due": null,
+  "due": "2026-12-03",
   "id": "community-planning-meeting-prep",
   "note": "Topics: classes, Rec schedules, facilities, prices, curriculum, coach list and experience, school programs, spring and summer camps, media needs through summer 2027, a plan for NEST.",
   "owner": "KP",
@@ -1005,12 +1005,14 @@
   "raised": "2026-11-24",
   "source": "Ops Weekly Call — Nov 24 (Gemini)",
   "sourceUrl": "https://docs.google.com/document/d/13IW3tMS0oKvPntPj8vXqA5-p6_dI7hKrfCJv25YLxQE/edit?usp=drivesdk&ouid=114282482648379906347",
-  "status": "todo",
+  "status": "doing",
   "title": "Email the community programming group what to bring to the Dec 15 planning meeting",
-  "updatedAt": "2026-11-24T19:07:18Z",
-  "userEdited": false,
+  "updatedAt": "2026-11-29T02:57:01.340Z",
+  "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null
+  "waitingSince": null,
+  "time": null,
+  "mins": null
  },
  "confirm-registrant-counts": {
   "area": "Finance",
