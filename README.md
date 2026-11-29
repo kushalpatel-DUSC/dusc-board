@@ -21,10 +21,17 @@ token (Contents: read and write on this repo) to make changes; it is pasted once
 
 ## Program dashboard (password protected)
 
-`program-dashboard/index.html` is a snapshot of the DUSC Weekly Program Dashboard (Overview, Academy / D League,
-Rec and Classes registrations). Its words and numbers sit inside one AES-256-GCM blob, and the key comes from a
-password (PBKDF2-SHA256, 600,000 rounds), so the file in this repo is unreadable without the password. It holds
-counts and totals only, no player or family names. The password is not stored anywhere in this repo.
+`program-dashboard/` is a snapshot of the DUSC Weekly Program Dashboard (Overview, Academy / D League, Rec and Classes
+registrations). It holds counts and totals only, no player or family names.
 
-`program-dashboard/build.py` rebuilds the page from the dashboard's page file and data files; the password is passed
-in the environment (`DASH_PASSWORD`). The scheduled board and inbox tasks do not touch this folder.
+- `index.html` is the page shell: the sign-in, the admin panel and the d3 charting library. It holds no dashboard content.
+- `vault.json` holds the dashboard as one AES-256-GCM blob. Each password has a slot: an RSA-2048 key pair whose private
+  half is encrypted with a key derived from the password (PBKDF2-SHA256, 600,000 rounds), and the content key wrapped to
+  the public half. Nothing in this folder is readable without a password, and no password is stored in this repo.
+- Two passwords: the **admin** password (KP) opens the dashboard and an Admin panel; the **board** password, which the
+  admin creates or replaces on that panel, opens the dashboard only. Saving from the panel re-encrypts the dashboard under
+  a new key and commits `vault.json` with the GitHub token this browser already holds for the Action Board.
+- `build.py publish` writes a newer snapshot to the same passwords without knowing them. `build.py init` starts over with
+  a new admin password (`DASH_ADMIN_PASSWORD` in the environment).
+
+The scheduled board and inbox tasks do not touch this folder.
