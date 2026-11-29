@@ -42,18 +42,18 @@
    "What exactly was the issue with the GA Showcase numbers, and how many participants were invoiced?",
    "What does December demand look like, weekday vs weekend, against the space already locked in?"
   ],
-  "summary": "KP's running scratch notes with Andy. The Spring GA Showcase numbers are still disputed: push Nirmala on how they came out, build a management-level summary (participants, who was invoiced, trips Rasna budgeted that didn't happen) and get into QuickBooks — now flagged urgent. Nov 5 added Andy's supply/demand ask: total field hours by December, with demand broken out weekday vs weekend, so supply and demand hours meet.",
-  "title": "Andy / Kushal (Oct 26, updated Nov 5)",
-  "url": "https://docs.google.com/document/d/1Hh5K_vCjTo50UT277SooSwypkCRJ_RfTODG9nZcbRM0/edit",
   "qState": {
-   "qobjf8d": {
-    "keptAt": "2026-11-27T21:15:49.387Z"
-   },
    "qczu4wa": {
     "archived": true,
     "at": "2026-11-27T21:15:51.549Z"
+   },
+   "qobjf8d": {
+    "keptAt": "2026-11-27T21:15:49.387Z"
    }
-  }
+  },
+  "summary": "KP's running scratch notes with Andy. The Spring GA Showcase numbers are still disputed: push Nirmala on how they came out, build a management-level summary (participants, who was invoiced, trips Rasna budgeted that didn't happen) and get into QuickBooks — now flagged urgent. Nov 5 added Andy's supply/demand ask: total field hours by December, with demand broken out weekday vs weekend, so supply and demand hours meet.",
+  "title": "Andy / Kushal (Oct 26, updated Nov 5)",
+  "url": "https://docs.google.com/document/d/1Hh5K_vCjTo50UT277SooSwypkCRJ_RfTODG9nZcbRM0/edit"
  },
  "board-meeting-notes": {
   "area": "Board",
@@ -126,6 +126,8 @@
  "community-programming": {
   "actions": [
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:32.761Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -133,9 +135,7 @@
     "note": null,
     "owner": "TBD",
     "raised": "2026-10-22",
-    "text": "Explore a Battery Park permit (games / Academy; across from Avenues)",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:32.761Z"
+    "text": "Explore a Battery Park permit (games / Academy; across from Avenues)"
    },
    {
     "archived": true,
@@ -206,15 +206,12 @@
    "How do Classes, Rec and Camp come together as one pipeline?",
    "How much giving back can we do through schools?"
   ],
-  "summary": "KP's running notes on community programming, now in the house format with the October notes kept under Earlier notes. Nothing new was added; the next Rec/Class/Camp agenda will land here.",
-  "title": "Community Programming (Oct 14, 22 & Nov 5)",
-  "url": "https://docs.google.com/document/d/1PxpYHnYCz1D6hlArX5ohCWRcJB5t-m4k6sapXfnnt7w/edit",
   "qState": {
-   "q2e2v86": {
+   "q26stbz": {
     "archived": true,
     "at": "2026-11-27T21:15:56.582Z"
    },
-   "q26stbz": {
+   "q2e2v86": {
     "archived": true,
     "at": "2026-11-27T21:15:56.582Z"
    },
@@ -222,11 +219,16 @@
     "archived": true,
     "at": "2026-11-27T21:15:56.582Z"
    }
-  }
+  },
+  "summary": "KP's running notes on community programming, now in the house format with the October notes kept under Earlier notes. Nothing new was added; the next Rec/Class/Camp agenda will land here.",
+  "title": "Community Programming (Oct 14, 22 & Nov 5)",
+  "url": "https://docs.google.com/document/d/1PxpYHnYCz1D6hlArX5ohCWRcJB5t-m4k6sapXfnnt7w/edit"
  },
  "dusc-rec-meeting-2026-11-05": {
   "actions": [
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -234,11 +236,11 @@
     "note": "Form submitted Monday with no reply yet.",
     "owner": "TBD",
     "raised": "2026-11-05",
-    "text": "Oumou to email the media team about the promotion-table request, copying KP",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Oumou to email the media team about the promotion-table request, copying KP"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -246,9 +248,7 @@
     "note": "Estimate on the call was ~10%.",
     "owner": "TBD",
     "raised": "2026-11-05",
-    "text": "Oumou to ask Simon for an analysis of how many academy players also play in the Rec program",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Oumou to ask Simon for an analysis of how many academy players also play in the Rec program"
    }
   ],
   "area": "Programs",
@@ -274,27 +274,29 @@
    "Should the high-school Rec offering be named/marketed separately for spring growth?",
    "How does DUSC get access to the league email list for outreach (Sydney)?"
   ],
-  "summary": "First Rec sit-down with Oumou, Gustavo and Paul Fox: an overview of the Rec league (347 kids on 50+ teams, ages 6–13, weekend sessions at Pier 40 built around friend requests and school cohorts, parent volunteer coaches with DUSC staff running warm-ups) ahead of KP going full-time on Jan 1. Winter runs Jan 9/10 – Mar 21/22 indoors at Pier 40 with hand-picked fall coaches on 3-hour shifts; growth targets are ~360–370 kids and 40 high schoolers (up from 8 to 23). Main asks: better assistant coaches (college players), a media team that answers promo-table and email-blast requests, access to the league email list, and weekday class space now that squatting on Piers 25/46 is off the table.",
-  "title": "DUSC Rec Meeting — Nov 5 (Gemini notes)",
-  "url": "https://docs.google.com/document/d/1pQJGL-JgWqbqMwHWwqfKcv_vV3l4ShQ491-o_kCRbK0/edit?usp=drivesdk&ouid=114282482648379906347",
   "qState": {
    "q11r522x": {
-    "archived": true,
-    "at": "2026-11-27T21:15:56.582Z"
-   },
-   "q1ukvuh6": {
     "archived": true,
     "at": "2026-11-27T21:15:56.582Z"
    },
    "q18x6enc": {
     "archived": true,
     "at": "2026-11-27T21:15:56.582Z"
+   },
+   "q1ukvuh6": {
+    "archived": true,
+    "at": "2026-11-27T21:15:56.582Z"
    }
-  }
+  },
+  "summary": "First Rec sit-down with Oumou, Gustavo and Paul Fox: an overview of the Rec league (347 kids on 50+ teams, ages 6–13, weekend sessions at Pier 40 built around friend requests and school cohorts, parent volunteer coaches with DUSC staff running warm-ups) ahead of KP going full-time on Jan 1. Winter runs Jan 9/10 – Mar 21/22 indoors at Pier 40 with hand-picked fall coaches on 3-hour shifts; growth targets are ~360–370 kids and 40 high schoolers (up from 8 to 23). Main asks: better assistant coaches (college players), a media team that answers promo-table and email-blast requests, access to the league email list, and weekday class space now that squatting on Piers 25/46 is off the table.",
+  "title": "DUSC Rec Meeting — Nov 5 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/1pQJGL-JgWqbqMwHWwqfKcv_vV3l4ShQ491-o_kCRbK0/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "dusc-x-soccerpost-2026-11-05": {
   "actions": [
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -302,11 +304,11 @@
     "note": "Chris also offered a consolidated Google doc tracking all Soccer Post bills; Adidas promo balance lives on the Click portal, scholarship kits on Mal's spreadsheet.",
     "owner": "TBD",
     "raised": "2026-11-05",
-    "text": "Soccer Post (Chris) to draft a 2027 calendar of uniform events and deadlines for DUSC (logo submission dates, promo expiry, order windows)",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Soccer Post (Chris) to draft a 2027 calendar of uniform events and deadlines for DUSC (logo submission dates, promo expiry, order windows)"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -314,11 +316,11 @@
     "note": "DUSC earns a 20% commission on fan wear (hoodies, tees, jackets); designs refresh for 2027.",
     "owner": "TBD",
     "raised": "2026-11-05",
-    "text": "Soccer Post (Chris) to send the fan-wear store URL so it can go on the DUSC website",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Soccer Post (Chris) to send the fan-wear store URL so it can go on the DUSC website"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -326,9 +328,7 @@
     "note": "Agreed on the call: go with generic wicking or cotton tees to keep cost down; sponsor logos required (excluding collective).",
     "owner": "TBD",
     "raised": "2026-11-05",
-    "text": "Soccer Post (Chris) to send Malorie pricing (Adidas vs generic wicking/cotton) and a mockup for the 120 Classic tournament jerseys",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Soccer Post (Chris) to send Malorie pricing (Adidas vs generic wicking/cotton) and a mockup for the 120 Classic tournament jerseys"
    }
   ],
   "area": "Vendors",
@@ -355,23 +355,23 @@
    "How to settle the ~$70K outstanding invoices across promo and fundraising dollars, and what that does to next year's budget",
    "Should promo dollars keep covering camp t-shirts?"
   ],
-  "summary": "Partnership review with Chris Buysse and Erin Corey (Soccer Post) in year 4 of the Adidas/Soccer Post relationship. The call untangled how Adidas promo dollars (fixed contract allocation, ~70% of MSRP in cash value, expiring Dec 15) differ from Soccer Post fundraising dollars (cash from member markups), and surfaced that roughly 60% (~$60K) of promo goes to camp t-shirts. Roughly $70K of invoices is outstanding; Chris will send the cost-per-player/promo spreadsheet (received the same morning as 'dusc player kit pricing vs promo.xlsx'), a fan-wear link and a 2027 events calendar, while KP and Mal settle the payment strategy and payout method with finance.",
-  "title": "DUSC x Soccerpost — Nov 5 (Gemini notes)",
-  "url": "https://docs.google.com/document/d/1I4Yz_1nEGBVxO8-Wac78l5n8AgrB4Pu8DvoXGwEjELI/edit?usp=drivesdk&ouid=114282482648379906347",
   "qState": {
    "q6ub9f8": {
-    "archived": true,
-    "at": "2026-11-27T21:15:56.582Z"
-   },
-   "qqt3q6x": {
     "archived": true,
     "at": "2026-11-27T21:15:56.582Z"
    },
    "qchdudu": {
     "archived": true,
     "at": "2026-11-27T21:15:56.582Z"
+   },
+   "qqt3q6x": {
+    "archived": true,
+    "at": "2026-11-27T21:15:56.582Z"
    }
-  }
+  },
+  "summary": "Partnership review with Chris Buysse and Erin Corey (Soccer Post) in year 4 of the Adidas/Soccer Post relationship. The call untangled how Adidas promo dollars (fixed contract allocation, ~70% of MSRP in cash value, expiring Dec 15) differ from Soccer Post fundraising dollars (cash from member markups), and surfaced that roughly 60% (~$60K) of promo goes to camp t-shirts. Roughly $70K of invoices is outstanding; Chris will send the cost-per-player/promo spreadsheet (received the same morning as 'dusc player kit pricing vs promo.xlsx'), a fan-wear link and a 2027 events calendar, while KP and Mal settle the payment strategy and payout method with finance.",
+  "title": "DUSC x Soccerpost — Nov 5 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/1I4Yz_1nEGBVxO8-Wac78l5n8AgrB4Pu8DvoXGwEjELI/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "field-budget-oct8": {
   "area": "Facilities",
@@ -438,23 +438,23 @@
    "What to do about the 28 Liberty full-facility-buyout pricing (~$270/unit-hour) — ties to the field-credit negotiation.",
    "Manhattan University: how much more spring time can DUSC get while it stays rent-free?"
   ],
-  "summary": "Walkthrough with Andy of the winter supply spreadsheet: facilities, costs, hours and field units, linked to the $525K location budget. Andy wants a top-down dashboard — aggregate field-unit hours of supply vs demand by period (December vs Jan–Mar, weekday vs weekend), what's locked in as a percentage, and cost per unit — with every rent-free space (Manhattan University, Pier 40) included. Schedules go out in phases: December by Friday/Monday, Jan–Mar for zones 1–2 by Nov 15 with zone 3 to follow; finance metrics get pushed through at the 11/6 meeting with Paul and Nirmala.",
-  "title": "Field Catchup — Nov 5 (Gemini notes)",
-  "url": "https://docs.google.com/document/d/1NUz0uSInhoSB7nWClbCSpBREe1J_8PveM-I-hTHYKPI/edit?usp=drivesdk&ouid=114282482648379906347",
   "qState": {
    "q1da4q8m": {
-    "archived": true,
-    "at": "2026-11-27T21:15:56.582Z"
-   },
-   "qileec4": {
     "archived": true,
     "at": "2026-11-27T21:15:56.582Z"
    },
    "q1vnq14v": {
     "archived": true,
     "at": "2026-11-27T21:15:56.582Z"
+   },
+   "qileec4": {
+    "archived": true,
+    "at": "2026-11-27T21:15:56.582Z"
    }
-  }
+  },
+  "summary": "Walkthrough with Andy of the winter supply spreadsheet: facilities, costs, hours and field units, linked to the $525K location budget. Andy wants a top-down dashboard — aggregate field-unit hours of supply vs demand by period (December vs Jan–Mar, weekday vs weekend), what's locked in as a percentage, and cost per unit — with every rent-free space (Manhattan University, Pier 40) included. Schedules go out in phases: December by Friday/Monday, Jan–Mar for zones 1–2 by Nov 15 with zone 3 to follow; finance metrics get pushed through at the 11/6 meeting with Paul and Nirmala.",
+  "title": "Field Catchup — Nov 5 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/1NUz0uSInhoSB7nWClbCSpBREe1J_8PveM-I-hTHYKPI/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "finance-call": {
   "actions": [
@@ -471,6 +471,8 @@
     "text": "Boys Academy registrations: why -$80K vs budget (Nirmala working with the auditors)"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -478,9 +480,7 @@
     "note": "Added to the Finance Call notes on 11/6 alongside 'use September numbers as a test case'; Noemi is in the middle of the bank reconciliations, so decide who takes expense catch-up.",
     "owner": "TBD",
     "raised": "2026-11-06",
-    "text": "Catch up on September and October expense entry in QuickBooks (AP, spend and expense) so the September test-case close and October package are complete",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Catch up on September and October expense entry in QuickBooks (AP, spend and expense) so the September test-case close and October package are complete"
    },
    {
     "archived": true,
@@ -495,6 +495,8 @@
     "text": "Credit card reconciliations: get cardholders to upload receipts"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -502,11 +504,11 @@
     "note": null,
     "owner": "Noemi",
     "raised": "2026-11-02",
-    "text": "Donations: download monthly reports from Zeffy and other external sites, tie to line items",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Donations: download monthly reports from Zeffy and other external sites, tie to line items"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": "2026-11-06",
@@ -514,9 +516,7 @@
     "note": null,
     "owner": "Nirmala",
     "raised": "2026-11-02",
-    "text": "Healthcare: census to Paychex (Kristen done), then Nirmala sends plan options for underwriting — 3–4 plans incl. an HSA option",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Healthcare: census to Paychex (Kristen done), then Nirmala sends plan options for underwriting — 3–4 plans incl. an HSA option"
    },
    {
     "archived": true,
@@ -650,6 +650,8 @@
     "text": "Andy to send the midweek staff note on bonuses and healthcare"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -657,9 +659,7 @@
     "note": "Owner: the group (KP, Andy, Paul). Audit is stalled pending auditor responses; KP may connect with the auditors directly to clarify requirements.",
     "owner": "TBD",
     "raised": "2026-11-06",
-    "text": "Convert the audit spreadsheet into a tracker (status, dates, comments, owners)",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Convert the audit spreadsheet into a tracker (status, dates, comments, owners)"
    },
    {
     "done": false,
@@ -672,6 +672,8 @@
     "text": "Paul to lead the healthcare enrollment process"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -679,9 +681,7 @@
     "note": "Top-down reasonableness check suggested by Andy.",
     "owner": "Paul",
     "raised": "2026-11-06",
-    "text": "Paul to sanity-check the showcase budgets against last season",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Paul to sanity-check the showcase budgets against last season"
    }
   ],
   "area": "Finance",
@@ -709,9 +709,6 @@
    "Can the revised census be resubmitted to Paychex by Mon 11/9 and still make Jan 1?",
    "Who owns the audit tracker and the auditor follow-up?"
   ],
-  "summary": "KP, Andy and Paul. The income file has registrant double-counting (Boys Academy 457 actual vs 498 reported once D-League is added) and hardcoded numbers, so KP and Andy will reconcile PlayMetrics against QuickBooks themselves on Sunday 11/8 at 11am. Paul is taking over the Paychex healthcare underwriting process directly, and the group agreed to start a search for a new finance hire (controller-type role) immediately, with the audit tracked in a proper status document.",
-  "title": "Finance Catchup — Nov 6 (Gemini notes)",
-  "url": "https://docs.google.com/document/d/18macx6WmCSJCIIBKFN2K4k35XZ_0eYsI_WifSOBUUec/edit?usp=drivesdk&ouid=114282482648379906347",
   "qState": {
    "q186wgzu": {
     "archived": true,
@@ -725,7 +722,10 @@
     "archived": true,
     "at": "2026-11-27T21:15:56.582Z"
    }
-  }
+  },
+  "summary": "KP, Andy and Paul. The income file has registrant double-counting (Boys Academy 457 actual vs 498 reported once D-League is added) and hardcoded numbers, so KP and Andy will reconcile PlayMetrics against QuickBooks themselves on Sunday 11/8 at 11am. Paul is taking over the Paychex healthcare underwriting process directly, and the group agreed to start a search for a new finance hire (controller-type role) immediately, with the audit tracked in a proper status document.",
+  "title": "Finance Catchup — Nov 6 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/18macx6WmCSJCIIBKFN2K4k35XZ_0eYsI_WifSOBUUec/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "finance-catchup-andy-paul-weekly": {
   "actions": [],
@@ -1083,6 +1083,8 @@
     "text": "Kristen to audit the insurance enrollment calculations in Paychex Flex, fix errors and mark the removed individuals as part-time so the census can be re-pulled"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -1090,11 +1092,11 @@
     "note": "Determines whether he stays on the full-time census.",
     "owner": "Paul",
     "raised": "2026-11-06",
-    "text": "Paul to ask Jason and Andy whether Ibrahim works 30 or more hours per week",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Paul to ask Jason and Andy whether Ibrahim works 30 or more hours per week"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -1102,9 +1104,7 @@
     "note": "Paul sent KP and Nirmala the 'Salaried Employee Analysis' sheet (built with Arman) on 11/6.",
     "owner": "Paul",
     "raised": "2026-11-06",
-    "text": "Paul to review and update the employee census so the full-time calculations are accurate, including the Oumou hours correction",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Paul to review and update the employee census so the full-time calculations are accurate, including the Oumou hours correction"
    }
   ],
   "area": "People",
@@ -1130,11 +1130,8 @@
    "When will Kristen have the 5 individuals marked part-time in Flex so Paychex can re-pull the census?",
    "Does the 10% census-change threshold still matter now that Paychex has resubmitted?"
   ],
-  "summary": "KP, Paul, Nirmala (and Kristen invited) worked through the Paychex healthcare census before the 11/6 underwriting deadline. The 19-name preliminary census was audited against weekly hours: assistant coaches do not reach 30 hrs/week, so the group decided to remove 5 disputed individuals from the full-time list, with Arman's baseline hour formulas as the reference. Paychex then answered the same evening: it corrected and resubmitted the census itself, people stay on it until marked part-time in Flex, dependents are not needed until enrollment, employer contribution is at least 50% of the lowest employee-only plan, and 50% of FT-eligible staff must participate.",
-  "title": "Healthcare Catchup — Nov 6 (Gemini notes)",
-  "url": "https://docs.google.com/document/d/1q_RhFQBkIWb2KnCbg3zJjxa758QHXOQgTI2r3JAh7x8/edit?usp=drivesdk&ouid=114282482648379906347",
   "qState": {
-   "q1efbid4": {
+   "q17rqpbr": {
     "archived": true,
     "at": "2026-11-27T21:15:56.582Z"
    },
@@ -1142,11 +1139,14 @@
     "archived": true,
     "at": "2026-11-27T21:15:56.582Z"
    },
-   "q17rqpbr": {
+   "q1efbid4": {
     "archived": true,
     "at": "2026-11-27T21:15:56.582Z"
    }
-  }
+  },
+  "summary": "KP, Paul, Nirmala (and Kristen invited) worked through the Paychex healthcare census before the 11/6 underwriting deadline. The 19-name preliminary census was audited against weekly hours: assistant coaches do not reach 30 hrs/week, so the group decided to remove 5 disputed individuals from the full-time list, with Arman's baseline hour formulas as the reference. Paychex then answered the same evening: it corrected and resubmitted the census itself, people stay on it until marked part-time in Flex, dependents are not needed until enrollment, employer contribution is at least 50% of the lowest employee-only plan, and 50% of FT-eligible staff must participate.",
+  "title": "Healthcare Catchup — Nov 6 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/1q_RhFQBkIWb2KnCbg3zJjxa758QHXOQgTI2r3JAh7x8/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "insurance-plan-review-2026-11-18": {
   "actions": [
@@ -1256,27 +1256,28 @@
     "text": "Re-negotiate the Adidas promo with Joe"
    }
   ],
-  "area": "Board",
+  "cats": [
+   "academy"
+  ],
   "date": "2026-11-09",
   "decisions": [],
   "fileId": "1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4",
   "id": "kyle-kushal",
   "keyPoints": [
-   "Media Day checklist (11/9): book Randy; email to Ops + Alex and Jason; teams = all MLS Next HG, U19 and U17 AD, GA U16/U17/U19; Leo assets.",
-   "Re-negotiate the Adidas promo with Joe (no owner noted).",
-   "KP priorities: fix the finance gap ($200K budget reduction) and solve short-term PlayMetrics issues (tryout info).",
-   "Board role: sponsorships, fundraising, monthly finance checks, budget oversight, monthly Andy check-in. Committees to keep: Fundraising, Soccer For All, Finance, Compensation, Fields.",
-   "Soccer.com move and Byga (app? 1% CC fees) under discussion; Kyle still owes the Soccer.com deck.",
-   "HR: parental leave policy and the staff handbook need a 2027 update."
+   "Nov 30 agenda now leads with the club's financial picture and the finance hire timeline.",
+   "Also on it: events and tryouts to fill roster spots, Byga, and media responsibilities.",
+   "Travel spending guidelines and the MLS NEXT Fest travel budget stay on the agenda.",
+   "Last recorded 1:1 was Nov 3; Media Day follow-ups and the Adidas promo re-negotiation are still listed.",
+   "Staff Handbook 2027 and a parental leave policy remain open from earlier notes."
   ],
   "kind": "Running 1:1 notes",
-  "modified": "2026-11-27T10:49:34.436Z",
+  "modified": "2026-11-29T07:07:49.135Z",
   "openQuestions": [
    "Who owns the Adidas promo re-negotiation with Joe while Kyle is away?",
    "Which roles need replacing, and with whom?",
    "Who runs Compensation and makes key decisions?"
   ],
-  "summary": "Running 1:1 with Kyle; the 11/9 session was the last before he is out 11/11–11/28. It added a Media Day checklist — book Randy, write the email for Ops plus Alex and Jason, teams are all MLS Next HG plus U19 and U17 AD and GA U16, U17 and U19, and Leo's assets — and a line to re-negotiate the Adidas promo with Joe. Still listed as open: the Soccer.com deck from Kyle, Ron for Media Day space, and the 2027 staff handbook.",
+  "summary": "Running 1:1 notes with Kyle. You rewrote the Mon Nov 30 agenda: financial picture, finance hire timeline, filling roster spots, travel spending guidelines, MLS NEXT Fest, Byga and media responsibilities.",
   "title": "Kyle / Kushal 1:1",
   "url": "https://docs.google.com/document/d/1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4/edit"
  },
@@ -1379,6 +1380,8 @@
  "ops-meeting": {
   "actions": [
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -1386,11 +1389,11 @@
     "note": null,
     "owner": "TBD",
     "raised": "2026-11-04",
-    "text": "Name an Advanced Camp Director and build the Summer Camp payment matrix (2 girls-only camps with all-female staff)",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Name an Advanced Camp Director and build the Summer Camp payment matrix (2 girls-only camps with all-female staff)"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": "2026-11-06",
@@ -1398,9 +1401,7 @@
     "note": "11/4: should be done by Friday. Academy mock schedule Dec 1–18 is outdoors, Wednesdays at Socceroof Wall Street.",
     "owner": "Leanne",
     "raised": "2026-10-21",
-    "text": "December practice schedule finalized and into PlayMetrics",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "December practice schedule finalized and into PlayMetrics"
    },
    {
     "archived": true,
@@ -1415,6 +1416,8 @@
     "text": "Find friendlies for GA and MLS Next teams"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -1422,9 +1425,7 @@
     "note": null,
     "owner": "TBD",
     "raised": "2026-11-04",
-    "text": "Decide on a new system for coaches to own GotSport scheduling in Spring 27 (field scheduler viability; NEAL + GA/MLS Next keep Ops support; EDP/CJSL on the coach)",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Decide on a new system for coaches to own GotSport scheduling in Spring 27 (field scheduler viability; NEAL + GA/MLS Next keep Ops support; EDP/CJSL on the coach)"
    },
    {
     "done": true,
@@ -1457,6 +1458,8 @@
     "text": "Kyle to reach out to Kevin re: MLK weekday space — resolve ASAP"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -1464,11 +1467,11 @@
     "note": null,
     "owner": "Leanne",
     "raised": "2026-09-30",
-    "text": "Send team schedule (was due the Wednesday after Sep 30; confirm it was sent)",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Send team schedule (was due the Wednesday after Sep 30; confirm it was sent)"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -1476,9 +1479,7 @@
     "note": null,
     "owner": "Mal",
     "raised": "2026-10-07",
-    "text": "Put all facility contracts in one shared folder",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Put all facility contracts in one shared folder"
    },
    {
     "archived": true,
@@ -1551,6 +1552,8 @@
     "text": "Decide how to use Pier 40 Indoor on Dec 5–6 (Sat 12–8, Sun 8–8) between winter and spring permits — an idea plus a few coaches"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -1558,9 +1561,7 @@
     "note": null,
     "owner": "TBD",
     "raised": "2026-11-04",
-    "text": "PlayMetrics: all game changes are manual — raise with PlayMetrics / find a workflow",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "PlayMetrics: all game changes are manual — raise with PlayMetrics / find a workflow"
    },
    {
     "done": false,
@@ -1597,6 +1598,8 @@
     "text": "Make a separate spreadsheet for Simon's hours"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -1604,9 +1607,7 @@
     "note": null,
     "owner": "TBD",
     "raised": "2026-11-04",
-    "text": "Check whether PlayMetrics can do sibling discounts; pool / arts & crafts for young camps",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Check whether PlayMetrics can do sibling discounts; pool / arts & crafts for young camps"
    },
    {
     "done": true,
@@ -1629,6 +1630,8 @@
     "text": "Veteran's Day comms — Constant Contact blast and how coaches put it in their emails"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -1636,11 +1639,11 @@
     "note": null,
     "owner": "TBD",
     "raised": "2026-10-28",
-    "text": "Website update — involve Malorie, Leanne, Alex and Jason with whoever was brought in",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Website update — involve Malorie, Leanne, Alex and Jason with whoever was brought in"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -1648,9 +1651,7 @@
     "note": null,
     "owner": "TBD",
     "raised": "2026-10-21",
-    "text": "Reach out to the ref assignor (Andrew Liversidge) about ref fees per weekend",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Reach out to the ref assignor (Andrew Liversidge) about ref fees per weekend"
    },
    {
     "done": false,
@@ -1714,6 +1715,8 @@
  "ops-weekly-call-2026-10-28": {
   "actions": [
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -1721,11 +1724,11 @@
     "note": null,
     "owner": "Mal",
     "raised": "2026-10-28",
-    "text": "Mal to confirm player data with Simon so rosters are accurate",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Mal to confirm player data with Simon so rosters are accurate"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -1733,9 +1736,7 @@
     "note": null,
     "owner": "Leanne",
     "raised": "2026-10-28",
-    "text": "Leanne to add tournament dates to the master club calendar",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Leanne to add tournament dates to the master club calendar"
    }
   ],
   "area": "Systems",
@@ -1769,6 +1770,8 @@
  "ops-weekly-call-2026-11-04": {
   "actions": [
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -1776,11 +1779,11 @@
     "note": null,
     "owner": "Leanne",
     "raised": "2026-11-04",
-    "text": "Leanne to share her upcoming national-team camp and travel dates as a Google Calendar invite",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Leanne to share her upcoming national-team camp and travel dates as a Google Calendar invite"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -1788,11 +1791,11 @@
     "note": null,
     "owner": "Leanne",
     "raised": "2026-11-04",
-    "text": "Leanne to ask Alex and contacts in England about guest coaches for the advanced camps",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Leanne to ask Alex and contacts in England about guest coaches for the advanced camps"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -1800,9 +1803,7 @@
     "note": null,
     "owner": "Leanne",
     "raised": "2026-11-04",
-    "text": "Leanne to share the current field spreadsheet with the team",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Leanne to share the current field spreadsheet with the team"
    }
   ],
   "area": "Programs",
@@ -1825,19 +1826,19 @@
    "Can PlayMetrics handle a sibling discount for summer camps?",
    "Can PlayMetrics show open field slots so coaches can reschedule themselves?"
   ],
-  "summary": "Ops call with Mal and Leanne on December schedules, camps and contracts. Most follow-ups have since moved on; the contract-review rule still stands.",
-  "title": "Ops Weekly Call — Nov 4 (Gemini notes)",
-  "url": "https://docs.google.com/document/d/1Qsb4gOSFQa_r88MZFeYpXkWTQeVvaqZLsVwBH_wG3Eo/edit?usp=drivesdk&ouid=114282482648379906347",
   "qState": {
-   "qxu6set": {
-    "archived": true,
-    "at": "2026-11-27T21:15:56.582Z"
-   },
    "q1jfcj19": {
     "archived": true,
     "at": "2026-11-27T21:15:56.582Z"
+   },
+   "qxu6set": {
+    "archived": true,
+    "at": "2026-11-27T21:15:56.582Z"
    }
-  }
+  },
+  "summary": "Ops call with Mal and Leanne on December schedules, camps and contracts. Most follow-ups have since moved on; the contract-review rule still stands.",
+  "title": "Ops Weekly Call — Nov 4 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/1Qsb4gOSFQa_r88MZFeYpXkWTQeVvaqZLsVwBH_wG3Eo/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "ops-weekly-call-2026-11-11": {
   "actions": [
@@ -2112,6 +2113,8 @@
  "ops-winter-sep30": {
   "actions": [
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -2119,11 +2122,11 @@
     "note": null,
     "owner": "Leanne",
     "raised": "2026-09-30",
-    "text": "Verify Sydney has signed her contract for the year",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Verify Sydney has signed her contract for the year"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -2131,11 +2134,11 @@
     "note": null,
     "owner": "Mal",
     "raised": "2026-09-30",
-    "text": "Mark blackout dates (e.g. Easter weekend) on indoor facility contracts",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Mark blackout dates (e.g. Easter weekend) on indoor facility contracts"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -2143,11 +2146,11 @@
     "note": null,
     "owner": "Mal",
     "raised": "2026-09-30",
-    "text": "Submit the bonus review framework",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Submit the bonus review framework"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -2155,11 +2158,11 @@
     "note": null,
     "owner": "Mal",
     "raised": "2026-09-30",
-    "text": "Email Chris to confirm the Boys and Girls Republic facility status",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Email Chris to confirm the Boys and Girls Republic facility status"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -2167,11 +2170,11 @@
     "note": null,
     "owner": "Mal",
     "raised": "2026-09-30",
-    "text": "Send the Freddy Cinci contact to KP",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Send the Freddy Cinci contact to KP"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -2179,9 +2182,7 @@
     "note": null,
     "owner": "Mal",
     "raised": "2026-09-30",
-    "text": "Include the Rec program in the schedule matrix",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Include the Rec program in the schedule matrix"
    }
   ],
   "area": "Scheduling",
@@ -2231,6 +2232,8 @@
  "recurring-finance-2026-11-03": {
   "actions": [
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -2238,11 +2241,11 @@
     "note": null,
     "owner": "Nirmala",
     "raised": "2026-11-03",
-    "text": "Nirmala to apply for a corporate credit card for Kyle",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Nirmala to apply for a corporate credit card for Kyle"
    },
    {
+    "archived": true,
+    "archivedAt": "2026-11-27T21:15:43.402Z",
     "done": false,
     "doneAt": null,
     "due": null,
@@ -2250,9 +2253,7 @@
     "note": null,
     "owner": "Nirmala",
     "raised": "2026-11-03",
-    "text": "Nirmala to send KP the Bill.com requirements and cost breakdown",
-    "archived": true,
-    "archivedAt": "2026-11-27T21:15:43.402Z"
+    "text": "Nirmala to send KP the Bill.com requirements and cost breakdown"
    }
   ],
   "area": "Finance",
