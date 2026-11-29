@@ -60,39 +60,41 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-11-29T16:48:37Z",
-  "date": "2026-11-29",
+  "at": "2026-11-29T20:48:29Z",
+  "date": "2026-11-30",
   "items": [
    {
     "cardId": "open-enrollment-staff-notice",
     "mins": 30,
-    "start": "12:15",
-    "why": "Urgent: before Monday's 3:00 plan review"
-   },
-   {
-    "cardId": "finance-role-requirements",
-    "mins": 60,
-    "start": "13:15",
-    "why": "Overdue; on Monday's agenda with Kyle"
+    "start": "09:00",
+    "why": "Urgent: staff need it before the 3:00 review"
    },
    {
     "cardId": "travel-spending-guidelines-kyle",
     "mins": 45,
-    "start": "15:00",
-    "why": "Draft before Monday's 2:00 with Kyle"
-   }
-  ],
-  "later": [
+    "start": "09:30",
+    "why": "Draft for Nirmala this morning, then Kyle at 3:30"
+   },
+   {
+    "cardId": "finance-role-requirements",
+    "mins": 60,
+    "start": "10:30",
+    "why": "Overdue since Friday; December interviews depend on it"
+   },
    {
     "cardId": "winter-registration-process-email",
-    "date": "2026-11-30",
+    "mins": 45,
+    "start": "11:45",
     "why": "Before Tuesday's 10:00 Rec call"
    },
    {
     "cardId": "c-mwlfvkau-mmhwk",
-    "date": "2026-11-30",
+    "mins": 30,
+    "start": "14:15",
     "why": "Goes with the winter registration email"
-   },
+   }
+  ],
+  "later": [
    {
     "cardId": "c-mwzttgza-qh281",
     "date": "2026-12-01",
@@ -134,7 +136,7 @@
     "why": "Bring a draft to Friday's finance call"
    }
   ],
-  "summary": "Sunday afternoon is clear: finish what Monday's calls need, the open enrollment notice, the finance role requirements and the travel guidelines for Kyle. The other overdue to-dos are spread across the week."
+  "summary": "Monday turns on the 1:00 audit draft review and the 3:00 health plan review, with Kyle now at 3:30. Finish the enrollment notice and the travel guidelines in the morning; the other overdue to-dos are spread across the week."
  },
  "inbox": {
   "added": 0,
@@ -241,7 +243,11 @@
   "brief": [
    {
     "label": "Today",
-    "text": "Check the Kyle agenda email before sending: you rewrote Monday's agenda in the notes doc and the draft still carries Friday's version."
+    "text": "Fix the Kyle agenda email before sending: he moved Monday's 1:1 to 3:30, and the draft says 2:00 and carries Friday's agenda."
+   },
+   {
+    "label": "Mon 11/30",
+    "text": "Sort out the clash between Kyle's 1:1, now 3:30–4:10, and the 3:00 all-staff health plan review."
    },
    {
     "label": "Today",
@@ -250,10 +256,6 @@
    {
     "label": "Mon 11/30",
     "text": "Agree with Nirmala and Kristen what full-time staff are told about open enrollment before the 3:00 all-staff plan review."
-   },
-   {
-    "label": "Mon 11/30",
-    "text": "Settle travel spending guidelines with Kyle at 2:00, before MLS NEXT Fest travel starts this week."
    },
    {
     "label": "Stuck",
@@ -354,8 +356,8 @@
     "who": "Ops"
    }
   ],
-  "headline": "Monday still turns on the 1:00 audit draft review, then Kyle at 2:00 and the all-staff health plan review at 3:00. The 1:30 Finance Weekly is off the calendar.",
-  "lastRun": "2026-11-29T16:48:37Z",
+  "headline": "Monday turns on the 1:00 audit draft review. Kyle moved his 1:1 to 3:30, so it now overlaps the 3:00 all-staff health plan review.",
+  "lastRun": "2026-11-29T20:48:29Z",
   "lastRunStatus": "ok",
   "meetingsRefreshed": 14,
   "notesScanned": 48,
