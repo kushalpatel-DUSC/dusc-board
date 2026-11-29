@@ -2199,12 +2199,14 @@
   "source": "Email: HIGH PRIORITY - Medical Plans",
   "sourceKind": "email",
   "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1882872615319111783",
-  "status": "todo",
+  "status": "doing",
   "title": "With Nirmala and Kristen, tell the full-time staff that medical open enrollment has started, where to find the plan information and how to sign up",
-  "updatedAt": "2026-11-25T23:10:00Z",
-  "userEdited": false,
+  "updatedAt": "2026-11-29T02:56:24.523Z",
+  "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null
+  "waitingSince": null,
+  "time": null,
+  "mins": null
  },
  "oumou-saturday-plan": {
   "area": "Programs",
