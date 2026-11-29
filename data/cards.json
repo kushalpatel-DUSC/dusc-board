@@ -1268,13 +1268,15 @@
   "raised": "2026-11-13",
   "source": "Weekly Finance Call — Nov 13 (Gemini)",
   "sourceUrl": "https://docs.google.com/document/d/1LufAlqvH9ALsiVAL8v2PAq1XkKuX1Lb9GfKIAXfVk3I/edit?usp=drivesdk&ouid=114282482648379906347",
-  "status": "todo",
+  "status": "doing",
   "title": "Write the job requirements for the finance role by 11/27, ahead of December interviews for a January start",
   "triage": null,
-  "updatedAt": "2026-11-18T01:15:27.914Z",
+  "updatedAt": "2026-11-29T02:56:00.849Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null
+  "waitingSince": null,
+  "time": null,
+  "mins": null
  },
  "finance-staffing": {
   "area": "People",
