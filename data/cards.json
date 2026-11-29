@@ -2271,7 +2271,7 @@
   ],
   "createdAt": "2026-11-20T20:50:58Z",
   "doneAt": null,
-  "due": null,
+  "due": "2027-01-05",
   "id": "per-diem-reimbursement-procedures",
   "note": "Reviews found travel meal and transport claims above policy limits.",
   "owner": "KP",
@@ -2285,10 +2285,12 @@
   "status": "todo",
   "title": "Meet Kyle to write new per diem reimbursement procedures before the spring season",
   "triage": null,
-  "updatedAt": "2026-11-25T00:14:00.974Z",
+  "updatedAt": "2026-11-29T02:59:38.844Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null
+  "waitingSince": null,
+  "time": null,
+  "mins": null
  },
  "playbook-immaculate-conception-proposal": {
   "area": "Facilities",
