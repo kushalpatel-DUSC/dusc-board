@@ -644,7 +644,7 @@
    "ops"
   ],
   "createdAt": "2026-11-22T01:41:20.502Z",
-  "doneAt": null,
+  "doneAt": "2026-11-29T03:54:14.179Z",
   "due": "2026-11-22",
   "id": "c-mwr67yeu-r35oa",
   "note": null,
@@ -656,9 +656,9 @@
   "raised": "2026-11-22",
   "source": "Added by hand",
   "sourceUrl": null,
-  "status": "doing",
+  "status": "done",
   "title": "Look at Winter Practice Schedule",
-  "updatedAt": "2026-11-29T02:34:19.286Z",
+  "updatedAt": "2026-11-29T03:54:14.179Z",
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
