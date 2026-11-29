@@ -897,7 +897,7 @@
    "ops"
   ],
   "createdAt": "2026-11-04T23:45:00Z",
-  "doneAt": null,
+  "doneAt": "2026-11-29T02:57:14.736Z",
   "due": null,
   "id": "club-calendar-followup",
   "note": null,
@@ -907,10 +907,12 @@
   "raised": "2026-10-21",
   "source": "DUSC Ops Meeting",
   "sourceUrl": "https://docs.google.com/document/d/1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg/edit",
-  "status": "todo",
+  "status": "done",
   "title": "Follow up on the Club Calendar — how it should look for coaches/directors and for families (permit windows, HRPT, NYC Parks)",
-  "updatedAt": "2026-11-04T23:45:00Z",
-  "userEdited": false
+  "updatedAt": "2026-11-29T02:57:14.736Z",
+  "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
  },
  "coach-assignments-review": {
   "area": "Scheduling",
