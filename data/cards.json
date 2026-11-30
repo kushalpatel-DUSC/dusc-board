@@ -3208,5 +3208,33 @@
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
+ },
+ "c-mx2okfrw-v5c43": {
+  "title": "Move Claude Account to DUSC Email",
+  "owner": "KP",
+  "area": null,
+  "status": "todo",
+  "due": "2026-12-04",
+  "time": null,
+  "mins": null,
+  "raised": "2026-11-29",
+  "priority": null,
+  "note": null,
+  "source": "Quick list",
+  "sourceUrl": null,
+  "sourceKind": "quick",
+  "connect": {
+   "state": "pending",
+   "askedAt": "2026-11-30T03:00:23.900Z",
+   "listId": "qmx2okfrw"
+  },
+  "pinned": false,
+  "pinnedAt": null,
+  "waitingOn": null,
+  "waitingSince": null,
+  "createdAt": "2026-11-30T03:00:23.900Z",
+  "updatedAt": "2026-11-30T03:00:23.900Z",
+  "doneAt": null,
+  "userEdited": true
  }
 }
