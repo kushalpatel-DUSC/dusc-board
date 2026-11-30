@@ -140,17 +140,17 @@
  },
  "inbox": {
   "added": 0,
-  "cardsAdded": 1,
+  "cardsAdded": 0,
   "categorised": 0,
   "cleared": 0,
   "connectChecked": 0,
   "connected": 0,
   "flagged": 0,
-  "lastRun": "2026-11-29T23:05:34Z",
+  "lastRun": "2026-11-30T01:05:27Z",
   "lastRunStatus": "ok",
   "meetingsChanged": 0,
   "meetingsProcessed": 0,
-  "scanned": 15
+  "scanned": 14
  },
  "prework": {
   "createdAt": "2026-11-25T03:20:14Z",
