@@ -725,6 +725,7 @@
   "pinned": false,
   "pinnedAt": null,
   "priority": null,
+  "project": "Fields and space",
   "raised": "2026-11-27",
   "source": "Quick list",
   "sourceKind": "quick",
@@ -735,8 +736,48 @@
   "updatedAt": "2026-11-30T03:03:00.784Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "project": "Fields and space"
+  "waitingSince": null
+ },
+ "c-mx2okfrw-v5c43": {
+  "area": null,
+  "cats": [
+   "ops"
+  ],
+  "connect": {
+   "askedAt": "2026-11-30T03:00:23.900Z",
+   "at": "2026-11-30T03:05:48Z",
+   "context": null,
+   "dupOf": null,
+   "links": [],
+   "listId": "qmx2okfrw",
+   "state": "none",
+   "suggest": {
+    "due": null,
+    "project": null
+   }
+  },
+  "createdAt": "2026-11-30T03:00:23.900Z",
+  "doneAt": null,
+  "due": "2026-11-30",
+  "id": "c-mx2okfrw-v5c43",
+  "mins": null,
+  "note": null,
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": null,
+  "raised": "2026-11-29",
+  "source": "Quick list",
+  "sourceKind": "quick",
+  "sourceUrl": null,
+  "status": "todo",
+  "time": null,
+  "title": "Move Claude Account to DUSC Email",
+  "updatedAt": "2026-11-30T03:03:28.054Z",
+  "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
  },
  "cafeteria-space-photo-jesse-gustavo": {
   "area": "Facilities",
@@ -978,6 +1019,7 @@
   "due": "2026-11-30",
   "id": "coach-director-pay-guidelines",
   "later": false,
+  "mins": 30,
   "note": "From your own 'Things I need to fix' list.",
   "owner": "KP",
   "pinned": false,
@@ -988,14 +1030,13 @@
   "source": "Things I need to fix (scratch list)",
   "sourceUrl": "https://docs.google.com/document/d/1VlIlCwpd-FOGIniNGhS1irdUhji22mTBQNbYWzsAd2I/edit?usp=drivesdk&ouid=114282482648379906347",
   "status": "todo",
+  "time": "10:00",
   "title": "Set up clear guidelines for coaches and directors on who gets paid for what",
   "triage": null,
   "updatedAt": "2026-11-30T03:05:03.467Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "time": "10:00",
-  "mins": 30
+  "waitingSince": null
  },
  "coach-hats-reply-mal": {
   "area": "Vendors",
@@ -3211,37 +3252,5 @@
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
- },
- "c-mx2okfrw-v5c43": {
-  "title": "Move Claude Account to DUSC Email",
-  "owner": "KP",
-  "area": null,
-  "status": "todo",
-  "due": "2026-11-30",
-  "time": null,
-  "mins": null,
-  "raised": "2026-11-29",
-  "priority": null,
-  "note": null,
-  "source": "Quick list",
-  "sourceUrl": null,
-  "sourceKind": "quick",
-  "connect": {
-   "state": "pending",
-   "askedAt": "2026-11-30T03:00:23.900Z",
-   "listId": "qmx2okfrw"
-  },
-  "pinned": false,
-  "pinnedAt": null,
-  "waitingOn": null,
-  "waitingSince": null,
-  "createdAt": "2026-11-30T03:00:23.900Z",
-  "updatedAt": "2026-11-30T03:03:28.054Z",
-  "doneAt": null,
-  "userEdited": true,
-  "project": null,
-  "cats": [
-   "ops"
-  ]
  }
 }
