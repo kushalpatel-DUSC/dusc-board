@@ -478,7 +478,7 @@
    "finance"
   ],
   "createdAt": "2026-11-27T10:51:21Z",
-  "doneAt": null,
+  "doneAt": "2026-11-30T19:04:16.401Z",
   "due": "2026-11-27",
   "id": "bofa-issue-fix",
   "later": false,
@@ -491,10 +491,10 @@
   "raised": "2026-11-27",
   "source": "Things I need to fix (scratch list)",
   "sourceUrl": "https://docs.google.com/document/d/1VlIlCwpd-FOGIniNGhS1irdUhji22mTBQNbYWzsAd2I/edit?usp=drivesdk&ouid=114282482648379906347",
-  "status": "doing",
+  "status": "done",
   "title": "Figure out the Bank of America issue",
   "triage": null,
-  "updatedAt": "2026-11-29T02:34:26.763Z",
+  "updatedAt": "2026-11-30T19:04:16.401Z",
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
