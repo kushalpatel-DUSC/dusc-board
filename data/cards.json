@@ -1453,6 +1453,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "forecast-fields-ga-showcase-paul": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-11-30T17:06:15Z",
+  "doneAt": null,
+  "due": null,
+  "id": "forecast-fields-ga-showcase-paul",
+  "note": "Paul has added the Academy and D-League collections; these two inputs (and Andy's comp forecast) are what the forecast still needs.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Reporting to Andy, Paul and the Board",
+  "raised": "2026-11-30",
+  "source": "Email: Forecast worksheet",
+  "sourceKind": "email",
+  "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1883233885292295268",
+  "status": "todo",
+  "title": "Get Paul the updated GA Winter Showcase numbers from Leanne and, with Andy, the fields forecast for his forecast worksheet",
+  "updatedAt": "2026-11-30T17:06:15Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "futsal-facility-costs-budget-sheet": {
   "area": "Finance",
   "cats": [
