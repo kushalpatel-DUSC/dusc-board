@@ -55,6 +55,151 @@
   "title": "Andy / Kushal (Oct 26, updated Nov 5)",
   "url": "https://docs.google.com/document/d/1Hh5K_vCjTo50UT277SooSwypkCRJ_RfTODG9nZcbRM0/edit"
  },
+ "audit-draft-review-2026-11-30": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "andy-audit-meeting-time-note",
+    "note": null,
+    "owner": "Andy",
+    "raised": "2026-11-30",
+    "text": "Andy to send a note clarifying the meeting time"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "nirmala-resend-invite-paul-fox",
+    "note": null,
+    "owner": "Nirmala",
+    "raised": "2026-11-30",
+    "text": "Nirmala to resend the meeting invitation to Paul Fox"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "nirmala-reconcile-soccer-post-payments",
+    "note": null,
+    "owner": "Nirmala",
+    "raised": "2026-11-30",
+    "text": "Nirmala to finish reconciling the Soccer Post uniform payments against the earlier invoices"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "nirmala-auditor-equipment-allocation",
+    "note": null,
+    "owner": "Nirmala",
+    "raised": "2026-11-30",
+    "text": "Nirmala and the auditor to allocate equipment expenses to programs from the original class records, not G&A"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "auditor-verify-25k-credit-adidas",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-11-30",
+    "text": "Rob Saxer (auditor) to validate the $25,000 credit in the general ledger and reconcile the Adidas transactions"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "auditor-tax-cash-items",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-11-30",
+    "text": "Rob Saxer (auditor) to review the cash item refinements with Evan and add them to the tax documentation"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "auditor-noncash-schedule",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-11-30",
+    "text": "Rob Saxer (auditor) to prepare a full list of non-cash discounts and credits for the board to validate"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "auditor-reverse-gala-entry",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-11-30",
+    "text": "Rob Saxer (auditor) to reverse the gala expense transaction and provide the reversal entry"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "auditor-review-merchant-fees",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-11-30",
+    "text": "Rob Saxer (auditor) to check whether fundraising merchant fees in operating expenses are material enough to allocate differently"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "auditor-reclassify-randalls-field",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-11-30",
+    "text": "Rob Saxer (auditor) to reclassify the Randall's field expense into the Academy program for this year and last"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": "2026-12-04",
+    "id": "auditor-summary-of-changes",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-11-30",
+    "text": "Rob Saxer (auditor) to send a summary of all changes to the financials by the end of the week, ahead of the board meeting"
+   }
+  ],
+  "cats": [
+   "finance"
+  ],
+  "date": "2026-11-30",
+  "decisions": [
+   "Treat the Adidas uniform provision as sponsorship income, because Adidas has exclusivity this year.",
+   "Expense the Randall's field contribution in the season the fields were used, not as a prepayment.",
+   "Keep historical expense allocations: retirement contributions stay in G&A, payroll fees follow compensation.",
+   "Identify the Randall's field cost to the Academy and restate last year by moving $25,000.",
+   "Spread the $18,000 accrual entry across programs using the original classes.",
+   "Remove the gala from the presentation items.",
+   "Do not name individual sponsors in the financial statement notes."
+  ],
+  "fileId": "1TH8Dndu81M8RAmqQLEBOEfOwTuwP1Q4LGj1q0YhnETE",
+  "keyPoints": [
+   "Adidas uniforms count as sponsorship income this year, about $125,000, with no effect on the bottom line.",
+   "Last year's Adidas non-cash amount is restated to about $80,000 if the auditors verify it.",
+   "The $50,000 Randall's field contribution is expensed in 2025/26 and identified to the Academy.",
+   "Soccer Post credits can be taken as cash; how to book them is still being checked.",
+   "Order of work: lock the numbers for the Dec 8 board, then tax returns and audit closeout."
+  ],
+  "kind": "Gemini meeting notes",
+  "modified": "2026-11-30T19:24:49.786Z",
+  "openQuestions": [
+   "Are the Soccer Post credits non-cash benefits, discounts or cash, and how should they be booked?",
+   "Is the extra $46,000 of prior-year Adidas value accurate?",
+   "Are fundraising merchant fees material enough to report differently?"
+  ],
+  "summary": "The auditors walked Andy, Paul, Nirmala and KP through the draft financials. The treatments are agreed; the auditors send a summary of all changes by Friday, before the Dec 8 board meeting.",
+  "title": "Audit draft review — Nov 30 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/1TH8Dndu81M8RAmqQLEBOEfOwTuwP1Q4LGj1q0YhnETE/edit?usp=drivesdk&ouid=114282482648379906347"
+ },
  "board-meeting-notes": {
   "area": "Board",
   "date": "2026-10-11",
@@ -1259,25 +1404,25 @@
   "cats": [
    "academy"
   ],
-  "date": "2026-11-09",
+  "date": "2026-11-30",
   "decisions": [],
   "fileId": "1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4",
   "id": "kyle-kushal",
   "keyPoints": [
-   "Nov 30 agenda now leads with the club's financial picture and the finance hire timeline.",
-   "Also on it: events and tryouts to fill roster spots, Byga, and media responsibilities.",
-   "Travel spending guidelines and the MLS NEXT Fest travel budget stay on the agenda.",
-   "Last recorded 1:1 was Nov 3; Media Day follow-ups and the Adidas promo re-negotiation are still listed.",
-   "Staff Handbook 2027 and a parental leave policy remain open from earlier notes."
+   "Club financial picture shared with Kyle: looking at a $550–600k deficit.",
+   "Finance hire is likely January; the job description is being finalized and goes out shortly.",
+   "Jason Orban raised tryouts; some teams have rosters with open spots.",
+   "KP will write the travel spending guidelines and send them to Kyle and Nirmala for review.",
+   "MLS NEXT Fest, Byga, media responsibilities and fundraising are listed with no notes yet."
   ],
   "kind": "Running 1:1 notes",
-  "modified": "2026-11-29T07:07:49.135Z",
+  "modified": "2026-11-30T19:39:49.021Z",
   "openQuestions": [
    "Who owns the Adidas promo re-negotiation with Joe while Kyle is away?",
    "Which roles need replacing, and with whom?",
    "Who runs Compensation and makes key decisions?"
   ],
-  "summary": "Running 1:1 notes with Kyle. You rewrote the Mon Nov 30 agenda: financial picture, finance hire timeline, filling roster spots, travel spending guidelines, MLS NEXT Fest, Byga and media responsibilities.",
+  "summary": "Running 1:1 notes with Kyle. Today's section now has notes: a $550–600k deficit, a finance hire likely in January, and KP to write the travel spending guidelines for Kyle and Nirmala.",
   "title": "Kyle / Kushal 1:1",
   "url": "https://docs.google.com/document/d/1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4/edit"
  },
@@ -2352,8 +2497,8 @@
  "recurring-finance-2026-11-24": {
   "actions": [
    {
-    "done": false,
-    "doneAt": null,
+    "done": true,
+    "doneAt": "2026-11-30T20:52:20Z",
     "due": "2026-11-30",
     "id": "nirmala-audit-adjusting-entries",
     "note": "Options for fixing how prior years were booked; the GA showcase timing needs leadership to agree.",

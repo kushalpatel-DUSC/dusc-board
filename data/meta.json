@@ -60,49 +60,41 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-11-30T16:48:36Z",
-  "date": "2026-11-30",
+  "at": "2026-11-30T20:52:20Z",
+  "date": "2026-12-01",
   "items": [
    {
     "cardId": "open-enrollment-staff-notice",
     "mins": 30,
-    "start": "12:00",
-    "why": "Urgent: staff need it before the 3:00 review"
-   },
-   {
-    "cardId": "c-mx2okfrw-v5c43",
-    "mins": 30,
-    "start": "12:30",
-    "why": "Due today; short admin job"
-   },
-   {
-    "cardId": "travel-spending-guidelines-kyle",
-    "mins": 45,
-    "start": "14:00",
-    "why": "Ready for Kyle at 3:30"
-   }
-  ],
-  "later": [
-   {
-    "cardId": "finance-role-requirements",
-    "date": "2026-12-01",
-    "why": "Overdue since Friday; December interviews depend on it"
-   },
-   {
-    "cardId": "winter-registration-process-email",
-    "date": "2026-12-01",
-    "why": "Raise at the 10:00 Rec call, then send"
-   },
-   {
-    "cardId": "bofa-issue-fix",
-    "date": "2026-12-01",
-    "why": "Raise it in Nirmala's Tuesday hour"
+    "start": "09:00",
+    "why": "Urgent; open enrollment has already started"
    },
    {
     "cardId": "c-mwlfvkau-mmhwk",
-    "date": "2026-12-02",
-    "why": "Follows the winter registration email"
+    "mins": 30,
+    "start": "09:30",
+    "why": "Have the answer before the 10:00 Rec call"
    },
+   {
+    "cardId": "winter-registration-process-email",
+    "mins": 45,
+    "start": "10:30",
+    "why": "Send right after the Rec call covers it"
+   },
+   {
+    "cardId": "travel-spending-guidelines-kyle",
+    "mins": 60,
+    "start": "11:30",
+    "why": "Nirmala reviews at 1:30; Fest travel starts Wednesday"
+   },
+   {
+    "cardId": "finance-role-requirements",
+    "mins": 60,
+    "start": "14:45",
+    "why": "Overdue; you told Kyle it goes out shortly"
+   }
+  ],
+  "later": [
    {
     "cardId": "c-mwzttgza-qh281",
     "date": "2026-12-02",
@@ -124,12 +116,17 @@
     "why": "Thursday has no meetings"
    },
    {
+    "cardId": "coach-director-pay-guidelines",
+    "date": "2026-12-03",
+    "why": "Carried from Monday; Thursday has no meetings"
+   },
+   {
     "cardId": "supply-db-rent-free-spaces",
     "date": "2026-12-04",
     "why": "Before the 12:00 Fields Committee meeting"
    }
   ],
-  "summary": "The afternoon turns on the 1:00 audit draft review and the 3:00 health plan review. Get the enrollment notice out before 1:00 and the travel guidelines ready for Kyle at 3:30."
+  "summary": "Tuesday turns on the 10:00 Rec call and Nirmala's 1:30 finance hour. Finish the travel spending guidelines before 1:30 so she can review them; the finance job description follows in the afternoon."
  },
  "inbox": {
   "added": 0,
@@ -232,27 +229,27 @@
   "updatedAt": "2026-11-25T02:00:00Z"
  },
  "sync": {
-  "actionsAdded": 0,
+  "actionsAdded": 11,
   "brief": [
    {
     "label": "Today",
-    "text": "Decide on the audit review agenda email before the 1:00 call; the draft to the auditors, Andy and Paul is still unsent."
-   },
-   {
-    "label": "Today",
-    "text": "Get the showcase spending policy to Nirmala before the 1:00 audit call; the draft has only the $20-a-meal cap so far."
-   },
-   {
-    "label": "Today",
-    "text": "Tell full-time staff about open enrollment before the 3:00 plan review, and settle the overlap with Kyle's 3:30 1:1."
+    "text": "Send Kyle and Nirmala the travel spending guidelines promised in today's 1:1; showcase and MLS NEXT Fest travel starts Wednesday."
    },
    {
     "label": "Tue 12/1",
     "text": "Check and send the two agenda emails for Tuesday's 10:00 Rec call and 1:30 finance hour; both drafts are waiting."
    },
    {
+    "label": "Tue 12/1",
+    "text": "Finish the finance role job description; you told Kyle it goes out shortly and a January hire depends on it."
+   },
+   {
+    "label": "This week",
+    "text": "Look for the auditors' summary of changes by Friday, so the Dec 8 board sees near-final audited numbers."
+   },
+   {
     "label": "Stuck",
-    "text": "Clear the ten to-dos dated before today, starting with the finance role requirements; the day plan spreads the rest across the week."
+    "text": "Clear the nine to-dos dated before today, starting with the indoor space total Wednesday's Ops call needs."
    }
   ],
   "cardsAdded": 0,
@@ -262,16 +259,6 @@
     "date": "2026-11-30",
     "label": "Showcase spending policy draft to Nirmala, then sent out in the afternoon",
     "who": "KP, Nirmala"
-   },
-   {
-    "date": "2026-11-30",
-    "label": "Audit draft review with the auditors, Andy and Paul (1:00); Nirmala presents the adjusting entries",
-    "who": "Nirmala, KP, Andy, Paul"
-   },
-   {
-    "date": "2026-11-30",
-    "label": "All-staff 2027 health insurance plan review with Paychex (3:00)",
-    "who": "Nirmala, Kristen, KP"
    },
    {
     "date": "2026-12-01",
@@ -284,9 +271,24 @@
     "who": "Andy, KP"
    },
    {
+    "date": "2026-12-02",
+    "label": "Girls Academy winter showcase, San Diego, Dec 2–7",
+    "who": "Leanne, Kyle"
+   },
+   {
+    "date": "2026-12-03",
+    "label": "Email the community programming group what to bring on Dec 15",
+    "who": "KP"
+   },
+   {
     "date": "2026-12-04",
     "label": "Fields Committee meeting (12:00)",
     "who": "KP"
+   },
+   {
+    "date": "2026-12-04",
+    "label": "Auditors' summary of all changes to the financials",
+    "who": "Auditors, Nirmala"
    },
    {
     "date": "2026-12-05",
@@ -294,9 +296,19 @@
     "who": "Ops"
    },
    {
+    "date": "2026-12-05",
+    "label": "Reimbursement policies and system fixed",
+    "who": "KP"
+   },
+   {
     "date": "2026-12-08",
     "label": "Board meeting — financial forecast and audit",
     "who": "Paul, KP, Andy, Nirmala"
+   },
+   {
+    "date": "2026-12-08",
+    "label": "Follow up on NEST",
+    "who": "KP"
    },
    {
     "date": "2026-12-14",
@@ -307,6 +319,11 @@
     "date": "2026-12-15",
     "label": "Community programming planning meeting",
     "who": "KP, Mal, Gustavo"
+   },
+   {
+    "date": "2027-01-05",
+    "label": "Per diem reimbursement procedures written with Kyle",
+    "who": "KP, Kyle"
    },
    {
     "date": "2027-01-09",
@@ -344,35 +361,35 @@
     "who": "Ops"
    }
   ],
-  "headline": "Today turns on the 1:00 audit draft review, then the 3:00 all-staff health plan review, which Kyle's 3:30 1:1 overlaps.",
-  "lastRun": "2026-11-30T16:48:36Z",
+  "headline": "The audit draft review settled the Adidas and field-cost treatment. The auditors send a summary of changes by Friday, and the board sees near-final numbers on Dec 8.",
+  "lastRun": "2026-11-30T20:52:20Z",
   "lastRunStatus": "ok",
-  "meetingsRefreshed": 14,
-  "notesScanned": 24,
+  "meetingsRefreshed": 16,
+  "notesScanned": 51,
   "themes": [
    {
     "name": "Deficit and forecast",
-    "text": "Academy revenue is projected $500,000–$600,000 under budget, and the October package is done. Paul leads a simple forecast for the Dec 8 board; KP supplies the numbers."
+    "text": "KP's 1:1 notes put the club at a $550–600k deficit. Paul leads a simple forecast for the Dec 8 board; KP supplies the numbers."
    },
    {
     "name": "Audit and board",
-    "text": "Nirmala presents adjusting entries at today's 1:00 draft review. KP has ticked off reading the draft and the financials Andy asked for; the board sees the audit Dec 8."
+    "text": "Monday's review agreed to book Adidas uniforms as sponsorship income and move the Randall's field cost to the Academy. The auditors send a summary of changes by Friday."
    },
    {
     "name": "Showcase spending",
-    "text": "KP started the SFA showcase spending protocols Sunday night, with a $20 meal cap so far. Nirmala reviews the draft today and Kyle's 3:30 1:1 sets the travel guidelines."
+    "text": "KP told Kyle he will write the travel spending guidelines and send them to Kyle and Nirmala. Showcase and MLS NEXT Fest travel starts Dec 2, so it is due now."
    },
    {
     "name": "Finance capacity",
-    "text": "KP has asked Andy and Paul about part-time accounting help and reviewed Bill.com; both are on Tuesday's agenda with Nirmala. The finance role requirements, due Nov 27, are in progress."
+    "text": "The finance hire now looks like January; KP is finalizing the job description. Part-time accounting help and Bill.com are on Tuesday's agenda with Nirmala."
    },
    {
     "name": "Healthcare",
-    "text": "Paychex put names on the wrong accounts, which held up the five-day open enrollment. Nirmala runs an all-staff plan review today at 3:00; KP owes staff the enrollment notice."
+    "text": "Nirmala ran the all-staff 2027 plan review with Paychex this afternoon. KP's open enrollment notice to full-time staff is still marked in progress."
    },
    {
     "name": "Winter space and permits",
-    "text": "Winter indoor space is treated as set, but Little Red has given no prices; KP totals every contract over the break. NYC Parks spring permit renewals close Dec 14."
+    "text": "Little Red has given no prices yet, and KP owes the full indoor space total for Wednesday's Ops call. NYC Parks spring permit renewals close Dec 14."
    }
   ],
   "waitingLong": []

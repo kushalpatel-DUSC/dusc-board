@@ -20,13 +20,13 @@
    "Nightingale"
   ],
   "lastHeld": {
-   "date": "2026-11-20",
-   "noteId": "weekly-finance-call-2026-11-20",
-   "title": "Weekly Finance Call Andy+Paul — Nov 20 (Gemini notes)",
-   "url": "https://docs.google.com/document/d/1RKWNOsV9DTHMCvXY2pgoVWp8VBQi8r--2_E_cIp1PJk/edit?usp=drivesdk&ouid=114282482648379906347"
+   "date": "2026-11-30",
+   "noteId": "audit-draft-review-2026-11-30",
+   "title": "Audit draft review — Nov 30 (Gemini notes)",
+   "url": "https://docs.google.com/document/d/1TH8Dndu81M8RAmqQLEBOEfOwTuwP1Q4LGj1q0YhnETE/edit?usp=drivesdk&ouid=114282482648379906347"
   },
   "name": "Andy & Paul check-ins",
-  "nextAt": "2026-11-30T13:00:00-05:00",
+  "nextAt": "2026-12-04T14:00:00-05:00",
   "notesDoc": {
    "docId": "14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc",
    "match": [
@@ -41,8 +41,8 @@
   "recurringEventId": null,
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "The 11/25 catch-up with Andy and Paul left no Gemini notes, and Friday's call was cancelled. Today's 1:00 audit draft review with the auditors is next; its agenda email is still an unsent draft. The regular Friday call returns Dec 4, four days before the board meeting.",
-  "updatedAt": "2026-11-30T16:48:36Z",
+  "summary": "Monday's audit draft review with the auditors agreed the treatments: Adidas uniforms as sponsorship income, the Randall's field cost moved to the Academy, the gala line removed. The auditors send a summary of changes by Friday. The regular Friday call returns Dec 4, four days before the board meeting.",
+  "updatedAt": "2026-11-30T20:52:20Z",
   "userEdited": false
  },
  "community-rec": {
@@ -95,7 +95,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "No notes from the 11/17 or 11/24 Rec/Class/Camp calls have reached Drive; the last are from 11/5. Tuesday's 10:00 agenda is now in the Community Programming notes doc, with the email to the group drafted. The December Classic tournament is being cancelled and the planning meeting is set for Dec 15.",
-  "updatedAt": "2026-11-30T16:48:36Z",
+  "updatedAt": "2026-11-30T20:52:20Z",
   "userEdited": false
  },
  "finance-weekly": {
@@ -145,8 +145,8 @@
   "recurringEventId": "6nc6i1n4kcjaak7pfr2nv8f5r5",
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "Monday's Finance Weekly is off the calendar, so the next time with Nirmala is her Tuesday 12/1 hour; its agenda is in the notes doc and the email is drafted. You owe her the showcase spending policy draft and the answers on accounting support and Bill.com. Academy revenue is heading $500,000–$600,000 under budget.",
-  "updatedAt": "2026-11-30T16:48:36Z",
+  "summary": "The next time with Nirmala is her Tuesday 12/1 hour; its agenda is in the notes doc and the email is drafted. From Monday's audit review she is reconciling Soccer Post uniform payments and splitting equipment expenses by program. You owe her the travel spending guidelines and the answers on accounting support and Bill.com.",
+  "updatedAt": "2026-11-30T20:52:20Z",
   "userEdited": false
  },
  "kyle-1on1": {
@@ -175,13 +175,13 @@
    "staffing"
   ],
   "lastHeld": {
-   "date": "2026-11-09",
+   "date": "2026-11-30",
    "noteId": "kyle-kushal",
    "title": "Kyle / Kushal 1:1",
    "url": "https://docs.google.com/document/d/1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4/edit"
   },
   "name": "Kyle / Kushal 1:1",
-  "nextAt": "2026-11-30T15:30:00-05:00",
+  "nextAt": "2026-12-07T14:00:00-05:00",
   "notesDoc": {
    "docId": "1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4",
    "match": [
@@ -197,8 +197,8 @@
   "recurringEventId": "dl8u6u3aa631dog9ncdpbfkrbk",
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "Kyle is back, and today's 1:1 runs 3:30–4:10, overlapping the 3:00 all-staff health plan review. The agenda is in the notes doc. Travel spending guidelines are the first thing to settle, with MLS NEXT Fest starting Dec 2.",
-  "updatedAt": "2026-11-30T16:48:36Z",
+  "summary": "Kyle is back and the first 1:1 since his leave ran this afternoon, 3:45–4:25. The notes so far: a $550–600k deficit, a finance hire likely in January, and KP to write the travel spending guidelines for Kyle and Nirmala. Next 1:1 is Mon 12/7.",
+  "updatedAt": "2026-11-30T20:52:20Z",
   "userEdited": false
  },
  "kyle-andy-weekly": {
@@ -233,8 +233,8 @@
   "recurringEventId": "86kib75mjqprf5pkuvckq8lv64",
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "Nothing is on your calendar for this series. Kyle is back on 11/29; what Andy needs from you now runs through Monday's audit draft review and the Friday finance call on Dec 4.",
-  "updatedAt": "2026-11-30T16:48:36Z",
+  "summary": "Nothing is on your calendar for this series. What Andy needs from you now runs through the auditors' summary of changes this week and the Friday finance call on Dec 4.",
+  "updatedAt": "2026-11-30T20:52:20Z",
   "userEdited": false
  },
  "ops-weekly": {
@@ -286,7 +286,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "On Tuesday's call KP and Mal agreed to cancel the December Classic tournament, hold weekday classes at Immaculate Conception until spring apart from one test day, and cut the St. Luke's spring Saturdays to 1–4 PM. Winter indoor space is treated as set; KP is totalling the cost of every indoor contract over the break and Mal is sending last year's Thompson Street and Charlton contracts. Next up: the community programming planning meeting on Dec 15 and the next Ops call on Wed 12/2.",
-  "updatedAt": "2026-11-30T16:48:36Z",
+  "updatedAt": "2026-11-30T20:52:20Z",
   "userEdited": false
  },
  "soccer-for-all": {
@@ -318,7 +318,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "The 11/18 committee meeting came off your calendar and no new date is set. The 11/19 SFA review agreed to count scholarships per program line; Nirmala is finalizing the SFA number with Simon for Morgan; Mal is adding about 60 missing names to her sheet and asking PlayMetrics how to report discounts. The Academy's 67 players include scholarship players, which skews the rate analysis.",
-  "updatedAt": "2026-11-30T16:48:36Z",
+  "updatedAt": "2026-11-30T20:52:20Z",
   "userEdited": false
  },
  "vendors": {
@@ -353,8 +353,8 @@
   "recurringEventId": null,
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "No vendor meeting is on the calendar for the next two weeks. Mal is asking Soccer Post about branded hats for coaches. Still open: the Adidas contract caps and how sponsorship credits are booked.",
-  "updatedAt": "2026-11-30T16:48:36Z",
+  "summary": "No vendor meeting is on the calendar for the next two weeks. Monday's audit review settled that Adidas uniforms are booked as sponsorship income; how Soccer Post credits are booked is still being checked. Mal is asking Soccer Post about branded hats for coaches. Still open: the Adidas contract caps.",
+  "updatedAt": "2026-11-30T20:52:20Z",
   "userEdited": false
  }
 }
