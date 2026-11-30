@@ -690,7 +690,7 @@
   "waitingSince": null
  },
  "c-mwzttgza-qh281": {
-  "area": null,
+  "area": "Facilities",
   "cats": [
    "fields"
   ],
@@ -732,10 +732,11 @@
   "status": "todo",
   "time": null,
   "title": "Finish setting up the Winter Facility Calcuations",
-  "updatedAt": "2026-11-28T03:04:04.917Z",
+  "updatedAt": "2026-11-30T03:03:00.784Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null
+  "waitingSince": null,
+  "project": "Fields and space"
  },
  "cafeteria-space-photo-jesse-gustavo": {
   "area": "Facilities",
