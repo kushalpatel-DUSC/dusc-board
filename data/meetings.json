@@ -95,9 +95,9 @@
   "recurringEventId": null,
   "seriesKey": null,
   "start": "2026-11-30T15:00:00-05:00",
-  "status": "upcoming",
+  "status": "past",
   "title": "2027 DUSC Health Insurance plan review",
-  "updatedAt": "2026-11-30T20:52:20Z",
+  "updatedAt": "2026-11-30T21:06:26Z",
   "userEdited": false
  },
  "07frft2mr8udu26ifr3qr603qk": {
@@ -321,7 +321,7 @@
   "agenda": [
    {
     "addedAt": "2026-11-27T10:51:21Z",
-    "done": false,
+    "done": true,
     "text": "Adjusting entries: pick the option for prior-year bookings"
    },
    {
@@ -331,7 +331,7 @@
    },
    {
     "addedAt": "2026-11-27T10:51:21Z",
-    "done": false,
+    "done": true,
     "text": "Adidas and Soccer Post sponsorship credits: how to book"
    },
    {
@@ -420,9 +420,9 @@
   "recurringEventId": null,
   "seriesKey": "board-checkins",
   "start": "2026-11-30T13:00:00-05:00",
-  "status": "upcoming",
+  "status": "past",
   "title": "Audit draft review",
-  "updatedAt": "2026-11-30T16:48:36Z",
+  "updatedAt": "2026-11-30T21:06:26Z",
   "userEdited": false
  },
  "2t97cp99fcjmoimt1qscon68qm": {

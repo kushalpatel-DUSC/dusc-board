@@ -1,4 +1,61 @@
 {
+ "2027-dusc-health-insurance-plan-review-2026-11-30": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "jennifer-send-benefit-materials-nirmala",
+    "note": "Several full-time staff were travelling and missed the call.",
+    "owner": "Jennifer",
+    "raised": "2026-11-30",
+    "text": "Jennifer (Paychex) to send the benefit plan presentation materials to Nirmala to pass on to staff"
+   },
+   {
+    "done": true,
+    "doneAt": "2026-11-30T21:06:26Z",
+    "due": null,
+    "id": "jennifer-confirm-enrollment-cutoff",
+    "note": "Confirmed by email after the call: 11:59 PM Eastern on December 4.",
+    "owner": "Jennifer",
+    "raised": "2026-11-30",
+    "text": "Jennifer (Paychex) to confirm the exact cutoff time for the December 4 enrollment deadline"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": "2026-12-04",
+    "id": "group-request-enrollment-extension",
+    "note": "Paul raised it with Jennifer; no extension confirmed yet.",
+    "owner": "TBD",
+    "raised": "2026-11-30",
+    "text": "Ask the insurer, through Paychex, for an enrollment extension beyond December 4 so travelling staff have time to sign up"
+   }
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-11-30",
+  "decisions": [],
+  "fileId": "17eKrT3yJ2g1N6gr4rMmaLukI2lGwKQEQ9dwAxtKT3_o",
+  "keyPoints": [
+   "Five Aetna plans: two MCP (PPO-style, out-of-network allowed) and three EPO (in-network only); the HDHP options pair with an HSA.",
+   "Enrollment is in Paychex Flex and closes December 4 (Paychex confirmed afterwards by email: 11:59 PM Eastern).",
+   "DUSC needs 7 of the 14 eligible full-time staff enrolled to meet the insurer's participation threshold.",
+   "Elections are pre-tax (Section 125): no dropping or changing a plan mid-year without a qualifying event.",
+   "Paychex Flex has a plan-recommendation tool (NIA), and staff can book time with a benefits specialist.",
+   "Many full-time staff are travelling this week, so the club wants more time than December 4."
+  ],
+  "kind": "Gemini meeting notes",
+  "modified": "2026-11-30T20:55:28.511Z",
+  "openQuestions": [
+   "Will the insurer extend the enrollment deadline beyond December 4?",
+   "Was the call recorded, so travelling staff can watch it?"
+  ],
+  "summary": "Jennifer from Paychex walked the full-time staff through the 2027 benefits: five Aetna medical plans plus the employee assistance, discount, HSA, disability and student-loan programs. Enrollment is through Paychex Flex and closes Friday December 4; DUSC needs at least 7 of the 14 eligible staff to sign up, and an extension has not been confirmed.",
+  "title": "2027 DUSC Health Insurance plan review — Nov 30 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/17eKrT3yJ2g1N6gr4rMmaLukI2lGwKQEQ9dwAxtKT3_o/edit?usp=drivesdk&ouid=114282482648379906347"
+ },
  "adidas-nov2": {
   "area": "Vendors",
   "date": "2026-11-02",
