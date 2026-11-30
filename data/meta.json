@@ -60,50 +60,38 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-11-30T10:51:42Z",
+  "at": "2026-11-30T16:48:36Z",
   "date": "2026-11-30",
   "items": [
    {
     "cardId": "open-enrollment-staff-notice",
     "mins": 30,
-    "start": "09:00",
+    "start": "12:00",
     "why": "Urgent: staff need it before the 3:00 review"
    },
    {
     "cardId": "c-mx2okfrw-v5c43",
     "mins": 30,
-    "start": "09:30",
+    "start": "12:30",
     "why": "Due today; short admin job"
    },
    {
     "cardId": "travel-spending-guidelines-kyle",
     "mins": 45,
-    "start": "10:30",
-    "why": "Draft to Nirmala this morning, then Kyle at 3:30"
-   },
-   {
-    "cardId": "finance-role-requirements",
-    "mins": 60,
-    "start": "11:15",
-    "why": "Overdue since Friday; December interviews depend on it"
-   },
-   {
-    "cardId": "winter-registration-process-email",
-    "mins": 45,
-    "start": "14:15",
-    "why": "Before Tuesday's 10:00 Rec call"
+    "start": "14:00",
+    "why": "Ready for Kyle at 3:30"
    }
   ],
   "later": [
    {
-    "cardId": "c-mwlfvkau-mmhwk",
+    "cardId": "finance-role-requirements",
     "date": "2026-12-01",
-    "why": "Follows the winter registration email"
+    "why": "Overdue since Friday; December interviews depend on it"
    },
    {
-    "cardId": "c-mwzttgza-qh281",
+    "cardId": "winter-registration-process-email",
     "date": "2026-12-01",
-    "why": "Feeds the indoor space total"
+    "why": "Raise at the 10:00 Rec call, then send"
    },
    {
     "cardId": "bofa-issue-fix",
@@ -111,14 +99,24 @@
     "why": "Raise it in Nirmala's Tuesday hour"
    },
    {
-    "cardId": "immaculate-conception-winter-bookings",
+    "cardId": "c-mwlfvkau-mmhwk",
     "date": "2026-12-02",
-    "why": "Confirm before the 1:30 Ops call"
+    "why": "Follows the winter registration email"
+   },
+   {
+    "cardId": "c-mwzttgza-qh281",
+    "date": "2026-12-02",
+    "why": "Feeds the indoor space total"
    },
    {
     "cardId": "indoor-space-budget-total",
     "date": "2026-12-02",
     "why": "Ops call at 1:30 needs the total"
+   },
+   {
+    "cardId": "immaculate-conception-winter-bookings",
+    "date": "2026-12-03",
+    "why": "Thursday has no meetings"
    },
    {
     "cardId": "credit-card-receipt-work",
@@ -127,11 +125,11 @@
    },
    {
     "cardId": "supply-db-rent-free-spaces",
-    "date": "2026-12-03",
-    "why": "Ready for Friday's Fields Committee meeting"
+    "date": "2026-12-04",
+    "why": "Before the 12:00 Fields Committee meeting"
    }
   ],
-  "summary": "Today turns on the 1:00 audit draft review and the 3:00 health plan review, with Kyle at 3:30. Finish the enrollment notice and the travel guidelines before the audit call, around your 10:00 pay guidelines block."
+  "summary": "The afternoon turns on the 1:00 audit draft review and the 3:00 health plan review. Get the enrollment notice out before 1:00 and the travel guidelines ready for Kyle at 3:30."
  },
  "inbox": {
   "added": 0,
@@ -242,7 +240,7 @@
    },
    {
     "label": "Today",
-    "text": "Get the showcase spending policy to Nirmala this morning; Sunday night's draft has only the $20-a-meal cap so far."
+    "text": "Get the showcase spending policy to Nirmala before the 1:00 audit call; the draft has only the $20-a-meal cap so far."
    },
    {
     "label": "Today",
@@ -262,7 +260,7 @@
   "deadlines": [
    {
     "date": "2026-11-30",
-    "label": "Showcase spending policy draft to Nirmala in the morning, sent out that afternoon",
+    "label": "Showcase spending policy draft to Nirmala, then sent out in the afternoon",
     "who": "KP, Nirmala"
    },
    {
@@ -347,10 +345,10 @@
    }
   ],
   "headline": "Today turns on the 1:00 audit draft review, then the 3:00 all-staff health plan review, which Kyle's 3:30 1:1 overlaps.",
-  "lastRun": "2026-11-30T10:51:42Z",
+  "lastRun": "2026-11-30T16:48:36Z",
   "lastRunStatus": "ok",
   "meetingsRefreshed": 14,
-  "notesScanned": 26,
+  "notesScanned": 24,
   "themes": [
    {
     "name": "Deficit and forecast",
@@ -362,7 +360,7 @@
    },
    {
     "name": "Showcase spending",
-    "text": "KP started the SFA showcase spending protocols Sunday night, with a $20 meal cap so far. Nirmala reviews the draft this morning and Kyle's 3:30 1:1 sets the travel guidelines."
+    "text": "KP started the SFA showcase spending protocols Sunday night, with a $20 meal cap so far. Nirmala reviews the draft today and Kyle's 3:30 1:1 sets the travel guidelines."
    },
    {
     "name": "Finance capacity",
