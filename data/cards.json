@@ -1899,7 +1899,7 @@
    "staff"
   ],
   "createdAt": "2026-11-24T19:07:18Z",
-  "doneAt": null,
+  "doneAt": "2026-11-30T03:11:29.671Z",
   "due": null,
   "id": "leo-expectations-followup",
   "note": "He was not on Tuesday's Rec call; Mal asked whether she or KP should follow up.",
@@ -1911,9 +1911,9 @@
   "raised": "2026-11-24",
   "source": "Ops Weekly Call — Nov 24 (Gemini)",
   "sourceUrl": "https://docs.google.com/document/d/13IW3tMS0oKvPntPj8vXqA5-p6_dI7hKrfCJv25YLxQE/edit?usp=drivesdk&ouid=114282482648379906347",
-  "status": "todo",
+  "status": "done",
   "title": "Follow up with Leo about what is expected of him in the media role",
-  "updatedAt": "2026-11-25T04:11:40.079Z",
+  "updatedAt": "2026-11-30T03:11:29.671Z",
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
