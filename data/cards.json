@@ -1524,6 +1524,32 @@
   "updatedAt": "2026-11-04T23:45:00Z",
   "userEdited": false
  },
+ "ga-showcase-coach-budget-review": {
+  "cats": [
+   "finance",
+   "academy"
+  ],
+  "createdAt": "2026-12-01T20:51:57Z",
+  "doneAt": null,
+  "due": null,
+  "id": "ga-showcase-coach-budget-review",
+  "note": "Coach costs were budgeted at $4,000 per coach; the GA summer showcase ran about $20,000 over.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Budget gap and costs",
+  "raised": "2026-12-01",
+  "source": "Recurring Finance meeting — Dec 1 (Gemini)",
+  "sourceUrl": "https://docs.google.com/document/d/1KTTulmmGitRFXOdVv0IungKhjSnHUYOO_fmSWTimm7o/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Review the GA showcase coach budget for discrepancies and overruns",
+  "triage": "new",
+  "updatedAt": "2026-12-01T20:51:57Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "ga-showcase-overrun": {
   "area": "Finance",
   "cats": [
@@ -2313,6 +2339,31 @@
   "triage": null,
   "updatedAt": "2026-11-25T04:06:25.989Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "onboarding-new-hire-procedures": {
+  "cats": [
+   "staff"
+  ],
+  "createdAt": "2026-12-01T20:51:57Z",
+  "doneAt": null,
+  "due": null,
+  "id": "onboarding-new-hire-procedures",
+  "note": null,
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Staff and HR",
+  "raised": "2026-12-01",
+  "source": "Recurring Finance meeting — Dec 1 (Gemini)",
+  "sourceUrl": "https://docs.google.com/document/d/1KTTulmmGitRFXOdVv0IungKhjSnHUYOO_fmSWTimm7o/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Review the procedures for onboarding and managing new hires",
+  "triage": "new",
+  "updatedAt": "2026-12-01T20:51:57Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
@@ -3215,6 +3266,31 @@
   "title": "Build the supply-vs-demand dashboard: aggregate field-unit hours and expense across all locations, split December vs Jan–Mar and weekday vs weekend, with locked-in % and cost per unit",
   "updatedAt": "2026-11-18T04:45:02.032Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "text-paul-leanne-club-card": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-12-01T20:51:57Z",
+  "doneAt": null,
+  "due": null,
+  "id": "text-paul-leanne-club-card",
+  "note": "Only the amount currently due on the card account was paid last week.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Policies and controls",
+  "raised": "2026-12-01",
+  "source": "Recurring Finance meeting — Dec 1 (Gemini)",
+  "sourceUrl": "https://docs.google.com/document/d/1KTTulmmGitRFXOdVv0IungKhjSnHUYOO_fmSWTimm7o/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Text Paul to settle the approval and payment needed so Leanne's club credit card can be used",
+  "triage": "new",
+  "updatedAt": "2026-12-01T20:51:57Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },

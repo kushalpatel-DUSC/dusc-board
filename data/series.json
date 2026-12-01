@@ -41,8 +41,8 @@
   "recurringEventId": null,
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "Monday's audit draft review with the auditors agreed the treatments: Adidas uniforms as sponsorship income, the Randall's field cost moved to the Academy, the gala line removed. The auditors send a summary of changes by Friday. The regular Friday call returns Dec 4, four days before the board meeting.",
-  "updatedAt": "2026-12-01T16:49:18Z",
+  "summary": "Monday's audit draft review agreed the treatments, and the auditors send a summary of changes by Friday. Nirmala is compiling answers to Andy's audit questions. The regular Friday call returns Dec 4, four days before the board meeting.",
+  "updatedAt": "2026-12-01T20:51:57Z",
   "userEdited": false
  },
  "community-rec": {
@@ -94,8 +94,8 @@
   "recurringEventId": "68tduhijb4iokfbtn99ujkhvku_R20261117T150000",
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "This morning's 12/1 Rec/Class/Camp call has no notes in Drive yet; the last are still from 11/5. The December Classic tournament is being cancelled and the planning meeting is set for Dec 15. Next call is Tue 12/8.",
-  "updatedAt": "2026-12-01T16:49:18Z",
+  "summary": "This morning's 12/1 Rec/Class/Camp call has no notes in Drive yet; the last are still from 11/5. The December Classic tournament is cancelled, and Mal's in-person planning meeting is Dec 15 at 1:00. Next call is Tue 12/8.",
+  "updatedAt": "2026-12-01T20:51:57Z",
   "userEdited": false
  },
  "finance-weekly": {
@@ -122,13 +122,13 @@
    "Bank of America"
   ],
   "lastHeld": {
-   "date": "2026-11-24",
-   "noteId": "recurring-finance-2026-11-24",
-   "title": "Recurring Finance meeting — Nov 24 (Gemini notes)",
-   "url": "https://docs.google.com/document/d/1tBnTcpprg46XtzaYn-ZhXctZiMfxIKWqFVcXVOOTtqc/edit?usp=drivesdk&ouid=114282482648379906347"
+   "date": "2026-12-01",
+   "noteId": "recurring-finance-2026-12-01",
+   "title": "Recurring Finance meeting — Dec 1 (Gemini notes)",
+   "url": "https://docs.google.com/document/d/1KTTulmmGitRFXOdVv0IungKhjSnHUYOO_fmSWTimm7o/edit?usp=drivesdk&ouid=114282482648379906347"
   },
   "name": "Finance Weekly (Nirmala)",
-  "nextAt": "2026-12-01T13:30:00-05:00",
+  "nextAt": "2026-12-07T13:30:00-05:00",
   "notesDoc": {
    "docId": "11vtYiwpOpm4eid8Z6-LUL0NpH_jIqk3uyd0Kg4qVkhc",
    "match": [
@@ -145,8 +145,8 @@
   "recurringEventId": "6nc6i1n4kcjaak7pfr2nv8f5r5",
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "You meet Nirmala today at 1:30; the agenda is in the notes doc and the email is drafted. From Monday's audit review she is reconciling Soccer Post uniform payments and splitting equipment expenses by program. You owe her the travel spending guidelines and the answers on accounting support and Bill.com.",
-  "updatedAt": "2026-12-01T16:49:18Z",
+  "summary": "Tuesday's hour with Nirmala found the audit nearly finished and put the forecast deficit at $500,000 to $600,000. She is compiling answers to Andy's audit questions and handling the PDM paperwork; you owe a text to Paul and a review of the GA showcase coach budget. Next is Mon 12/7, the day before the board meets.",
+  "updatedAt": "2026-12-01T20:51:57Z",
   "userEdited": false
  },
  "kyle-1on1": {
@@ -197,8 +197,8 @@
   "recurringEventId": "dl8u6u3aa631dog9ncdpbfkrbk",
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "The first 1:1 since Kyle's leave ran Monday 11/30: a $550–600k deficit, a finance hire likely in January, KP to write the travel spending guidelines, and Jason to send a clear tryout email. KP has answered Kyle's dashboard access comment with \"Try now\". Next 1:1 is Mon 12/7.",
-  "updatedAt": "2026-12-01T16:49:18Z",
+  "summary": "The first 1:1 since Kyle's leave ran Monday 11/30: a $550–600k deficit, a finance hire likely in January, KP to write the travel spending guidelines, and Jason to send a clear tryout email. Kyle's program dashboard access is still being sorted in the doc comments. Next 1:1 is Mon 12/7.",
+  "updatedAt": "2026-12-01T20:51:57Z",
   "userEdited": false
  },
  "kyle-andy-weekly": {
@@ -234,7 +234,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "Nothing is on your calendar for this series. What Andy needs from you now runs through the auditors' summary of changes this week and the Friday finance call on Dec 4.",
-  "updatedAt": "2026-12-01T16:49:18Z",
+  "updatedAt": "2026-12-01T20:51:57Z",
   "userEdited": false
  },
  "ops-weekly": {
@@ -286,7 +286,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "On the 11/24 call KP and Mal agreed to cancel the December Classic tournament, hold weekday classes at Immaculate Conception until spring apart from one test day, and cut the St. Luke's spring Saturdays to 1–4 PM. KP owes the total cost of every indoor contract. Wednesday's 12/2 agenda is in the Ops Meeting notes doc; Leanne has declined that call.",
-  "updatedAt": "2026-12-01T16:49:18Z",
+  "updatedAt": "2026-12-01T20:51:57Z",
   "userEdited": false
  },
  "soccer-for-all": {
@@ -318,7 +318,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "The 11/18 committee meeting came off your calendar and no new date is set. The 11/19 SFA review agreed to count scholarships per program line; Nirmala is finalizing the SFA number with Simon for Morgan; Mal is adding about 60 missing names to her sheet and asking PlayMetrics how to report discounts. The Academy's 67 players include scholarship players, which skews the rate analysis.",
-  "updatedAt": "2026-12-01T16:49:18Z",
+  "updatedAt": "2026-12-01T20:51:57Z",
   "userEdited": false
  },
  "vendors": {
@@ -354,7 +354,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "No vendor meeting is on the calendar for the next two weeks. Monday's audit review settled that Adidas uniforms are booked as sponsorship income; how Soccer Post credits are booked is still being checked. Mal is asking Soccer Post about branded hats for coaches. Still open: the Adidas contract caps.",
-  "updatedAt": "2026-12-01T16:49:18Z",
+  "updatedAt": "2026-12-01T20:51:57Z",
   "userEdited": false
  }
 }

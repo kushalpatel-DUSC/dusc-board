@@ -1493,13 +1493,13 @@
    "Kyle commented Dec 1 that the program dashboard password did not work; KP replied \"Try now\"."
   ],
   "kind": "Running 1:1 notes",
-  "modified": "2026-12-01T15:08:34.422Z",
+  "modified": "2026-12-01T18:17:47.814Z",
   "openQuestions": [
    "Who owns the Adidas promo re-negotiation with Joe while Kyle is away?",
    "Which roles need replacing, and with whom?",
    "Who runs Compensation and makes key decisions?"
   ],
-  "summary": "Running 1:1 notes with Kyle. Since Monday's meeting: Jason is to send one clear tryout email, and KP has answered Kyle's comment about program dashboard access with \"Try now\".",
+  "summary": "Running 1:1 notes with Kyle. Since Monday's meeting: Jason is to send one clear tryout email, and KP has replied again to Kyle's comment that program dashboard access did not work.",
   "title": "Kyle / Kushal 1:1",
   "url": "https://docs.google.com/document/d/1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4/edit"
  },
@@ -1562,23 +1562,26 @@
  },
  "nirmala-finance-weekly": {
   "actions": [],
-  "area": "Finance",
-  "date": "2026-11-24",
+  "cats": [
+   "finance"
+  ],
+  "date": "2026-12-01",
   "decisions": [
+   "Showcase and travel spending needs approval beforehand, not retroactive sign-off.",
    "Showcase spending policy: KP drafts it over the break and Nirmala reviews it Monday morning.",
    "Use QuickBooks, not PlayMetrics, as the source for financial figures."
   ],
   "fileId": "11vtYiwpOpm4eid8Z6-LUL0NpH_jIqk3uyd0Kg4qVkhc",
   "keyPoints": [
-   "Recaps of Nov 2, 3, 16, 17 and 24 are filled in from the Gemini notes of each call.",
-   "The open-items list at the top carries every unfinished to-do for KP and Nirmala, newest first.",
-   "Latest recap (Nov 24): Academy revenue projected $500,000 to $600,000 under budget; October package complete.",
-   "Bill.com at $337 a month and part-time accounting support through year-end are both still undecided."
+   "Recaps run from Nov 2 to Dec 1, each filled in from the Gemini notes of that call.",
+   "The open-items list at the top carries every unfinished to-do for KP and Nirmala.",
+   "Latest recap (Dec 1): audit nearly finished; forecast deficit $500,000 to $600,000; winter showcase projected at 40 girls.",
+   "The Mon Nov 30 Finance Weekly section is empty; that call came off the calendar."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-11-30T10:48:58.293Z",
+  "modified": "2026-12-01T20:23:27.270Z",
   "openQuestions": [],
-  "summary": "The new shared notes doc for the Monday and Tuesday calls with Nirmala. It holds recaps of the five November meetings and one open-items list; future agendas and recaps land here.",
+  "summary": "The shared notes doc for the Monday and Tuesday calls with Nirmala. The Dec 1 section now has its recap, one decision and five action items; nothing was typed under the agenda topics.",
   "title": "Nirmala Finance Weekly (running notes)",
   "url": "https://docs.google.com/document/d/11vtYiwpOpm4eid8Z6-LUL0NpH_jIqk3uyd0Kg4qVkhc/edit"
  },
@@ -2651,6 +2654,54 @@
   "summary": "Nirmala's Tuesday finance hour with KP. The October package is done, Academy revenue is heading well under budget, and Nirmala presents the audit adjusting entries on Monday.",
   "title": "Recurring Finance meeting — Nov 24 (Gemini notes)",
   "url": "https://docs.google.com/document/d/1tBnTcpprg46XtzaYn-ZhXctZiMfxIKWqFVcXVOOTtqc/edit?usp=drivesdk&ouid=114282482648379906347"
+ },
+ "recurring-finance-2026-12-01": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "nirmala-process-pdm-paperwork",
+    "note": null,
+    "owner": "Nirmala",
+    "raised": "2026-12-01",
+    "text": "Nirmala to process the PDM paperwork and requirements"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "nirmala-andy-audit-questions-evidence",
+    "note": null,
+    "owner": "Nirmala",
+    "raised": "2026-12-01",
+    "text": "Nirmala to compile answers and supporting evidence for Andy's list of audit questions"
+   }
+  ],
+  "cats": [
+   "finance"
+  ],
+  "date": "2026-12-01",
+  "decisions": [
+   "Showcase and travel spending needs approval beforehand, not retroactive sign-off."
+  ],
+  "fileId": "1KTTulmmGitRFXOdVv0IungKhjSnHUYOO_fmSWTimm7o",
+  "keyPoints": [
+   "The audit is nearly finished; Nirmala is answering Andy's questions on sponsorship breakdowns and showcase invoices.",
+   "GA summer showcase ran about $20,000 over budget; MLS Next Fest was $5,000 in the green.",
+   "Winter showcase projection dropped from 55 girls to 40.",
+   "The $59,000 hotel down payment invoice has almost no line-item detail; Nirmala will analyze it.",
+   "Forecast annual deficit is $500,000 to $600,000; PDM policies get addressed for spring."
+  ],
+  "kind": "Gemini meeting notes",
+  "modified": "2026-12-01T19:26:45.448Z",
+  "openQuestions": [
+   "Where did the $4,000-per-coach showcase budget come from, and what revenue covers it?",
+   "What does the $59,000 showcase hotel down payment cover, line by line?"
+  ],
+  "summary": "Nirmala's Tuesday finance hour with KP. The audit is nearly finished, the forecast deficit stands at $500,000 to $600,000, and the winter showcase is now projected at 40 players.",
+  "title": "Recurring Finance meeting — Dec 1 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/1KTTulmmGitRFXOdVv0IungKhjSnHUYOO_fmSWTimm7o/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "sfa-review-2026-11-19": {
   "actions": [
