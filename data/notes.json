@@ -47,7 +47,7 @@
    "Many full-time staff are travelling this week, so the club wants more time than December 4."
   ],
   "kind": "Gemini meeting notes",
-  "modified": "2026-11-30T20:55:28.511Z",
+  "modified": "2026-11-30T21:41:12.309Z",
   "openQuestions": [
    "Will the insurer extend the enrollment deadline beyond December 4?",
    "Was the call recorded, so travelling staff can watch it?"
@@ -1456,6 +1456,26 @@
     "owner": "TBD",
     "raised": "2026-11-09",
     "text": "Re-negotiate the Adidas promo with Joe"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "jason-tryout-info-email",
+    "note": "From the Nov 30 1:1: different stories about the tryouts were going round.",
+    "owner": "TBD",
+    "raised": "2026-11-30",
+    "text": "Jason Orban to send one clear tryout information email to promote the open roster spots"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "kyle-dashboard-access",
+    "note": "Kyle's comment on the notes doc, Dec 1; no owner written down.",
+    "owner": "TBD",
+    "raised": "2026-12-01",
+    "text": "Get Kyle into the program dashboard: he commented that the password in the 1:1 notes did not work"
    }
   ],
   "cats": [
@@ -1468,18 +1488,18 @@
   "keyPoints": [
    "Club financial picture shared with Kyle: looking at a $550–600k deficit.",
    "Finance hire is likely January; the job description is being finalized and goes out shortly.",
-   "Jason Orban raised tryouts; some teams have rosters with open spots.",
+   "Tryouts to fill open roster spots: Jason Orban is to send one clear email to promote them.",
    "KP will write the travel spending guidelines and send them to Kyle and Nirmala for review.",
-   "MLS NEXT Fest, Byga, media responsibilities and fundraising are listed with no notes yet."
+   "Kyle commented on Dec 1 that the program dashboard password in the notes did not work."
   ],
   "kind": "Running 1:1 notes",
-  "modified": "2026-11-30T19:39:49.021Z",
+  "modified": "2026-12-01T08:24:26.400Z",
   "openQuestions": [
    "Who owns the Adidas promo re-negotiation with Joe while Kyle is away?",
    "Which roles need replacing, and with whom?",
    "Who runs Compensation and makes key decisions?"
   ],
-  "summary": "Running 1:1 notes with Kyle. Today's section now has notes: a $550–600k deficit, a finance hire likely in January, and KP to write the travel spending guidelines for Kyle and Nirmala.",
+  "summary": "Running 1:1 notes with Kyle. Since Monday's meeting: Jason is to send one clear tryout email, and Kyle commented that the program dashboard password did not work for him.",
   "title": "Kyle / Kushal 1:1",
   "url": "https://docs.google.com/document/d/1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4/edit"
  },
@@ -1903,7 +1923,7 @@
    "GA Winter Showcase has taken in about $54,000; the spend is still to be added up."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-11-24T18:47:33.342Z",
+  "modified": "2026-12-01T10:49:04.321Z",
   "openQuestions": [
    "What do Thompson Street and Charlton cost this winter?",
    "How much has the GA Winter Showcase cost against the $54,000 taken in?",

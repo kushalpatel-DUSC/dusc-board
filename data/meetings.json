@@ -686,10 +686,6 @@
      "why": "Carried from Nov 16"
     },
     {
-     "text": "Bank of America issue: who can speak to the bank",
-     "why": "Your card · due Nov 27"
-    },
-    {
      "text": "Soccer Post uniform payments: reconciled against the invoices?",
      "why": "Audit review · Nov 30"
     },
@@ -700,6 +696,10 @@
     {
      "text": "Travel spending guidelines: Nirmala's review before Fest travel",
      "why": "Kyle 1:1 · Nov 30"
+    },
+    {
+     "text": "Health plan enrollment: sign-ups against the 7 needed",
+     "why": "Enrollment closes Dec 4"
     }
    ],
    "highlights": [
@@ -716,10 +716,10 @@
     "Accounting support: Andy and Paul's answer and what happens before January",
     "Bill.com: go or no-go for January",
     "JetBlue showcase flights, about $40,000: recorded yet?",
-    "SFA number for Morgan and the benefit reconciliation report"
+    "Health plan enrollment: sign-ups against the 7 needed by Dec 4"
    ],
-   "summary": "Nirmala's Tuesday hour, a week before the Dec 8 board meeting and a day after the audit draft review. The agenda is in the notes doc and the email is drafted.",
-   "updatedAt": "2026-11-30T20:52:20Z"
+   "summary": "Nirmala's Tuesday hour, today at 1:30, a week before the Dec 8 board meeting and a day after the audit draft review. The agenda is in the notes doc; the email is still a draft.",
+   "updatedAt": "2026-12-01T10:51:11Z"
   },
   "prework": {
    "at": "2026-11-30T10:51:42Z",
@@ -737,7 +737,7 @@
   "start": "2026-12-01T13:30:00-05:00",
   "status": "upcoming",
   "title": "Recurring Finance meeting",
-  "updatedAt": "2026-11-30T20:52:20Z",
+  "updatedAt": "2026-12-01T10:51:11Z",
   "userEdited": false
  },
  "3lmv8ac6ne8fg7slprqv293vkr_20261208T183000Z": {
@@ -805,14 +805,14 @@
     "W9s and the 1099 spreadsheet (due Jan 15)"
    ],
    "summary": "Nirmala's Tuesday hour on the day of the Dec 8 board meeting. Last check of the forecast and audit numbers, and where accounting support and Bill.com stand.",
-   "updatedAt": "2026-11-30T20:52:20Z"
+   "updatedAt": "2026-12-01T10:51:11Z"
   },
   "recurringEventId": "3lmv8ac6ne8fg7slprqv293vkr",
   "seriesKey": "finance-weekly",
   "start": "2026-12-08T13:30:00-05:00",
   "status": "upcoming",
   "title": "Recurring Finance meeting",
-  "updatedAt": "2026-11-30T20:52:20Z",
+  "updatedAt": "2026-12-01T10:51:11Z",
   "userEdited": false
  },
  "3spidcv3apv6c4nbe6v6ircb0n": {
@@ -979,14 +979,14 @@
     "Decision and next step after this call"
    ],
    "summary": "Follow-up call with Playbook AI after the 11/24 demo, set up by Playbook. It sits on top of the 1:30 Finance Weekly with Nirmala, so one of the two has to move.",
-   "updatedAt": "2026-11-30T20:52:20Z"
+   "updatedAt": "2026-12-01T10:51:11Z"
   },
   "recurringEventId": null,
   "seriesKey": null,
   "start": "2026-12-14T13:30:00-05:00",
   "status": "upcoming",
   "title": "DUSC X Playbook AI",
-  "updatedAt": "2026-11-30T20:52:20Z",
+  "updatedAt": "2026-12-01T10:51:11Z",
   "userEdited": false
  },
  "5ggpj9v40a2q324at6j3n9ekvb": {
@@ -1264,8 +1264,44 @@
   "userEdited": false
  },
  "606at15gvqj7ouob03ih8mg854_20261202T183000Z": {
-  "agenda": [],
-  "agendaUpdatedAt": null,
+  "agenda": [
+   {
+    "addedAt": "2026-12-01T10:51:11Z",
+    "done": false,
+    "text": "Thompson Street and Charlton: last year's contracts and prices"
+   },
+   {
+    "addedAt": "2026-12-01T10:51:11Z",
+    "done": false,
+    "text": "St. Luke's spring contract, Saturdays 1–4 PM: signed?"
+   },
+   {
+    "addedAt": "2026-12-01T10:51:11Z",
+    "done": false,
+    "text": "January–February indoor schedule: released?"
+   },
+   {
+    "addedAt": "2026-12-01T10:51:11Z",
+    "done": false,
+    "text": "Winter space tracker and contracts folder: up to date?"
+   },
+   {
+    "addedAt": "2026-12-01T10:51:11Z",
+    "done": false,
+    "text": "Winter indoor space budget: the full total"
+   },
+   {
+    "addedAt": "2026-12-01T10:51:11Z",
+    "done": false,
+    "text": "Pier 40 Indoor Dec 5–6: what runs there"
+   },
+   {
+    "addedAt": "2026-12-01T10:51:11Z",
+    "done": false,
+    "text": "Parks spring permit renewals: submitted before Dec 14?"
+   }
+  ],
+  "agendaUpdatedAt": "2026-12-01T10:51:11Z",
   "attendees": [
    {
     "email": "malorie.warents@dusc.net",
@@ -1288,32 +1324,20 @@
    },
    "draftAgenda": [
     {
-     "text": "Thompson Street and Charlton: last year's contracts and prices",
-     "why": "Carried from Nov 24"
+     "text": "Dec 15 community programming meeting: what everyone brings",
+     "why": "Your card · due Dec 3"
     },
     {
-     "text": "St. Luke's spring contract, Saturdays 1–4 PM: signed?",
-     "why": "Carried from Nov 24"
-    },
-    {
-     "text": "January–February indoor schedule: released?",
-     "why": "Leanne · due Nov 25"
-    },
-    {
-     "text": "Winter space tracker and contracts folder: up to date?",
-     "why": "Mal · open since October"
-    },
-    {
-     "text": "Winter indoor space budget: the full total",
+     "text": "Leo and Liam: roles and a regular media planning meeting",
      "why": "Your card"
     },
     {
-     "text": "Pier 40 Indoor Dec 5–6: what runs there",
-     "why": "Open to-do · Dec 5"
+     "text": "Showcase travel: spending guidelines in place for the Fest",
+     "why": "Your card · due Nov 27"
     },
     {
-     "text": "Parks spring permit renewals: submitted before Dec 14?",
-     "why": "Club calendar · Dec 14"
+     "text": "Branded coach hats: Soccer Post's answer",
+     "why": "Mal · open since Nov 18"
     }
    ],
    "highlights": [
@@ -1332,15 +1356,26 @@
     "Showcase travel: the new spending policy, MLS Next Fest Dec 1–13",
     "Pier 40 Indoor Dec 5–6: is anything booked into it?"
    ],
-   "summary": "First Ops call after Thanksgiving, with the Academy outdoors on the HRPT permit. Bring the full indoor space cost and settle the Little Red prices and the St. Luke's contract.",
-   "updatedAt": "2026-11-30T20:52:20Z"
+   "summary": "First Ops call after Thanksgiving, Wednesday at 1:30. The agenda is now in the Ops Meeting notes doc and the email to Mal and Leanne is drafted; bring the full indoor space cost.",
+   "updatedAt": "2026-12-01T10:51:11Z"
+  },
+  "prework": {
+   "at": "2026-12-01T10:51:11Z",
+   "docKind": "notes",
+   "docTitle": "DUSC Ops Meeting",
+   "docUrl": "https://docs.google.com/document/d/1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg/edit",
+   "draftUrl": "https://mail.google.com/mail/#all?compose=thread-f:1883370584536481752%2Bmsg-a:r8407529762929658671",
+   "items": 7,
+   "note": null,
+   "subject": "Agenda for Wed Dec 2, 1:30 PM: Ops Weekly Call",
+   "to": 2
   },
   "recurringEventId": "606at15gvqj7ouob03ih8mg854_R20261111T183000",
   "seriesKey": "ops-weekly",
   "start": "2026-12-02T13:30:00-05:00",
   "status": "upcoming",
   "title": "Ops Weekly Call",
-  "updatedAt": "2026-11-30T20:52:20Z",
+  "updatedAt": "2026-12-01T10:51:11Z",
   "userEdited": false
  },
  "606at15gvqj7ouob03ih8mg854_20261209T183000Z": {
@@ -1393,11 +1428,11 @@
     }
    ],
    "highlights": [
+    "The Wed 12/2 call comes first; no notes from it yet — this is from 11/24.",
     "Decided 11/24: cancel the December Classic tournament; KP emails Oumou.",
     "Decided 11/24: hold weekday classes at Immaculate Conception until spring, apart from testing one day.",
     "KP: total every winter indoor contract over the break.",
-    "Mal: forward last year's Thompson Street and Charlton contracts; chase St. Luke's on the spring contract, Saturdays 1–4 PM.",
-    "KP: set up a meeting with Leo and Liam on their roles; email the group what to bring on Dec 15."
+    "Mal: forward last year's Thompson Street and Charlton contracts; chase St. Luke's on the spring contract, Saturdays 1–4 PM."
    ],
    "oneLine": "Parks spring permit renewals close Dec 14 — confirm they are submitted.",
    "suggested": [
@@ -1408,14 +1443,14 @@
     "Parks spring permit renewals: submitted before Dec 14?"
    ],
    "summary": "Second Ops call of December, a week before the Dec 15 community programming meeting and five days before Parks permit renewals close. Prep will sharpen after the Dec 2 call.",
-   "updatedAt": "2026-11-30T20:52:20Z"
+   "updatedAt": "2026-12-01T10:51:11Z"
   },
   "recurringEventId": "606at15gvqj7ouob03ih8mg854_R20261111T183000",
   "seriesKey": "ops-weekly",
   "start": "2026-12-09T13:30:00-05:00",
   "status": "upcoming",
   "title": "Ops Weekly Call",
-  "updatedAt": "2026-11-30T20:52:20Z",
+  "updatedAt": "2026-12-01T10:51:11Z",
   "userEdited": false
  },
  "68tduhijb4iokfbtn99ujkhvku_20261117T150000Z": {
@@ -1710,8 +1745,8 @@
     "Summer Camp 2027: fees by early January (10% sibling discount, one-month early bird)",
     "Pier 40 Indoor on Dec 5–6: is Rec using it?"
    ],
-   "summary": "First Rec/Class/Camp call after Thanksgiving, with winter Rec five weeks out. The agenda is now in the Community Programming notes doc and the email to the group is drafted.",
-   "updatedAt": "2026-11-30T20:52:20Z"
+   "summary": "Today's 10:00 Rec/Class/Camp call, the first after Thanksgiving, with winter Rec five weeks out. The agenda is in the Community Programming notes doc; the email to the group is still a draft.",
+   "updatedAt": "2026-12-01T10:51:11Z"
   },
   "prework": {
    "at": "2026-11-30T10:51:42Z",
@@ -1729,7 +1764,7 @@
   "start": "2026-12-01T10:00:00-05:00",
   "status": "upcoming",
   "title": "Rec/Class/Camp Weekly Call",
-  "updatedAt": "2026-11-30T20:52:20Z",
+  "updatedAt": "2026-12-01T10:51:11Z",
   "userEdited": false
  },
  "68tduhijb4iokfbtn99ujkhvku_20261208T150000Z": {
@@ -1775,14 +1810,6 @@
    {
     "email": "kyle.hagenburger@dusc.net",
     "name": "Kyle Hagenburger"
-   },
-   {
-    "email": "leocontesoccer@gmail.com",
-    "name": "Leo Conte"
-   },
-   {
-    "email": "liamgeorge9@gmail.com",
-    "name": "Liam George"
    }
   ],
   "end": "2026-12-08T10:30:00-05:00",
@@ -1832,14 +1859,14 @@
     "Dec 15 planning meeting: what each person brings"
    ],
    "summary": "Rec/Class/Camp call on the morning of the Dec 8 board meeting, a month before winter Rec starts. Check winter registrations and coach cover, and that Summer Camp 2027 fees are on track.",
-   "updatedAt": "2026-11-30T20:52:20Z"
+   "updatedAt": "2026-12-01T10:51:11Z"
   },
-  "recurringEventId": "68tduhijb4iokfbtn99ujkhvku_R20261124T150000",
+  "recurringEventId": "68tduhijb4iokfbtn99ujkhvku_R20261208T150000",
   "seriesKey": "community-rec",
   "start": "2026-12-08T10:00:00-05:00",
   "status": "upcoming",
   "title": "Rec/Class/Camp Weekly Call",
-  "updatedAt": "2026-11-30T20:52:20Z",
+  "updatedAt": "2026-12-01T10:51:11Z",
   "userEdited": false
  },
  "6bilrcbmht23o43aqm033ongef": {
@@ -2165,14 +2192,14 @@
     "W9s and the 1099 spreadsheet (due Jan 15)"
    ],
    "summary": "Monday half-hour with Nirmala, the day before the Dec 8 board meeting. Make sure the forecast numbers and the audit are ready to present.",
-   "updatedAt": "2026-11-30T20:52:20Z"
+   "updatedAt": "2026-12-01T10:51:11Z"
   },
   "recurringEventId": "6nc6i1n4kcjaak7pfr2nv8f5r5",
   "seriesKey": "finance-weekly",
   "start": "2026-12-07T13:30:00-05:00",
   "status": "upcoming",
   "title": "Finance Weekly",
-  "updatedAt": "2026-11-30T20:52:20Z",
+  "updatedAt": "2026-12-01T10:51:11Z",
   "userEdited": false
  },
  "6nc6i1n4kcjaak7pfr2nv8f5r5_20261214T183000Z": {
@@ -2227,14 +2254,14 @@
     "W9s and the 1099 spreadsheet (due Jan 15)"
    ],
    "summary": "Monday half-hour with Nirmala, the first after the Dec 8 board meeting. It clashes with the 1:30 Playbook AI call. Prep will sharpen after the board meets.",
-   "updatedAt": "2026-11-30T20:52:20Z"
+   "updatedAt": "2026-12-01T10:51:11Z"
   },
   "recurringEventId": "6nc6i1n4kcjaak7pfr2nv8f5r5",
   "seriesKey": "finance-weekly",
   "start": "2026-12-14T13:30:00-05:00",
   "status": "upcoming",
   "title": "Finance Weekly",
-  "updatedAt": "2026-11-30T20:52:20Z",
+  "updatedAt": "2026-12-01T10:51:11Z",
   "userEdited": false
  },
  "6r62hg7622qnio2m620uci69or": {
@@ -2255,21 +2282,29 @@
   "htmlLink": "https://www.google.com/calendar/event?eid=NnI2MmhnNzYyMnFuaW8ybTYyMHVjaTY5b3Iga3VzaGFsLnBhdGVsQGR1c2MubmV0&ctz=America/New_York",
   "meetUrl": "https://meet.google.com/ehh-qzcj-rbz",
   "prep": {
-   "highlights": [],
+   "basedOn": null,
+   "draftAgenda": [],
+   "highlights": [
+    "No earlier notes with Manhattan University; the Academy used Gaelic Park this fall.",
+    "KP: your open card is to meet Tom about spring field access and propose paying to secure more time.",
+    "KP: Manhattan University's fall and spring hours still have to go into the supply database."
+   ],
+   "oneLine": "Ask what spring time is available at Gaelic Park and offer to pay to secure more.",
    "suggested": [
     "Spring field access at Gaelic Park: what time is available",
     "Propose paying to secure more time",
     "Turf renovation timing and how it affects spring",
     "What a longer-term partnership could look like for both sides"
    ],
-   "summary": "First call with Tom Giovatto (Manhattan University men's soccer) and Jason Orban on the DUSC–Manhattan University relationship, after the Academy's use of Gaelic Park this fall. It is the meeting your open card on spring field access has been waiting for."
+   "summary": "First call with Tom Giovatto of Manhattan University and Jason Orban, after the Academy's use of Gaelic Park this fall. It is the meeting your open card on spring field access has been waiting for.",
+   "updatedAt": "2026-12-01T10:51:11Z"
   },
   "recurringEventId": null,
   "seriesKey": null,
   "start": "2026-12-04T13:00:00-05:00",
   "status": "upcoming",
   "title": "DUSC + Manhattan University Initial",
-  "updatedAt": "2026-12-01T03:05:38Z",
+  "updatedAt": "2026-12-01T10:51:11Z",
   "userEdited": false
  },
  "70lljkejnn3us5i0v89naed5q0_20261113T190000Z": {
@@ -2537,14 +2572,14 @@
     "Healthcare enrollment result and the holiday bonus decision"
    ],
    "summary": "Last Friday call before the Dec 8 board meeting. Lock the financial forecast and performance summary, and confirm the audit is ready to present.",
-   "updatedAt": "2026-11-30T20:52:20Z"
+   "updatedAt": "2026-12-01T10:51:11Z"
   },
   "recurringEventId": "70lljkejnn3us5i0v89naed5q0",
   "seriesKey": "board-checkins",
   "start": "2026-12-04T14:00:00-05:00",
   "status": "upcoming",
   "title": "Weekly Finance Call Andy+Paul",
-  "updatedAt": "2026-11-30T20:52:20Z",
+  "updatedAt": "2026-12-01T10:51:11Z",
   "userEdited": false
  },
  "70lljkejnn3us5i0v89naed5q0_20261211T190000Z": {
@@ -2612,14 +2647,14 @@
     "NYC Parks spring permit renewals close Dec 14"
    ],
    "summary": "First Friday call after the Dec 8 board meeting. Turn what the board said about the forecast and the audit into next steps, and settle the finance coverage for January.",
-   "updatedAt": "2026-11-30T20:52:20Z"
+   "updatedAt": "2026-12-01T10:51:11Z"
   },
   "recurringEventId": "70lljkejnn3us5i0v89naed5q0",
   "seriesKey": "board-checkins",
   "start": "2026-12-11T14:00:00-05:00",
   "status": "upcoming",
   "title": "Weekly Finance Call Andy+Paul",
-  "updatedAt": "2026-11-30T20:52:20Z",
+  "updatedAt": "2026-12-01T10:51:11Z",
   "userEdited": false
  },
  "714f1ou8ft0mirjipdqn9ijlhg": {
@@ -3226,14 +3261,14 @@
     "Spring/summer Parks permit renewals: submitted before the Dec 14 deadline?"
    ],
    "summary": "Fields Committee hour, four days before the board meeting. Show where winter space stands and what it costs, now that field costs are part of the deficit.",
-   "updatedAt": "2026-11-30T20:52:20Z"
+   "updatedAt": "2026-12-01T10:51:11Z"
   },
   "recurringEventId": null,
   "seriesKey": null,
   "start": "2026-12-04T12:00:00-05:00",
   "status": "upcoming",
   "title": "Fields Committee",
-  "updatedAt": "2026-11-30T20:52:20Z",
+  "updatedAt": "2026-12-01T10:51:11Z",
   "userEdited": false
  },
  "dl8u6u3aa631dog9ncdpbfkrbk_20261109T190000Z": {
@@ -3502,35 +3537,35 @@
      "why": "Your card"
     },
     {
-     "text": "Travel spending guidelines: holding at MLS NEXT Fest?",
-     "why": "Club calendar · Dec 2–13"
+     "text": "Program dashboard: is Kyle's access working?",
+     "why": "Kyle's comment · Dec 1"
     }
    ],
    "highlights": [
     "From the Mon 11/30 1:1 notes: the club is looking at a $550–600k deficit.",
     "Finance hire: likely January; the job description is being finalized and goes out shortly.",
     "KP: write the travel spending guidelines and send them to Kyle and Nirmala for review.",
-    "Jason Orban raised tryouts; some teams have rosters with open spots.",
-    "Byga, media responsibilities and fundraising were on the 11/30 agenda with no notes written."
+    "Jason Orban: send one clear tryout email to promote the open roster spots.",
+    "Kyle commented on Dec 1 that the program dashboard password in the notes did not work."
    ],
    "oneLine": "MLS Next Fest runs Dec 1–13: confirm the travel spending guidelines are being followed.",
    "suggested": [
     "Travel spending guidelines: in place for MLS NEXT Fest and the winter showcase?",
     "Finance hire: job description out, timeline to January",
-    "Tryouts and events to fill open roster spots",
+    "Tryouts to fill open roster spots: Jason's email and the dates",
+    "Program dashboard: Kyle's access, and what he should look at first",
     "Dec 8 board meeting: the forecast, the deficit and roster gaps",
-    "Byga, media responsibilities and fundraising: the items not reached on 11/30",
-    "Staff Handbook 2027: parental leave and the full-time pay rule"
+    "Byga, media responsibilities and fundraising: the items not reached on 11/30"
    ],
    "summary": "Second 1:1 after Kyle's return, the day before the Dec 8 board meeting. Check the travel spending guidelines are in place for MLS Next Fest and agree the board message.",
-   "updatedAt": "2026-11-30T20:52:20Z"
+   "updatedAt": "2026-12-01T10:51:11Z"
   },
   "recurringEventId": "dl8u6u3aa631dog9ncdpbfkrbk_R20261026T180000",
   "seriesKey": "kyle-1on1",
   "start": "2026-12-07T14:00:00-05:00",
   "status": "upcoming",
   "title": "Kyle/Kushal",
-  "updatedAt": "2026-11-30T20:52:20Z",
+  "updatedAt": "2026-12-01T10:51:11Z",
   "userEdited": false
  },
  "dl8u6u3aa631dog9ncdpbfkrbk_20261214T190000Z": {
@@ -3574,7 +3609,7 @@
     "The 12/7 1:1 comes before this one; these points are from the 11/30 notes.",
     "Finance hire: likely January; the job description is being finalized and goes out shortly.",
     "KP: write the travel spending guidelines and send them to Kyle and Nirmala for review.",
-    "Jason Orban raised tryouts; some teams have rosters with open spots."
+    "Jason Orban: send one clear tryout email to promote the open roster spots."
    ],
    "oneLine": "MLS NEXT Fest ended Dec 13: review travel spending against the guidelines.",
    "suggested": [
@@ -3585,14 +3620,14 @@
     "Staff Handbook 2027: parental leave and the full-time pay rule"
    ],
    "summary": "1:1 with Kyle the day after MLS NEXT Fest ends and the week after the board meeting. Review how the travel spending guidelines held and what the board said.",
-   "updatedAt": "2026-11-30T20:52:20Z"
+   "updatedAt": "2026-12-01T10:51:11Z"
   },
   "recurringEventId": "dl8u6u3aa631dog9ncdpbfkrbk_R20261026T180000",
   "seriesKey": "kyle-1on1",
   "start": "2026-12-14T14:00:00-05:00",
   "status": "upcoming",
   "title": "Kyle/Kushal",
-  "updatedAt": "2026-11-30T20:52:20Z",
+  "updatedAt": "2026-12-01T10:51:11Z",
   "userEdited": false
  },
  "rpbhb8ms4t31m9grlqoiesqufk": {
