@@ -2237,6 +2237,41 @@
   "updatedAt": "2026-11-30T20:52:20Z",
   "userEdited": false
  },
+ "6r62hg7622qnio2m620uci69or": {
+  "agenda": [],
+  "agendaUpdatedAt": null,
+  "attendees": [
+   {
+    "email": "tgiovatto01@manhattan.edu",
+    "name": "Thomas Giovatto"
+   },
+   {
+    "email": "jason.orban@dusc.net",
+    "name": "Jason Orban"
+   }
+  ],
+  "end": "2026-12-04T14:00:00-05:00",
+  "eventId": "6r62hg7622qnio2m620uci69or",
+  "htmlLink": "https://www.google.com/calendar/event?eid=NnI2MmhnNzYyMnFuaW8ybTYyMHVjaTY5b3Iga3VzaGFsLnBhdGVsQGR1c2MubmV0&ctz=America/New_York",
+  "meetUrl": "https://meet.google.com/ehh-qzcj-rbz",
+  "prep": {
+   "highlights": [],
+   "suggested": [
+    "Spring field access at Gaelic Park: what time is available",
+    "Propose paying to secure more time",
+    "Turf renovation timing and how it affects spring",
+    "What a longer-term partnership could look like for both sides"
+   ],
+   "summary": "First call with Tom Giovatto (Manhattan University men's soccer) and Jason Orban on the DUSC–Manhattan University relationship, after the Academy's use of Gaelic Park this fall. It is the meeting your open card on spring field access has been waiting for."
+  },
+  "recurringEventId": null,
+  "seriesKey": null,
+  "start": "2026-12-04T13:00:00-05:00",
+  "status": "upcoming",
+  "title": "DUSC + Manhattan University Initial",
+  "updatedAt": "2026-12-01T03:05:38Z",
+  "userEdited": false
+ },
  "70lljkejnn3us5i0v89naed5q0_20261113T190000Z": {
   "agenda": [],
   "agendaUpdatedAt": null,
