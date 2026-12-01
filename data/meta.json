@@ -60,37 +60,25 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-01T10:51:11Z",
+  "at": "2026-12-01T16:49:18Z",
   "date": "2026-12-01",
   "items": [
    {
-    "cardId": "open-enrollment-staff-notice",
-    "mins": 30,
-    "start": "09:00",
-    "why": "Urgent; enrollment closes Friday, 7 sign-ups needed"
-   },
-   {
-    "cardId": "c-mwlfvkau-mmhwk",
-    "mins": 30,
-    "start": "09:30",
-    "why": "Have the answer before the 10:00 Rec call"
-   },
-   {
-    "cardId": "winter-registration-process-email",
-    "mins": 45,
-    "start": "10:30",
-    "why": "Send right after the Rec call covers it"
-   },
-   {
     "cardId": "travel-spending-guidelines-kyle",
     "mins": 60,
-    "start": "11:30",
+    "start": "12:00",
     "why": "Nirmala reviews at 1:30; Fest travel starts Wednesday"
+   },
+   {
+    "cardId": "open-enrollment-staff-notice",
+    "mins": 30,
+    "start": "14:30",
+    "why": "Urgent; enrollment closes Friday, 7 sign-ups needed"
    },
    {
     "cardId": "finance-role-requirements",
     "mins": 60,
-    "start": "14:45",
+    "start": "15:15",
     "why": "Overdue; you told Kyle it goes out shortly"
    }
   ],
@@ -106,6 +94,16 @@
     "why": "Ops call at 1:30 needs the total"
    },
    {
+    "cardId": "winter-registration-process-email",
+    "date": "2026-12-02",
+    "why": "Follow-up to this morning's Rec call"
+   },
+   {
+    "cardId": "c-mwlfvkau-mmhwk",
+    "date": "2026-12-03",
+    "why": "Thursday has no meetings"
+   },
+   {
     "cardId": "immaculate-conception-winter-bookings",
     "date": "2026-12-03",
     "why": "Thursday has no meetings"
@@ -116,17 +114,12 @@
     "why": "Thursday has no meetings"
    },
    {
-    "cardId": "coach-director-pay-guidelines",
-    "date": "2026-12-03",
-    "why": "Carried from Monday; Thursday has no meetings"
-   },
-   {
     "cardId": "supply-db-rent-free-spaces",
     "date": "2026-12-04",
     "why": "Before the 12:00 Fields Committee meeting"
    }
   ],
-  "summary": "Tuesday turns on the 10:00 Rec call and Nirmala's 1:30 finance hour. Finish the travel spending guidelines before 1:30 so she can review them; the finance job description follows in the afternoon."
+  "summary": "The afternoon turns on Nirmala's 1:30 finance hour. Finish the travel spending guidelines before it so she can review them; the staff enrollment notice and the finance job description follow."
  },
  "inbox": {
   "added": 0,
@@ -229,7 +222,7 @@
   "updatedAt": "2026-11-25T02:00:00Z"
  },
  "sync": {
-  "actionsAdded": 2,
+  "actionsAdded": 0,
   "brief": [
    {
     "label": "Today",
@@ -237,11 +230,11 @@
    },
    {
     "label": "Today",
-    "text": "Check and send the agenda emails for today's 10:00 Rec call and 1:30 finance hour; both drafts are still waiting."
+    "text": "Check and send the agenda email for today's 1:30 finance hour; the board still lists the draft as waiting."
    },
    {
     "label": "Wed 12/2",
-    "text": "Check and send the agenda email for Wednesday's 1:30 Ops call; the agenda is in the Ops notes doc."
+    "text": "Check and send the agenda email for Wednesday's 1:30 Ops call; Leanne has declined, so it is you and Mal."
    },
    {
     "label": "Fri 12/4",
@@ -362,14 +355,14 @@
    }
   ],
   "headline": "The travel spending guidelines are due today: Nirmala reviews at 1:30 and showcase and MLS NEXT Fest travel starts Wednesday. Health plan enrollment closes Friday with 7 sign-ups needed.",
-  "lastRun": "2026-12-01T10:51:11Z",
+  "lastRun": "2026-12-01T16:49:18Z",
   "lastRunStatus": "ok",
   "meetingsRefreshed": 15,
   "notesScanned": 52,
   "themes": [
    {
     "name": "Deficit and forecast",
-    "text": "KP's 1:1 notes put the club at a $550–600k deficit; Kyle could not open the program dashboard with the password given. Paul leads a simple forecast for the Dec 8 board."
+    "text": "KP's 1:1 notes put the club at a $550–600k deficit; KP has answered Kyle's dashboard access comment with \"Try now\". Paul leads a simple forecast for the Dec 8 board."
    },
    {
     "name": "Audit and board",
