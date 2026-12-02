@@ -472,6 +472,31 @@
   "updatedAt": "2026-11-04T23:45:00Z",
   "userEdited": false
  },
+ "bofa-ach-access-kristen": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-12-02T15:06:06Z",
+  "doneAt": null,
+  "due": null,
+  "id": "bofa-ach-access-kristen",
+  "note": "Kristen cannot send any ACH payments: the bank asks for Secured Transfer enrollment by the account owner. Last week's AP run is unpaid and this week's is due today.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": "urgent",
+  "project": null,
+  "raised": "2026-12-02",
+  "source": "Email: 11/25/2026 Accounts Payable",
+  "sourceKind": "email",
+  "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1882846540409901638",
+  "status": "todo",
+  "title": "Get on the Bank of America account and restore Kristen's access so the overdue and this week's AP payments can go out",
+  "updatedAt": "2026-12-02T15:06:06Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "bofa-issue-fix": {
   "area": "Finance",
   "cats": [
