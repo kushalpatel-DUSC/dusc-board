@@ -36,7 +36,8 @@ registrations). It holds counts and totals only, no player or family names.
 - The sign-in page is built from `shell.src.html` by `make_shell.py`. Change the page there, not in `build.py`: the weekly
   task checks `build.py` before running it. After `build.py init`, run `make_shell.py` once more, because init writes the
   older page kept inside `build.py`.
-- The page takes the newest copy of `vault.json` it can reach. A browser holding the GitHub token asks GitHub directly, so
-  the admin sees a saved password at once; everyone else can wait a few minutes for GitHub's own copies to catch up.
+- The page takes the newest copy of `vault.json` it can reach: the raw file, the Pages copy and GitHub's API, which every
+  browser asks directly (with the token where the browser holds one). A saved password then works within moments. After a
+  save the Admin panel checks the new board password and says when other browsers are getting the new version.
 
 The scheduled board and inbox tasks do not touch this folder.
