@@ -425,6 +425,41 @@
   "updatedAt": "2026-11-30T21:06:26Z",
   "userEdited": false
  },
+ "2am48b6d035b1dmfcmhdpv2gls": {
+  "agenda": [],
+  "agendaUpdatedAt": null,
+  "attendees": [
+   {
+    "email": "andrew.scruton@dusc.net",
+    "name": "Andrew Scruton"
+   },
+   {
+    "email": "paul.sowell@dusc.net",
+    "name": "Paul Sowell"
+   }
+  ],
+  "end": "2026-12-05T11:00:00-05:00",
+  "eventId": "2am48b6d035b1dmfcmhdpv2gls",
+  "htmlLink": "https://www.google.com/calendar/event?eid=MmFtNDhiNmQwMzViMWRtZmNtaGRwdjJnbHMga3VzaGFsLnBhdGVsQGR1c2MubmV0&ctz=America/New_York",
+  "meetUrl": "https://meet.google.com/kue-dpnn-grc",
+  "prep": {
+   "highlights": [],
+   "suggested": [
+    "Forecast worksheet: fields forecast and GA Winter Showcase numbers",
+    "Academy and D-League receivables, including the January 1 payment",
+    "Project Roster Rightsize: kick-off and who does what",
+    "Bank of America: account access and signers"
+   ],
+   "summary": "An extra Saturday call with Andy and Paul, set up on Dec 2 to get ready for the December 8 board meeting. Paul's forecast worksheet still needs the fields and compensation forecasts, and Andy has sent his Project Roster Rightsize outline."
+  },
+  "recurringEventId": null,
+  "seriesKey": "board-checkins",
+  "start": "2026-12-05T10:00:00-05:00",
+  "status": "upcoming",
+  "title": "Finance Andy + Paul",
+  "updatedAt": "2026-12-02T23:07:58Z",
+  "userEdited": false
+ },
  "2t97cp99fcjmoimt1qscon68qm": {
   "agenda": [],
   "agendaUpdatedAt": null,
@@ -1422,17 +1457,17 @@
   "agenda": [
    {
     "addedAt": "2026-12-01T10:51:11Z",
-    "done": false,
+    "done": true,
     "text": "Thompson Street and Charlton: last year's contracts and prices"
    },
    {
     "addedAt": "2026-12-01T10:51:11Z",
-    "done": false,
+    "done": true,
     "text": "St. Luke's spring contract, Saturdays 1–4 PM: signed?"
    },
    {
     "addedAt": "2026-12-01T10:51:11Z",
-    "done": false,
+    "done": true,
     "text": "January–February indoor schedule: released?"
    },
    {
@@ -1442,7 +1477,7 @@
    },
    {
     "addedAt": "2026-12-01T10:51:11Z",
-    "done": false,
+    "done": true,
     "text": "Winter indoor space budget: the full total"
    },
    {
@@ -1452,7 +1487,7 @@
    },
    {
     "addedAt": "2026-12-01T10:51:11Z",
-    "done": false,
+    "done": true,
     "text": "Parks spring permit renewals: submitted before Dec 14?"
    }
   ],
@@ -1536,9 +1571,9 @@
   "recurringEventId": "606at15gvqj7ouob03ih8mg854_R20261111T183000",
   "seriesKey": "ops-weekly",
   "start": "2026-12-02T13:30:00-05:00",
-  "status": "upcoming",
+  "status": "past",
   "title": "Ops Weekly Call",
-  "updatedAt": "2026-12-02T16:49:59Z",
+  "updatedAt": "2026-12-02T23:07:58Z",
   "userEdited": false
  },
  "606at15gvqj7ouob03ih8mg854_20261209T183000Z": {
@@ -3955,6 +3990,48 @@
   "status": "upcoming",
   "title": "Kyle/Kushal",
   "updatedAt": "2026-12-02T16:49:59Z",
+  "userEdited": false
+ },
+ "epg84nj4u27l9tm0r7ttj945nn_20261208T180000Z": {
+  "agenda": [],
+  "agendaUpdatedAt": null,
+  "attendees": [
+   {
+    "email": "operations@dusc.net",
+    "name": "Operations"
+   },
+   {
+    "email": "malorie.warents@dusc.net",
+    "name": "Malorie Warents"
+   },
+   {
+    "email": "cristian.velasco@dusc.net",
+    "name": "Cristian Velasco"
+   },
+   {
+    "email": "michael.merino@dusc.net",
+    "name": "Michael Merino"
+   }
+  ],
+  "end": "2026-12-08T13:30:00-05:00",
+  "eventId": "epg84nj4u27l9tm0r7ttj945nn_20261208T180000Z",
+  "htmlLink": "https://www.google.com/calendar/event?eid=ZXBnODRuajR1MjdsOXRtMHI3dHRqOTQ1bm5fMjAyNjEyMDhUMTgwMDAwWiBrdXNoYWwucGF0ZWxAZHVzYy5uZXQ&ctz=America/New_York",
+  "meetUrl": "https://meet.google.com/rye-utyv-ajm",
+  "prep": {
+   "highlights": [],
+   "suggested": [
+    "Spring Parks permit applications: what is due and when",
+    "New permits: the new field in the West 50s under the highway",
+    "Fields Committee: moving the meeting to 1:00–1:30 PM"
+   ],
+   "summary": "Mal's Tuesday ops team call, which you asked to join on Dec 2 so that you, Mal and Dmitri are on the same page about the spring Parks permit applications due in the next couple of weeks."
+  },
+  "recurringEventId": "epg84nj4u27l9tm0r7ttj945nn_R20261124T180000",
+  "seriesKey": "ops-weekly",
+  "start": "2026-12-08T13:00:00-05:00",
+  "status": "upcoming",
+  "title": "Ops Call",
+  "updatedAt": "2026-12-02T23:07:58Z",
   "userEdited": false
  },
  "rpbhb8ms4t31m9grlqoiesqufk": {

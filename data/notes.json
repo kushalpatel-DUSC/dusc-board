@@ -2347,6 +2347,68 @@
   "title": "Ops Weekly Call — Nov 24 (Gemini notes)",
   "url": "https://docs.google.com/document/d/13IW3tMS0oKvPntPj8vXqA5-p6_dI7hKrfCJv25YLxQE/edit?usp=drivesdk&ouid=114282482648379906347"
  },
+ "ops-weekly-call-2026-12-02": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "mal-add-kp-team-parent-chat",
+    "note": null,
+    "owner": "Mal",
+    "raised": "2026-12-02",
+    "text": "Mal to add KP to the team parent chat"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "mal-confirm-immaculate-thursday-cris",
+    "note": null,
+    "owner": "Mal",
+    "raised": "2026-12-02",
+    "text": "Mal to confirm with Cris the Thursday 4–6 PM slot at Immaculate Conception"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "mal-fields-committee-time",
+    "note": "The next one is Friday Dec 4 at noon.",
+    "owner": "Mal",
+    "raised": "2026-12-02",
+    "text": "Mal to propose moving the Fields Committee meeting to 1:00–1:30 PM so KP can join"
+   }
+  ],
+  "cats": [
+   "fields"
+  ],
+  "date": "2026-12-02",
+  "decisions": [
+   "Finalize winter space conservatively and release the uncommitted extra space that was being held for Jesse's program.",
+   "KP joins the Tuesday 1:00 PM ops call with Dmitri for spring permits."
+  ],
+  "fileId": "1J-AwvlCESB9Ch8EGZZEEvj3VUkq0e5q2MeafvIdfhEE",
+  "keyPoints": [
+   "Every team has an indoor slot in Leanne's sheet except two girls teams; KP will follow up with Leanne and ask about a second indoor day for U7 and U8.",
+   "Ideas for the extra U7/U8 day: girls at LREI Thompson on Saturdays, boys in the Immaculate Conception ballroom on a Monday or Tuesday; coach schedules may be the limit.",
+   "About $55,000 is left in the facilities budget through spring, including Queens College; Little Red prices are still last year's estimates.",
+   "KP said the club deficit is now over $500,000, driven by Academy registrations about 65 short of budget and by roster data that is hard to pull from PlayMetrics.",
+   "Mal expects the January–February indoor schedule out by Friday Dec 4; winter messaging to parents should present an indoor day for all 55 teams as a win.",
+   "KP meets Tom, the Manhattan University soccer coach, on Friday about spring field time at Gaelic Park; DUSC paid nothing there in the fall."
+  ],
+  "kind": "Gemini meeting notes",
+  "modified": "2026-12-02T18:59:01.880Z",
+  "openQuestions": [
+   "Which two girls teams have no indoor slot, and where do they go?",
+   "Can U7 and U8 get a second indoor day?",
+   "How does the winter message go out to parents, and who sends it?",
+   "Is the new field in the West 50s going to be permitted for spring?"
+  ],
+  "summary": "A 25-minute call between KP and Mal (Leanne was away). Winter indoor space is being finalized conservatively, with the uncommitted extra space released; two girls teams still have no indoor slot and U7/U8 get one indoor session a week. KP joins Mal's Tuesday 1:00 PM ops call with Dmitri to stay on top of spring permits.",
+  "title": "Ops Weekly Call — Dec 2 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/1J-AwvlCESB9Ch8EGZZEEvj3VUkq0e5q2MeafvIdfhEE/edit?usp=drivesdk&ouid=114282482648379906347"
+ },
  "ops-winter-sep30": {
   "actions": [
    {
