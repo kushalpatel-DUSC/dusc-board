@@ -76,6 +76,7 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
       <p class="fine">At least 12 characters. A short sentence or a few unrelated words works well. It shows as you type so you can copy it for the board, and your browser is not asked to remember it as your own. The locked page is public, so a short password could be guessed by a computer.</p>
       <div class="row"><button type="button" class="go" id="board-save">Save board password</button><button type="button" class="quiet" id="board-off" hidden>Turn off board access</button></div>
       <p id="board-msg" role="status" hidden></p>
+      <p id="live-msg" role="status" hidden></p>
     </section>
     <section>
       <h3>Your admin password</h3>
@@ -115,25 +116,29 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
   const token = () => { try { return localStorage.getItem(CFG.tokenKey) || null; } catch (e) { return null; } };
 
   // ---- reading: the vault is public and unreadable without a password
-  // GitHub serves this file from three places. Two of them lag a few minutes behind a save, so take the newest of what answers.
-  // A browser that holds the token also asks GitHub directly, which is never behind: the admin sees a save at once.
+  // GitHub serves this file from three places. Two of them can lag a few minutes behind a save, so every browser also asks
+  // GitHub directly and takes the newest of what answers. A password saved on the Admin panel then works within moments.
   const stamp = (v) => Date.parse((v && v.updated) || '') || 0;
   const usable = (v) => (v && v.content && v.slots && v.slots.admin ? v : null);
   const ask = async (url, init, read) => {
     const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 15000);
     try { const res = await fetch(url, {cache: 'no-store', signal: stop.signal, ...init}); return res.ok ? usable(await read(res)) : null; } catch (e) { return null; } finally { clearTimeout(timer); }
   };
+  const copies = (asAdmin) => {
+    const r = repo(), t = Date.now(), json = (res) => res.json(), head = {'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28'};
+    if (asAdmin && token()) head['Authorization'] = 'Bearer ' + token();
+    return [ask('https://raw.githubusercontent.com/' + [r.owner, r.repo, r.branch].map(encodeURIComponent).join('/') + '/' + CFG.path + '?t=' + t, {}, json), ask('vault.json?t=' + t, {}, json),
+      ask('https://api.github.com/repos/' + encodeURIComponent(r.owner) + '/' + encodeURIComponent(r.repo) + '/contents/' + CFG.path + '?ref=' + encodeURIComponent(r.branch) + '&t=' + t, {headers: head},
+        async (res) => JSON.parse(dec.decode(bytes(String((await res.json()).content || '').replace(/\s/g, '')))))];
+  };
   const loadVault = async () => {
-    const r = repo(), t = Date.now(), json = (res) => res.json();
-    const places = [ask('https://raw.githubusercontent.com/' + [r.owner, r.repo, r.branch].map(encodeURIComponent).join('/') + '/' + CFG.path + '?t=' + t, {}, json), ask('vault.json?t=' + t, {}, json)];
-    if (token()) places.push(ask('https://api.github.com/repos/' + encodeURIComponent(r.owner) + '/' + encodeURIComponent(r.repo) + '/contents/' + CFG.path + '?ref=' + encodeURIComponent(r.branch),
-      {headers: {'Authorization': 'Bearer ' + token(), 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28'}},
-      async (res) => JSON.parse(dec.decode(bytes(String((await res.json()).content || '').replace(/\s/g, ''))))));
     let newest = null;
-    for (const v of await Promise.all(places)) if (v && (!newest || stamp(v) > stamp(newest))) newest = v;
+    for (const v of await Promise.all(copies(true))) if (v && (!newest || stamp(v) > stamp(newest))) newest = v;
     if (!newest) throw new Error('vault');
     return newest;
   };
+  // A password as plain keys would type it: phones and password managers swap in curly quotes, long dashes and odd spaces.
+  const plain = (s) => String(s).normalize('NFKC').replace(/[‘’‚‛′]/g, "'").replace(/[“”„‟″]/g, '"').replace(/[‐-―−]/g, '-').replace(/[  -   　]/g, ' ').replace(/[​-‍﻿]/g, '').trim();
   const aes = (raw, use) => crypto.subtle.importKey('raw', raw, 'AES-GCM', false, use);
   const fromPassword = async (password, salt) => {
     const base = await crypto.subtle.importKey('raw', enc.encode(password), 'PBKDF2', false, ['deriveBits']);
@@ -145,9 +150,10 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
     return new Uint8Array(await crypto.subtle.decrypt({name: 'RSA-OAEP'}, priv, bytes(slot.wk)));
   };
   const openContent = async (key) => new Uint8Array(await crypto.subtle.decrypt({name: 'AES-GCM', iv: bytes(VAULT.content.iv)}, await aes(key, ['decrypt']), bytes(VAULT.content.ct)));
-  const unlock = async (password) => {
-    for (const role of ['admin', 'board']) {
-      const slot = VAULT.slots[role]; if (!slot) continue;
+  const unlock = async (typed) => {
+    const tries = [String(typed).trim()]; if (plain(typed) !== tries[0]) tries.push(plain(typed));      // as typed first, then as plain keys
+    for (const password of tries) for (const role of ['admin', 'board']) {
+      const slot = VAULT.slots[role]; if (!slot || !password) continue;
       let key; try { key = await openSlot(password, slot); } catch (e) { continue; }
       return {role, key, plain: await openContent(key)};
     }
@@ -187,6 +193,19 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
     const next = await rebuild(change);
     await github('PUT', {message, sha: live.sha, content: b64(enc.encode(JSON.stringify(next.vault)))});
     VAULT = next.vault; SESSION.key = next.key; keep();
+    if (change.board) { try { await openSlot(change.board, VAULT.slots.board); } catch (e) { const n = new Error('check'); n.code = 'check'; throw n; } }
+  };
+  let watching = 0;
+  const watch = async () => {
+    const mine = ++watching, iv = VAULT.content.iv, began = Date.now();
+    say('live-msg', 'Saved on GitHub. Other browsers get it once GitHub hands out the new version, usually within a minute. This line will say when.');
+    while (mine === watching && Date.now() - began < 15 * 60 * 1000) {
+      const seen = await Promise.all(copies(false));
+      if (mine !== watching) return;
+      if (seen.some((v) => v && v.content.iv === iv)) { say('live-msg', 'Live for other browsers since ' + new Date().toLocaleTimeString(undefined, {hour: 'numeric', minute: '2-digit'}) + '.', 'good'); return; }
+      await new Promise((done) => setTimeout(done, 12000));
+    }
+    if (mine === watching) say('live-msg', 'It is saved, but GitHub has not handed out the new version after 15 minutes. Try the password again later.', 'bad');
   };
   const why = (e) => {
     const c = e && e.code;
@@ -196,6 +215,7 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
     if (c === 401) return 'GitHub did not accept this browser\'s token. Paste a working one under Saving to GitHub, below.';
     if (c === 403 || c === 404) return 'GitHub refused the save. The token needs Contents read and write on the dusc-board repository.';
     if (c === 409 || c === 422) return 'The page changed while you were saving. Reload and try again.';
+    if (c === 'check') return 'It was saved, but the new password did not pass the check that it opens the page. Save it again.';
     return 'The save did not go through. Nothing was changed.';
   };
 
@@ -225,7 +245,7 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
   const busy = (btn, on, label) => { btn.disabled = on; if (label) btn.textContent = label; };
   const act = async (btn, idle, working, msg, change, message, done) => {
     busy(btn, true, working); say(msg, '');
-    try { await save(change, message); say(msg, done, 'good'); el('board-pw').value = ''; el('admin-pw').value = ''; status(); }
+    try { await save(change, message); say(msg, done, 'good'); el('board-pw').value = ''; el('admin-pw').value = ''; status(); watch(); }
     catch (e) { say(msg, why(e), 'bad'); if (e && (e.code === 'token' || e.code === 401)) { el('token-box').hidden = false; } }
     busy(btn, false, idle);
   };
@@ -236,9 +256,9 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
   for (const [btn, input] of [['admin-show', 'admin-pw']]) el(btn).addEventListener('click', () => { const i = el(input), on = i.type === 'password'; i.type = on ? 'text' : 'password'; el(btn).textContent = on ? 'Hide' : 'Show'; });
   el('board-suggest').addEventListener('click', () => { const a = 'abcdefghjkmnpqrstuvwxyz23456789', r = rand(15); let s = ''; for (let i = 0; i < 15; i++) { s += a[r[i] % a.length]; if (i % 5 === 4 && i < 14) s += '-'; } el('board-pw').value = s; });
   el('board-save').addEventListener('click', () => {
-    const pw = el('board-pw').value.trim();
+    const pw = plain(el('board-pw').value);
     if (pw.length < 12) { say('board-msg', 'Use at least 12 characters.', 'bad'); return; }
-    act(el('board-save'), 'Save board password', 'Saving', 'board-msg', {board: pw}, 'Finance dashboard: set the board password', 'Saved. Give the board this password. Your admin password has not changed. It can take a few minutes to start working for the board, and the old board password stops.');
+    act(el('board-save'), 'Save board password', 'Saving', 'board-msg', {board: pw}, 'Finance dashboard: set the board password', 'Saved and checked: this password opens the dashboard. Give it to the board. The old board password stops, and your admin password has not changed.');
   });
   el('board-off').addEventListener('click', () => {
     const b = el('board-off');
@@ -246,7 +266,7 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
     act(b, 'Turn off board access', 'Saving', 'board-msg', {board: null}, 'Finance dashboard: turn off board access', 'Board access is off. Only the admin password opens this page now.');
   });
   el('admin-save').addEventListener('click', () => {
-    const pw = el('admin-pw').value.trim();
+    const pw = plain(el('admin-pw').value);
     if (pw.length < 16) { say('admin-msg', 'Use at least 16 characters.', 'bad'); return; }
     act(el('admin-save'), 'Save admin password', 'Saving', 'admin-msg', {admin: pw}, 'Finance dashboard: change the admin password', 'Saved. Use the new admin password from now on. The board password has not changed.');
   });
@@ -255,8 +275,8 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
     ev.preventDefault();
     if (!VAULT) return;
     busy(el('go'), true, 'Opening'); say('gate-msg', '');
-    try { const s = await unlock(el('pw').value.trim()); el('pw').value = ''; show(s); keep(); }
-    catch (e) { say('gate-msg', 'That password did not open it. Check for a typo and try again. A password saved in the last few minutes can take a little while to start working.', 'bad'); busy(el('go'), false, 'Open'); el('pw').select(); }
+    try { const s = await unlock(el('pw').value); el('pw').value = ''; show(s); keep(); }
+    catch (e) { say('gate-msg', 'That password did not open it. Check for a typo and try again. A password saved in the last minute or two may not be live yet: reload and try once more.', 'bad'); busy(el('go'), false, 'Open'); el('pw').select(); }
   });
   (async () => {
     busy(el('go'), true);
