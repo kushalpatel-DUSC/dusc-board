@@ -2373,7 +2373,7 @@
    "staff"
   ],
   "createdAt": "2026-11-25T23:10:00Z",
-  "doneAt": null,
+  "doneAt": "2026-12-02T03:47:03.342Z",
   "due": null,
   "id": "open-enrollment-staff-notice",
   "mins": null,
@@ -2387,10 +2387,10 @@
   "source": "Email: HIGH PRIORITY - Medical Plans",
   "sourceKind": "email",
   "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1882872615319111783",
-  "status": "doing",
+  "status": "done",
   "time": null,
   "title": "With Nirmala and Kristen, tell the full-time staff that medical open enrollment has started, where to find the plan information and how to sign up",
-  "updatedAt": "2026-11-29T02:56:24.523Z",
+  "updatedAt": "2026-12-02T03:47:03.342Z",
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
