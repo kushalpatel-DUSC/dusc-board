@@ -60,65 +60,44 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-01T20:51:57Z",
+  "at": "2026-12-02T10:49:51Z",
   "date": "2026-12-02",
   "items": [
    {
-    "cardId": "open-enrollment-staff-notice",
-    "mins": 30,
-    "start": "09:00",
-    "why": "Urgent; enrollment closes Friday, 7 sign-ups needed"
-   },
-   {
-    "cardId": "travel-spending-guidelines-kyle",
-    "mins": 60,
-    "start": "09:30",
-    "why": "Showcase and Fest travel starts today"
-   },
-   {
     "cardId": "c-mwzttgza-qh281",
     "mins": 60,
-    "start": "10:45",
+    "start": "09:00",
     "why": "Feeds the indoor space total"
    },
    {
     "cardId": "indoor-space-budget-total",
     "mins": 60,
-    "start": "12:00",
+    "start": "10:15",
     "why": "Ops call at 1:30 needs the total"
    },
    {
-    "cardId": "winter-registration-process-email",
-    "mins": 45,
+    "cardId": "immaculate-conception-winter-bookings",
+    "mins": 30,
+    "start": "11:30",
+    "why": "Thursday slot is on today's Ops agenda"
+   },
+   {
+    "cardId": "finance-role-requirements",
+    "mins": 60,
     "start": "14:45",
-    "why": "Follow-up to Tuesday's Rec call"
+    "why": "Overdue; January start needs it out"
    }
   ],
   "later": [
    {
-    "cardId": "finance-role-requirements",
-    "date": "2026-12-03",
-    "why": "Thursday has no meetings"
-   },
-   {
-    "cardId": "c-mwlfvkau-mmhwk",
-    "date": "2026-12-03",
-    "why": "Thursday has no meetings"
-   },
-   {
-    "cardId": "immaculate-conception-winter-bookings",
-    "date": "2026-12-03",
-    "why": "Thursday has no meetings"
-   },
-   {
     "cardId": "supply-db-rent-free-spaces",
-    "date": "2026-12-04",
-    "why": "Before the 12:00 Fields Committee meeting"
+    "date": "2026-12-03",
+    "why": "Before Friday's Fields Committee and Manhattan University call"
    },
    {
     "cardId": "credit-card-receipt-work",
     "date": "2026-12-04",
-    "why": "Before Friday's finance call"
+    "why": "Before Friday's 2:00 finance call"
    },
    {
     "cardId": "coach-director-pay-guidelines",
@@ -126,7 +105,7 @@
     "why": "Before Monday's 2:00 Kyle 1:1"
    }
   ],
-  "summary": "Wednesday turns on the 1:30 Ops call with Mal. Finish the travel spending guidelines first, then have the winter indoor space total ready before the call."
+  "summary": "Wednesday turns on the 1:30 Ops call with Mal. Finish the winter facility calculations and the full indoor space total before it; the finance job description goes after."
  },
  "inbox": {
   "added": 0,
@@ -229,46 +208,46 @@
   "updatedAt": "2026-11-25T02:00:00Z"
  },
  "sync": {
-  "actionsAdded": 2,
+  "actionsAdded": 1,
   "brief": [
    {
-    "label": "Wed 12/2",
-    "text": "Finish the travel spending guidelines first thing; showcase and MLS NEXT Fest travel starts Wednesday."
+    "label": "Today",
+    "text": "Finish the winter facility calculations and the full indoor space total before the 1:30 Ops call with Mal."
    },
    {
-    "label": "Wed 12/2",
-    "text": "Bring the full winter indoor space total to the 1:30 Ops call; its agenda email is still a draft."
+    "label": "Today",
+    "text": "Settle at the Ops call who signs the Stephen Gaynor contract; the school is waiting on DUSC."
+   },
+   {
+    "label": "Thu 12/3",
+    "text": "Email the community programming group what to bring to the Dec 15 planning meeting."
    },
    {
     "label": "Fri 12/4",
     "text": "Get at least 7 of the 14 eligible staff enrolled in a health plan before Friday's 11:59 PM cutoff."
    },
    {
-    "label": "This week",
-    "text": "Sort the three new to-dos from Tuesday's finance hour: text Paul about the club card, the GA showcase coach budget, new-hire procedures."
-   },
-   {
     "label": "Stuck",
-    "text": "Clear the ten to-dos dated before today, starting with the finance job description you told Kyle is coming."
+    "text": "Clear the seven to-dos dated before today, starting with the finance job description for a January start."
    }
   ],
-  "cardsAdded": 3,
+  "cardsAdded": 0,
   "cardsCompleted": 0,
   "deadlines": [
    {
-    "date": "2026-12-01",
-    "label": "MLS Next Fest Dec 1–13; Academy outdoor under HRPT permit Dec 1–18",
-    "who": "Leanne"
-   },
-   {
-    "date": "2026-12-01",
-    "label": "Giving Tuesday and the year-end giving campaign",
-    "who": "Andy, KP"
+    "date": "2026-12-02",
+    "label": "Ops Weekly Call (1:30): bring the winter indoor space total",
+    "who": "KP, Mal"
    },
    {
     "date": "2026-12-02",
     "label": "Girls Academy winter showcase, San Diego, Dec 2–7",
     "who": "Leanne, Kyle"
+   },
+   {
+    "date": "2026-12-02",
+    "label": "MLS Next Fest, Mesa, Dec 2–13; Academy outdoor under HRPT permit through Dec 18",
+    "who": "Leanne"
    },
    {
     "date": "2026-12-03",
@@ -279,6 +258,11 @@
     "date": "2026-12-04",
     "label": "Fields Committee meeting (12:00)",
     "who": "KP"
+   },
+   {
+    "date": "2026-12-04",
+    "label": "First call with Manhattan University on spring field access (1:00)",
+    "who": "KP, Jason"
    },
    {
     "date": "2026-12-04",
@@ -317,7 +301,7 @@
    },
    {
     "date": "2026-12-15",
-    "label": "Community programming planning meeting",
+    "label": "Community programming planning meeting (1:00, in person)",
     "who": "KP, Mal, Gustavo"
    },
    {
@@ -366,11 +350,11 @@
     "who": "Ops"
    }
   ],
-  "headline": "The travel spending guidelines are still open and showcase and MLS NEXT Fest travel starts Wednesday. Health plan enrollment closes Friday with 7 sign-ups needed.",
-  "lastRun": "2026-12-01T20:51:57Z",
-  "lastRunStatus": "ok — the Dec 1 section of the Nirmala Finance Weekly notes doc already had its recap, decision and action items filled in when this run got there, so nothing was written to it",
+  "headline": "The 1:30 Ops call needs the full winter indoor space total, and that card is still open. Health plan enrollment closes Friday with 7 sign-ups needed.",
+  "lastRun": "2026-12-02T10:49:51Z",
+  "lastRunStatus": "ok",
   "meetingsRefreshed": 17,
-  "notesScanned": 54,
+  "notesScanned": 53,
   "themes": [
    {
     "name": "Deficit and forecast",
@@ -382,21 +366,23 @@
    },
    {
     "name": "Showcase spending",
-    "text": "GA summer showcase ran about $20,000 over and the winter showcase is down to 40 girls from 55. KP still owes the travel spending guidelines and a review of the coach budget."
+    "text": "The travel spending guidelines are ticked done as showcase and Fest travel begins. KP still owes a review of the GA showcase coach budget."
    },
    {
     "name": "Finance capacity",
-    "text": "The finance hire now looks like January; KP is finalizing the job description. KP also took on reviewing how new hires are onboarded."
+    "text": "The finance hire now looks like January; KP's job description is overdue. KP also took on reviewing how new hires are onboarded."
    },
    {
     "name": "Healthcare",
-    "text": "Paychex walked staff through five Aetna plans on Monday. Enrollment closes Friday at 11:59 PM and needs 7 of 14 eligible staff; KP's notice to staff is still in progress."
+    "text": "The notice to staff is ticked done. Enrollment closes Friday at 11:59 PM and needs 7 of 14 eligible staff; Paul leads."
    },
    {
     "name": "Winter space and permits",
-    "text": "Little Red has given no prices yet, and KP owes the full indoor space total for Wednesday's Ops call. NYC Parks spring permit renewals close Dec 14."
+    "text": "Little Red has given no prices yet and Stephen Gaynor is waiting on a signature. KP owes the indoor total today; Parks renewals close Dec 14."
    }
   ],
-  "waitingLong": []
+  "waitingLong": [
+   "Confirm the plan and owner for the Giving Tuesday and year-end giving campaign (waiting on Andy)"
+  ]
  }
 }

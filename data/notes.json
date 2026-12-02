@@ -1579,7 +1579,7 @@
    "The Mon Nov 30 Finance Weekly section is empty; that call came off the calendar."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-01T20:23:27.270Z",
+  "modified": "2026-12-01T20:49:06.224Z",
   "openQuestions": [],
   "summary": "The shared notes doc for the Monday and Tuesday calls with Nirmala. The Dec 1 section now has its recap, one decision and five action items; nothing was typed under the agenda topics.",
   "title": "Nirmala Finance Weekly (running notes)",
@@ -1907,33 +1907,45 @@
     "owner": "Mal",
     "raised": "2026-11-24",
     "text": "Mal to follow up with Leo about not being on the Rec call"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "stephen-gaynor-sign-contract",
+    "note": "Added under 'Add your items' for the Dec 2 Ops call; no owner named.",
+    "owner": "TBD",
+    "raised": "2026-12-02",
+    "text": "Sign the Stephen Gaynor contract: the school is waiting on DUSC"
    }
   ],
-  "area": "Facilities",
-  "date": "2026-11-24",
+  "cats": [
+   "ops"
+  ],
+  "date": "2026-12-02",
   "decisions": [
    "Jesse's futsal program goes ahead (TD/DOC → Ops → KP financial check).",
    "Decision process for new programs: TD/DOC → Ops → financial viability (KP).",
    "Max and Jason W make the Media Day college brochures."
   ],
   "fileId": "1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg",
-  "id": "ops-meeting",
   "keyPoints": [
+   "Dec 2 agenda: Thompson Street Saturdays, Immaculate Conception Thursdays 4–6pm, St. Luke's contract, January–February schedule, indoor budget.",
+   "Also Dec 2: Parks spring renewals, and how to get new permits such as Lower Riverside Park.",
+   "Added under the Dec 2 agenda: camp pricing, and Stephen Gaynor is waiting for DUSC to sign the contract.",
    "Little Red Thompson St: Monday–Thursday 7:30–9pm and Saturday 9–4:30; Charlton Tuesday–Thursday 6–8:30pm. Prices still to come.",
-   "Dec 15 community programming meeting covers classes, Rec, coach development, school programs, camps, media needs and NEST.",
-   "DUSC Classic: KP emails Oumou; how many kids make it viable, and is there a long-term tournament?",
-   "Immaculate Conception: hold weekday classes until spring; try one Thursday slot, 4–6pm.",
-   "GA Winter Showcase has taken in about $54,000; the spend is still to be added up."
+   "Dec 15 community programming meeting covers classes, Rec, coach development, school programs, camps, media needs and NEST."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-01T10:49:04.321Z",
+  "modified": "2026-12-02T05:52:42.890Z",
   "openQuestions": [
    "What do Thompson Street and Charlton cost this winter?",
    "How much has the GA Winter Showcase cost against the $54,000 taken in?",
    "How many kids make the DUSC Classic viable?",
-   "What is the plan for NEST?"
+   "What is the plan for NEST?",
+   "How does DUSC go about getting new Parks permits, such as the new Lower Riverside Park field?"
   ],
-  "summary": "The ops hub: action table, winter space tracker and meeting log. The 11/24 entry lists the Little Red winter times, still without prices, and the agenda for the Dec 15 community programming meeting.",
+  "summary": "The ops hub: action table, winter space tracker and meeting log. Today's Dec 2 section holds the reworked agenda, with camp pricing and the Stephen Gaynor contract added underneath.",
   "title": "DUSC Ops Meeting (running notes)",
   "url": "https://docs.google.com/document/d/1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg/edit"
  },
