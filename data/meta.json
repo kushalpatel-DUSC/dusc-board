@@ -60,52 +60,41 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-02T10:49:51Z",
+  "at": "2026-12-02T16:49:59Z",
   "date": "2026-12-02",
   "items": [
    {
-    "cardId": "c-mwzttgza-qh281",
-    "mins": 60,
-    "start": "09:00",
-    "why": "Feeds the indoor space total"
+    "cardId": "bofa-ach-access-kristen",
+    "mins": 30,
+    "start": "12:00",
+    "why": "Urgent: last week's and today's AP runs are unpaid"
    },
    {
     "cardId": "indoor-space-budget-total",
     "mins": 60,
-    "start": "10:15",
+    "start": "12:30",
     "why": "Ops call at 1:30 needs the total"
-   },
-   {
-    "cardId": "immaculate-conception-winter-bookings",
-    "mins": 30,
-    "start": "11:30",
-    "why": "Thursday slot is on today's Ops agenda"
    },
    {
     "cardId": "finance-role-requirements",
     "mins": 60,
-    "start": "14:45",
+    "start": "15:00",
     "why": "Overdue; January start needs it out"
    }
   ],
   "later": [
    {
-    "cardId": "supply-db-rent-free-spaces",
+    "cardId": "c-mwzttgza-qh281",
     "date": "2026-12-03",
-    "why": "Before Friday's Fields Committee and Manhattan University call"
+    "why": "Before Friday's Fields Committee"
    },
    {
     "cardId": "credit-card-receipt-work",
     "date": "2026-12-04",
     "why": "Before Friday's 2:00 finance call"
-   },
-   {
-    "cardId": "coach-director-pay-guidelines",
-    "date": "2026-12-07",
-    "why": "Before Monday's 2:00 Kyle 1:1"
    }
   ],
-  "summary": "Wednesday turns on the 1:30 Ops call with Mal. Finish the winter facility calculations and the full indoor space total before it; the finance job description goes after."
+  "summary": "The afternoon turns on the 1:30 Ops call with Mal. Restore the Bank of America access so the AP payments go out, then finish the indoor space total before the call."
  },
  "inbox": {
   "added": 0,
@@ -208,11 +197,15 @@
   "updatedAt": "2026-11-25T02:00:00Z"
  },
  "sync": {
-  "actionsAdded": 1,
+  "actionsAdded": 0,
   "brief": [
    {
     "label": "Today",
-    "text": "Finish the winter facility calculations and the full indoor space total before the 1:30 Ops call with Mal."
+    "text": "Restore the Bank of America ACH access so last week's and this week's AP payments can go out."
+   },
+   {
+    "label": "Today",
+    "text": "Finish the full winter indoor space total before the 1:30 Ops call with Mal."
    },
    {
     "label": "Today",
@@ -225,15 +218,16 @@
    {
     "label": "Fri 12/4",
     "text": "Get at least 7 of the 14 eligible staff enrolled in a health plan before Friday's 11:59 PM cutoff."
-   },
-   {
-    "label": "Stuck",
-    "text": "Clear the seven to-dos dated before today, starting with the finance job description for a January start."
    }
   ],
   "cardsAdded": 0,
   "cardsCompleted": 0,
   "deadlines": [
+   {
+    "date": "2026-12-02",
+    "label": "Bank of America ACH access restored; this week's AP run is due today",
+    "who": "KP"
+   },
    {
     "date": "2026-12-02",
     "label": "Ops Weekly Call (1:30): bring the winter indoor space total",
@@ -350,8 +344,8 @@
     "who": "Ops"
    }
   ],
-  "headline": "The 1:30 Ops call needs the full winter indoor space total, and that card is still open. Health plan enrollment closes Friday with 7 sign-ups needed.",
-  "lastRun": "2026-12-02T10:49:51Z",
+  "headline": "AP payments are stuck until the Bank of America ACH access is restored. The 1:30 Ops call still needs the full winter indoor space total.",
+  "lastRun": "2026-12-02T16:49:59Z",
   "lastRunStatus": "ok",
   "meetingsRefreshed": 17,
   "notesScanned": 53,
@@ -370,7 +364,7 @@
    },
    {
     "name": "Finance capacity",
-    "text": "The finance hire now looks like January; KP's job description is overdue. KP also took on reviewing how new hires are onboarded."
+    "text": "ACH payments are blocked until KP restores the Bank of America access. The finance hire now looks like January; KP's job description is overdue."
    },
    {
     "name": "Healthcare",
@@ -378,7 +372,7 @@
    },
    {
     "name": "Winter space and permits",
-    "text": "Little Red has given no prices yet and Stephen Gaynor is waiting on a signature. KP owes the indoor total today; Parks renewals close Dec 14."
+    "text": "KP ticked the Immaculate Conception bookings and the supply database done. The indoor total is owed today; Stephen Gaynor awaits a signature; Parks renewals close Dec 14."
    }
   ],
   "waitingLong": [
