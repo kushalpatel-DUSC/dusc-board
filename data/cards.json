@@ -1703,7 +1703,7 @@
    "fields"
   ],
   "createdAt": "2026-11-20T23:06:38Z",
-  "doneAt": null,
+  "doneAt": "2026-12-02T15:27:00.633Z",
   "due": "2026-11-29",
   "id": "immaculate-conception-winter-bookings",
   "later": false,
@@ -1717,10 +1717,10 @@
   "raised": "2026-11-20",
   "source": "Futsal Spaces — Nov 20 (Gemini)",
   "sourceUrl": "https://docs.google.com/document/d/1cCHfE4-6xwNe9LCiBz5G8K-B_hyQ2ve_OxOmSSwkiYE/edit?usp=drivesdk&ouid=114282482648379906347",
-  "status": "todo",
+  "status": "done",
   "time": null,
   "title": "Secure the gym and ballroom at Immaculate Conception for the winter training sessions",
-  "updatedAt": "2026-11-29T02:33:58.540Z",
+  "updatedAt": "2026-12-02T15:27:00.633Z",
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
