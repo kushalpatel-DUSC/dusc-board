@@ -34,6 +34,7 @@ button[disabled] { opacity: .6; cursor: progress; }
 input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
 .bad { color: var(--bad) !important; font-weight: 500; } .good { color: var(--ok) !important; font-weight: 500; }
 .fine { font-size: .8rem; }
+.who { font-weight: 600; color: var(--fg); }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 16px; }
 .foot { max-width: 1120px; margin: 0 auto; padding: 0 16px 20px; color: var(--muted); font-size: .8rem; display: flex; gap: .6rem; align-items: center; flex-wrap: wrap; }
 .foot button { color: var(--fg); background: none; border: 1px solid var(--line); border-radius: 99px; padding: .25rem .8rem; }
@@ -62,23 +63,24 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
   </div>
 </main>
 <div class="wrap" hidden id="wrap"><div id="dash-root"></div></div>
-<div class="foot" hidden id="foot"><span>Snapshot published <span class="published"></span>. Figures do not update on this page.</span><button type="button" id="lock">Lock</button><button type="button" id="admin-open" hidden>Admin</button></div>
+<div class="foot" hidden id="foot"><span>Snapshot published <span class="published"></span>. A new one arrives with each weekly update.</span><span class="who" id="who" hidden></span><button type="button" id="lock">Lock</button><button type="button" id="admin-open" hidden>Admin</button></div>
 <div class="admin" hidden id="admin">
   <div class="admin-card">
     <h2>Admin</h2>
     <section>
-      <h3>Board password</h3>
+      <h3>Password for board members</h3>
       <p id="board-status"></p>
-      <p>Board members open this page with this password. They see the dashboard and nothing on this panel. Saving a new one stops the old one working.</p>
-      <div><label for="board-pw">New board password</label>
-        <div class="row"><input id="board-pw" type="password" autocomplete="new-password" autocapitalize="none" autocorrect="off" spellcheck="false"><button type="button" class="quiet" id="board-show">Show</button><button type="button" class="quiet" id="board-suggest">Suggest one</button></div></div>
-      <p class="fine">At least 12 characters. A short sentence or a few unrelated words works well. The locked page is public, so a short password could be guessed by a computer.</p>
+      <p>Board members open this page with this password. They see the dashboard and nothing on this panel. Saving a new one stops the old one working. It does not change your admin password.</p>
+      <div><label for="board-pw">New password for board members</label>
+        <div class="row"><input id="board-pw" type="text" name="board-code" autocomplete="off" data-1p-ignore data-lpignore="true" data-form-type="other" autocapitalize="none" autocorrect="off" spellcheck="false"><button type="button" class="quiet" id="board-suggest">Suggest one</button></div></div>
+      <p class="fine">At least 12 characters. A short sentence or a few unrelated words works well. It shows as you type so you can copy it for the board, and your browser is not asked to remember it as your own. The locked page is public, so a short password could be guessed by a computer.</p>
       <div class="row"><button type="button" class="go" id="board-save">Save board password</button><button type="button" class="quiet" id="board-off" hidden>Turn off board access</button></div>
       <p id="board-msg" role="status" hidden></p>
     </section>
     <section>
-      <h3>Admin password</h3>
-      <p>Your own password for this page. It opens the dashboard and this panel.</p>
+      <h3>Your admin password</h3>
+      <p id="admin-status"></p>
+      <p>Your own password for this page. It opens the dashboard and this panel. Only the button in this section changes it.</p>
       <div><label for="admin-pw">New admin password</label>
         <div class="row"><input id="admin-pw" type="password" autocomplete="new-password" autocapitalize="none" autocorrect="off" spellcheck="false"><button type="button" class="quiet" id="admin-show">Show</button></div></div>
       <p class="fine">At least 16 characters. There is no reset: if it is lost, the page has to be rebuilt.</p>
@@ -113,12 +115,24 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
   const token = () => { try { return localStorage.getItem(CFG.tokenKey) || null; } catch (e) { return null; } };
 
   // ---- reading: the vault is public and unreadable without a password
+  // GitHub serves this file from three places. Two of them lag a few minutes behind a save, so take the newest of what answers.
+  // A browser that holds the token also asks GitHub directly, which is never behind: the admin sees a save at once.
+  const stamp = (v) => Date.parse((v && v.updated) || '') || 0;
+  const usable = (v) => (v && v.content && v.slots && v.slots.admin ? v : null);
+  const ask = async (url, init, read) => {
+    const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 15000);
+    try { const res = await fetch(url, {cache: 'no-store', signal: stop.signal, ...init}); return res.ok ? usable(await read(res)) : null; } catch (e) { return null; } finally { clearTimeout(timer); }
+  };
   const loadVault = async () => {
-    const r = repo(), t = Date.now();
-    for (const u of ['https://raw.githubusercontent.com/' + [r.owner, r.repo, r.branch].map(encodeURIComponent).join('/') + '/' + CFG.path + '?t=' + t, 'vault.json?t=' + t]) {
-      try { const res = await fetch(u, {cache: 'no-store'}); if (res.ok) { const v = await res.json(); if (v && v.content && v.slots && v.slots.admin) return v; } } catch (e) { /* try the next place */ }
-    }
-    throw new Error('vault');
+    const r = repo(), t = Date.now(), json = (res) => res.json();
+    const places = [ask('https://raw.githubusercontent.com/' + [r.owner, r.repo, r.branch].map(encodeURIComponent).join('/') + '/' + CFG.path + '?t=' + t, {}, json), ask('vault.json?t=' + t, {}, json)];
+    if (token()) places.push(ask('https://api.github.com/repos/' + encodeURIComponent(r.owner) + '/' + encodeURIComponent(r.repo) + '/contents/' + CFG.path + '?ref=' + encodeURIComponent(r.branch),
+      {headers: {'Authorization': 'Bearer ' + token(), 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28'}},
+      async (res) => JSON.parse(dec.decode(bytes(String((await res.json()).content || '').replace(/\s/g, ''))))));
+    let newest = null;
+    for (const v of await Promise.all(places)) if (v && (!newest || stamp(v) > stamp(newest))) newest = v;
+    if (!newest) throw new Error('vault');
+    return newest;
   };
   const aes = (raw, use) => crypto.subtle.importKey('raw', raw, 'AES-GCM', false, use);
   const fromPassword = async (password, salt) => {
@@ -188,10 +202,11 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
   // ---- the page
   const keep = () => { try { sessionStorage.setItem(KEPT, JSON.stringify({role: SESSION.role, key: b64(SESSION.key), iv: VAULT.content.iv})); } catch (e) { /* private window: ask again next time */ } };
   const forget = () => { try { sessionStorage.removeItem(KEPT); } catch (e) { /* nothing kept */ } };
-  const day = (iso) => { try { return new Date(iso).toLocaleDateString(undefined, {year: 'numeric', month: 'short', day: 'numeric'}); } catch (e) { return ''; } };
+  const when = (iso) => { try { return new Date(iso).toLocaleString(undefined, {year: 'numeric', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'}); } catch (e) { return ''; } };
   const status = () => {
     const b = VAULT.slots.board;
-    el('board-status').textContent = b ? 'A board password is set (' + day(b.set) + ').' : 'No board password yet. Only the admin password opens this page.';
+    el('board-status').textContent = b ? 'A board password is set. Last changed ' + when(b.set) + '.' : 'No board password yet. Only the admin password opens this page.';
+    el('admin-status').textContent = VAULT.slots.admin.set ? 'Last changed ' + when(VAULT.slots.admin.set) + '.' : '';
     el('board-off').hidden = !b; el('board-off').textContent = 'Turn off board access'; el('board-off').dataset.sure = '';
     const t = token();
     el('token-status').textContent = t ? 'This browser is connected to GitHub with the Action Board\'s token, so saving works here.' : 'This browser has no GitHub token, so it cannot save. Paste one here, or use the browser where the Action Board is connected.';
@@ -204,6 +219,7 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
     el('dash-root').innerHTML = p.html;
     el('gate').hidden = true; el('wrap').hidden = false; el('foot').hidden = false;
     el('admin-open').hidden = session.role !== 'admin';
+    el('who').textContent = session.role === 'admin' ? 'Admin access.' : 'Board access.'; el('who').hidden = false;
     new Function('d3', p.js)(window.d3);
   };
   const busy = (btn, on, label) => { btn.disabled = on; if (label) btn.textContent = label; };
@@ -217,12 +233,12 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
   if (!(window.crypto && crypto.subtle)) { say('gate-msg', 'This browser cannot open the page. Try a current version of Chrome, Safari, Edge or Firefox.', 'bad'); el('go').disabled = true; return; }
   el('lock').addEventListener('click', () => { forget(); location.reload(); });
   el('admin-open').addEventListener('click', () => { const a = el('admin'); a.hidden = !a.hidden; if (!a.hidden) { status(); a.scrollIntoView({behavior: 'smooth', block: 'start'}); } });
-  for (const [btn, input] of [['board-show', 'board-pw'], ['admin-show', 'admin-pw']]) el(btn).addEventListener('click', () => { const i = el(input), on = i.type === 'password'; i.type = on ? 'text' : 'password'; el(btn).textContent = on ? 'Hide' : 'Show'; });
-  el('board-suggest').addEventListener('click', () => { const a = 'abcdefghjkmnpqrstuvwxyz23456789', r = rand(15); let s = ''; for (let i = 0; i < 15; i++) { s += a[r[i] % a.length]; if (i % 5 === 4 && i < 14) s += '-'; } el('board-pw').value = s; el('board-pw').type = 'text'; el('board-show').textContent = 'Hide'; });
+  for (const [btn, input] of [['admin-show', 'admin-pw']]) el(btn).addEventListener('click', () => { const i = el(input), on = i.type === 'password'; i.type = on ? 'text' : 'password'; el(btn).textContent = on ? 'Hide' : 'Show'; });
+  el('board-suggest').addEventListener('click', () => { const a = 'abcdefghjkmnpqrstuvwxyz23456789', r = rand(15); let s = ''; for (let i = 0; i < 15; i++) { s += a[r[i] % a.length]; if (i % 5 === 4 && i < 14) s += '-'; } el('board-pw').value = s; });
   el('board-save').addEventListener('click', () => {
     const pw = el('board-pw').value.trim();
     if (pw.length < 12) { say('board-msg', 'Use at least 12 characters.', 'bad'); return; }
-    act(el('board-save'), 'Save board password', 'Saving', 'board-msg', {board: pw}, 'Finance dashboard: set the board password', 'Saved. Give the board this password. It can take a few minutes to start working, and the old one stops.');
+    act(el('board-save'), 'Save board password', 'Saving', 'board-msg', {board: pw}, 'Finance dashboard: set the board password', 'Saved. Give the board this password. Your admin password has not changed. It can take a few minutes to start working for the board, and the old board password stops.');
   });
   el('board-off').addEventListener('click', () => {
     const b = el('board-off');
@@ -232,7 +248,7 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
   el('admin-save').addEventListener('click', () => {
     const pw = el('admin-pw').value.trim();
     if (pw.length < 16) { say('admin-msg', 'Use at least 16 characters.', 'bad'); return; }
-    act(el('admin-save'), 'Save admin password', 'Saving', 'admin-msg', {admin: pw}, 'Finance dashboard: change the admin password', 'Saved. Use the new admin password from now on.');
+    act(el('admin-save'), 'Save admin password', 'Saving', 'admin-msg', {admin: pw}, 'Finance dashboard: change the admin password', 'Saved. Use the new admin password from now on. The board password has not changed.');
   });
   el('token-save').addEventListener('click', () => { const t = el('token').value.trim(); if (!t) return; try { localStorage.setItem(CFG.tokenKey, t); } catch (e) { /* cannot keep it */ } el('token').value = ''; status(); });
   el('gate-form').addEventListener('submit', async (ev) => {
@@ -240,7 +256,7 @@ input:focus-visible, button:focus-visible { outline: 2px solid var(--orange); ou
     if (!VAULT) return;
     busy(el('go'), true, 'Opening'); say('gate-msg', '');
     try { const s = await unlock(el('pw').value.trim()); el('pw').value = ''; show(s); keep(); }
-    catch (e) { say('gate-msg', 'That password did not open it. Check for a typo and try again.', 'bad'); busy(el('go'), false, 'Open'); el('pw').select(); }
+    catch (e) { say('gate-msg', 'That password did not open it. Check for a typo and try again. A password saved in the last few minutes can take a little while to start working.', 'bad'); busy(el('go'), false, 'Open'); el('pw').select(); }
   });
   (async () => {
     busy(el('go'), true);
