@@ -60,54 +60,52 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-03T10:53:10Z",
+  "at": "2026-12-03T16:48:20Z",
   "date": "2026-12-03",
   "items": [
    {
     "cardId": "bofa-ach-access-kristen",
     "mins": 30,
-    "start": "09:00",
+    "start": "12:00",
     "why": "Urgent: overdue AP payments cannot go out"
    },
    {
     "cardId": "community-planning-meeting-prep",
     "mins": 30,
-    "start": "09:30",
+    "start": "12:30",
     "why": "Due today; the group needs it before Dec 15"
    },
    {
     "cardId": "roster-rightsize-input-andy",
     "mins": 60,
-    "start": "10:00",
+    "start": "13:15",
     "why": "Urgent; Andy needs it before Saturday's call"
    },
    {
     "cardId": "finance-role-requirements",
     "mins": 60,
-    "start": "11:15",
-    "why": "Overdue; on Friday's agenda with Andy and Paul"
-   },
-   {
-    "cardId": "c-mwzttgza-qh281",
-    "mins": 60,
-    "start": "13:30",
-    "why": "Before Friday's Fields Committee"
-   },
-   {
-    "cardId": "indoor-space-budget-total",
-    "mins": 45,
     "start": "14:45",
-    "why": "Same numbers as the facility calculations"
+    "why": "Overdue; on Friday's agenda with Andy and Paul"
    }
   ],
   "later": [
    {
+    "cardId": "c-mwzttgza-qh281",
+    "date": "2026-12-04",
+    "why": "Friday morning, before the 1:00 Fields Committee"
+   },
+   {
     "cardId": "credit-card-receipt-work",
     "date": "2026-12-07",
     "why": "Before Monday's Finance Weekly with Nirmala"
+   },
+   {
+    "cardId": "indoor-space-budget-total",
+    "date": "2026-12-08",
+    "why": "Builds on the facility calculations; before Wednesday's Ops call"
    }
   ],
-  "summary": "No meetings today, so clear the overdue work before Friday's three calls. Restore the Bank of America access first, then send the Dec 15 what-to-bring email and your Roster Rightsize input to Andy."
+  "summary": "No meetings today, so use the afternoon to clear what Friday's calls need. Restore the Bank of America access first, then send the Dec 15 what-to-bring email and your Roster Rightsize input to Andy."
  },
  "inbox": {
   "added": 0,
@@ -368,10 +366,10 @@
    }
   ],
   "headline": "AP payments stay stuck until the Bank of America access is restored. On Friday at 1:00 PM the Fields Committee now sits on top of the Manhattan University call.",
-  "lastRun": "2026-12-03T10:53:10Z",
+  "lastRun": "2026-12-03T16:48:20Z",
   "lastRunStatus": "ok",
   "meetingsRefreshed": 19,
-  "notesScanned": 53,
+  "notesScanned": 19,
   "themes": [
    {
     "name": "Deficit and forecast",
