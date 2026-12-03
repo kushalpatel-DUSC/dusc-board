@@ -1598,6 +1598,32 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "ga-summer-showcase-summaries-andy": {
+  "cats": [
+   "finance",
+   "academy"
+  ],
+  "createdAt": "2026-12-03T03:06:10Z",
+  "doneAt": null,
+  "due": null,
+  "id": "ga-summer-showcase-summaries-andy",
+  "note": "Andy still wants to know what caused the summer overrun; KP said he would talk to Nirmala and Leanne again.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Budget gap and costs",
+  "raised": "2026-12-02",
+  "source": "Email: GA Showcases",
+  "sourceKind": "email",
+  "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1883516592051502535",
+  "status": "todo",
+  "title": "Find out what summaries already exist for last summer's GA Showcase (budget against actuals) and send them to Andy and Paul",
+  "updatedAt": "2026-12-03T03:06:10Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "ga-winter-showcase-overrun-andy": {
   "cats": [
    "finance",
@@ -1620,6 +1646,32 @@
   "status": "todo",
   "title": "Send Andy an explanation of why the upcoming GA Winter Showcase is heading for an overrun, plus the latest MLS Next Fest income and expense estimates",
   "updatedAt": "2026-12-01T17:06:26Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "ga-winter-showcase-underpayment-savings": {
+  "cats": [
+   "finance",
+   "academy"
+  ],
+  "createdAt": "2026-12-03T03:06:10Z",
+  "doneAt": null,
+  "due": null,
+  "id": "ga-winter-showcase-underpayment-savings",
+  "note": "Andy and Paul: $56,480 collected against $71,750 at full price; 15 players paying part and 5 paying nothing. KP said he would also look into hotel and flight reimbursements.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Reporting to Andy, Paul and the Board",
+  "raised": "2026-12-02",
+  "source": "Email: GA Showcases",
+  "sourceKind": "email",
+  "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1883516592051502535",
+  "status": "todo",
+  "title": "Explain to Andy why 20 of the 41 GA Winter Showcase players are paying less than the full $1,750, whether they can be made to pay, and where savings can still be made",
+  "updatedAt": "2026-12-03T03:06:10Z",
   "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
