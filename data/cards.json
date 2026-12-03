@@ -2994,6 +2994,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "roster-rightsize-input-andy": {
+  "cats": [
+   "academy"
+  ],
+  "createdAt": "2026-12-03T01:10:00Z",
+  "doneAt": null,
+  "due": null,
+  "id": "roster-rightsize-input-andy",
+  "note": "Andy asked Kyle and KP to get the project running ASAP: all Academy teams at target roster size by end of Feb 2027 (kick-off, action items, weekly dashboard call).",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": "urgent",
+  "project": null,
+  "raised": "2026-12-02",
+  "source": "Email: Project Roster Rightsize",
+  "sourceKind": "email",
+  "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1883497381352243549",
+  "status": "todo",
+  "title": "Send Andy your input on the Project Roster Rightsize plan: edits or additions, ideas for next steps, and how and when to involve Alex and Jason",
+  "updatedAt": "2026-12-03T01:10:00Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "select-teams-summer26-mtg": {
   "area": "Programs",
   "cats": [],
