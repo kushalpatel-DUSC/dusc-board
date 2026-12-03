@@ -932,18 +932,18 @@
  "finance-catchup-andy-paul-weekly": {
   "actions": [],
   "area": "Finance",
-  "date": "2026-11-27",
+  "date": "2026-12-04",
   "decisions": [],
   "fileId": "14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc",
   "keyPoints": [
-   "Newest section is Fri Nov 27, with five agenda topics and space for Andy and Paul to add items.",
-   "Friday topics: Dec 8 forecast, GA showcase overrun, finance role, healthcare enrollment, Giving Tuesday.",
-   "The Wed Nov 25 section still has no notes, decisions or recap; Gemini produced no summary."
+   "Newest section is Fri Dec 4, with seven agenda topics and space for Andy and Paul to add items.",
+   "Dec 4 topics: auditors' summary of changes, Dec 8 forecast, GA showcase overrun, healthcare enrollment, Bank of America access.",
+   "The Nov 25 and Nov 27 sections still have no notes, decisions or recap."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-11-26T10:48:19.971Z",
+  "modified": "2026-12-03T10:53:10Z",
   "openQuestions": [],
-  "summary": "The shared notes doc for the calls with Andy and Paul. It now holds the agenda for Friday 11/27 above Wednesday's section; nothing has been typed under either yet.",
+  "summary": "The shared notes doc for the calls with Andy and Paul. It now holds the agenda for Friday Dec 4 at the top; nothing has been typed under any section yet.",
   "title": "Finance Catch Up - Andy + Paul Weekly (running notes)",
   "url": "https://docs.google.com/document/d/14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc/edit"
  },
@@ -1489,17 +1489,18 @@
    "Club financial picture shared with Kyle: looking at a $550–600k deficit.",
    "Finance hire is likely January; the job description is being finalized and goes out shortly.",
    "Tryouts to fill open roster spots: Jason Orban is to send one clear email to promote them.",
-   "KP will write the travel spending guidelines and send them to Kyle and Nirmala for review.",
-   "Kyle commented Dec 1 that the program dashboard password did not work; KP replied \"Try now\"."
+   "Added under the Nov 30 items: can showcase costs be scaled back, and flights and hotels refunded?",
+   "Per diem replenishment is listed with no notes yet; Byga, media responsibilities and fundraising were not reached."
   ],
   "kind": "Running 1:1 notes",
-  "modified": "2026-12-01T18:17:47.814Z",
+  "modified": "2026-12-02T21:28:22.713Z",
   "openQuestions": [
    "Who owns the Adidas promo re-negotiation with Joe while Kyle is away?",
    "Which roles need replacing, and with whom?",
-   "Who runs Compensation and makes key decisions?"
+   "Who runs Compensation and makes key decisions?",
+   "Can showcase travel costs still be scaled back, or flights and hotels refunded?"
   ],
-  "summary": "Running 1:1 notes with Kyle. Since Monday's meeting: Jason is to send one clear tryout email, and KP has replied again to Kyle's comment that program dashboard access did not work.",
+  "summary": "Running 1:1 notes with Kyle. The Nov 30 section now also asks whether showcase costs can be scaled back or flights and hotels refunded, and lists per diem replenishment; the next 1:1 is Monday Dec 7.",
   "title": "Kyle / Kushal 1:1",
   "url": "https://docs.google.com/document/d/1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4/edit"
  },
@@ -1926,18 +1927,20 @@
   "decisions": [
    "Jesse's futsal program goes ahead (TD/DOC → Ops → KP financial check).",
    "Decision process for new programs: TD/DOC → Ops → financial viability (KP).",
-   "Max and Jason W make the Media Day college brochures."
+   "Max and Jason W make the Media Day college brochures.",
+   "Finalize winter space conservatively and release the uncommitted extra space.",
+   "KP joins the Tuesday 1:00 PM ops call with Dmitri for spring permits."
   ],
   "fileId": "1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg",
   "keyPoints": [
-   "Dec 2 agenda: Thompson Street Saturdays, Immaculate Conception Thursdays 4–6pm, St. Luke's contract, January–February schedule, indoor budget.",
-   "Also Dec 2: Parks spring renewals, and how to get new permits such as Lower Riverside Park.",
-   "Added under the Dec 2 agenda: camp pricing, and Stephen Gaynor is waiting for DUSC to sign the contract.",
-   "Little Red Thompson St: Monday–Thursday 7:30–9pm and Saturday 9–4:30; Charlton Tuesday–Thursday 6–8:30pm. Prices still to come.",
-   "Dec 15 community programming meeting covers classes, Rec, coach development, school programs, camps, media needs and NEST."
+   "Dec 2 call: winter space is being finalized conservatively and the uncommitted extra space released.",
+   "Every team has an indoor slot except two girls teams; U7 and U8 get one indoor session a week.",
+   "About $55,000 remains in the facilities budget through spring, including Queens College.",
+   "KP, Mal, Leanne and Kyle are to join a call with Dmitri on Tuesday at 1pm about spring Parks permits.",
+   "Still under Add your items: camp pricing, and Stephen Gaynor is waiting for DUSC to sign the contract."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-02T05:52:42.890Z",
+  "modified": "2026-12-02T20:23:30.238Z",
   "openQuestions": [
    "What do Thompson Street and Charlton cost this winter?",
    "How much has the GA Winter Showcase cost against the $54,000 taken in?",
@@ -1945,7 +1948,7 @@
    "What is the plan for NEST?",
    "How does DUSC go about getting new Parks permits, such as the new Lower Riverside Park field?"
   ],
-  "summary": "The ops hub: action table, winter space tracker and meeting log. Today's Dec 2 section holds the reworked agenda, with camp pricing and the Stephen Gaynor contract added underneath.",
+  "summary": "The ops hub: action table, winter space tracker and meeting log. The Dec 2 section now holds the call's notes, decisions, action items and recap; the January–February indoor schedule is due out Friday.",
   "title": "DUSC Ops Meeting (running notes)",
   "url": "https://docs.google.com/document/d/1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg/edit"
  },

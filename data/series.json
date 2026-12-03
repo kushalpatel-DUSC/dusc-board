@@ -41,8 +41,8 @@
   "recurringEventId": null,
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "Monday's audit draft review agreed the treatments, and the auditors send a summary of changes by Friday. Nirmala is compiling answers to Andy's audit questions. The regular Friday call returns Dec 4, four days before the board meeting.",
-  "updatedAt": "2026-12-02T16:49:59Z",
+  "summary": "Friday's 2:00 call is the last regular one before the Dec 8 board meeting, with an extra call Saturday at 10:00. The agenda is in the notes doc and the email draft is waiting. Open with Andy and Paul: the auditors' summary of changes, the forecast, and Bank of America access.",
+  "updatedAt": "2026-12-03T10:53:10Z",
   "userEdited": false
  },
  "community-rec": {
@@ -95,7 +95,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "Tuesday's 12/1 Rec/Class/Camp call has no notes in Drive yet; the last are still from 11/5. The December Classic tournament is cancelled, and Mal's in-person planning meeting is Dec 15 at 1:00. Next call is Tue 12/8.",
-  "updatedAt": "2026-12-02T16:49:59Z",
+  "updatedAt": "2026-12-03T10:53:10Z",
   "userEdited": false
  },
  "finance-weekly": {
@@ -146,7 +146,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "Tuesday's hour with Nirmala found the audit nearly finished and put the forecast deficit at $500,000 to $600,000. She is compiling answers to Andy's audit questions and handling the PDM paperwork; you owe a text to Paul and a review of the GA showcase coach budget. Next is Mon 12/7, the day before the board meets.",
-  "updatedAt": "2026-12-02T16:49:59Z",
+  "updatedAt": "2026-12-03T10:53:10Z",
   "userEdited": false
  },
  "kyle-1on1": {
@@ -197,8 +197,8 @@
   "recurringEventId": "dl8u6u3aa631dog9ncdpbfkrbk",
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "The first 1:1 since Kyle's leave ran Monday 11/30: a $550–600k deficit, a finance hire likely in January, and Jason to send a clear tryout email. The travel spending guidelines are now ticked done on the board. Next 1:1 is Mon 12/7.",
-  "updatedAt": "2026-12-02T16:49:59Z",
+  "summary": "The Nov 30 notes now carry two added items: whether showcase costs can be scaled back or refunded, and per diem replenishment. Kyle is still to confirm his program dashboard access. Next 1:1 is Monday Dec 7, the day before the board meeting.",
+  "updatedAt": "2026-12-03T10:53:10Z",
   "userEdited": false
  },
  "kyle-andy-weekly": {
@@ -234,7 +234,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "Nothing is on your calendar for this series. What Andy needs from you now runs through the auditors' summary of changes this week and the Friday finance call on Dec 4.",
-  "updatedAt": "2026-12-02T16:49:59Z",
+  "updatedAt": "2026-12-03T10:53:10Z",
   "userEdited": false
  },
  "ops-weekly": {
@@ -268,7 +268,7 @@
    "url": "https://docs.google.com/document/d/1J-AwvlCESB9Ch8EGZZEEvj3VUkq0e5q2MeafvIdfhEE/edit?usp=drivesdk&ouid=114282482648379906347"
   },
   "name": "Ops Weekly Call",
-  "nextAt": "2026-12-02T13:30:00-05:00",
+  "nextAt": "2026-12-08T13:00:00-05:00",
   "notesDoc": {
    "docId": "1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg",
    "match": [
@@ -285,8 +285,8 @@
   "recurringEventId": "606at15gvqj7ouob03ih8mg854",
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "On 12/2 you and Mal agreed to finalize winter space conservatively and release the uncommitted extra space. Still open: the two girls teams with no indoor slot and a second indoor day for U7/U8 (you are asking Leanne), and the January–February indoor schedule Mal expects out by Friday. You now join Mal's Tuesday 1:00 PM ops call with Dmitri for spring permits.",
-  "updatedAt": "2026-12-02T23:07:58Z",
+  "summary": "On 12/2 you and Mal agreed to finalize winter space conservatively and release the uncommitted extra space. Still open: the two girls teams with no indoor slot, a second indoor day for U7/U8, and the January–February schedule Mal expects out Friday. Next is Tuesday's 1:00 PM call with Dmitri on spring permits.",
+  "updatedAt": "2026-12-03T10:53:10Z",
   "userEdited": false
  },
  "soccer-for-all": {
@@ -318,7 +318,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "The 11/18 committee meeting came off your calendar and no new date is set. The 11/19 SFA review agreed to count scholarships per program line; Nirmala is finalizing the SFA number with Simon for Morgan; Mal is adding about 60 missing names to her sheet and asking PlayMetrics how to report discounts. The Academy's 67 players include scholarship players, which skews the rate analysis.",
-  "updatedAt": "2026-12-02T16:49:59Z",
+  "updatedAt": "2026-12-03T10:53:10Z",
   "userEdited": false
  },
  "vendors": {
@@ -354,7 +354,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "No vendor meeting is on the calendar for the next two weeks. Monday's audit review settled that Adidas uniforms are booked as sponsorship income; how Soccer Post credits are booked is still being checked. Mal is asking Soccer Post about branded hats for coaches. Still open: the Adidas contract caps.",
-  "updatedAt": "2026-12-02T16:49:59Z",
+  "updatedAt": "2026-12-03T10:53:10Z",
   "userEdited": false
  }
 }

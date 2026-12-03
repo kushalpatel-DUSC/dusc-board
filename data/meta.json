@@ -60,41 +60,54 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-02T16:49:59Z",
-  "date": "2026-12-02",
+  "at": "2026-12-03T10:53:10Z",
+  "date": "2026-12-03",
   "items": [
    {
     "cardId": "bofa-ach-access-kristen",
     "mins": 30,
-    "start": "12:00",
-    "why": "Urgent: last week's and today's AP runs are unpaid"
+    "start": "09:00",
+    "why": "Urgent: overdue AP payments cannot go out"
    },
    {
-    "cardId": "indoor-space-budget-total",
+    "cardId": "community-planning-meeting-prep",
+    "mins": 30,
+    "start": "09:30",
+    "why": "Due today; the group needs it before Dec 15"
+   },
+   {
+    "cardId": "roster-rightsize-input-andy",
     "mins": 60,
-    "start": "12:30",
-    "why": "Ops call at 1:30 needs the total"
+    "start": "10:00",
+    "why": "Urgent; Andy needs it before Saturday's call"
    },
    {
     "cardId": "finance-role-requirements",
     "mins": 60,
-    "start": "15:00",
-    "why": "Overdue; January start needs it out"
+    "start": "11:15",
+    "why": "Overdue; on Friday's agenda with Andy and Paul"
+   },
+   {
+    "cardId": "c-mwzttgza-qh281",
+    "mins": 60,
+    "start": "13:30",
+    "why": "Before Friday's Fields Committee"
+   },
+   {
+    "cardId": "indoor-space-budget-total",
+    "mins": 45,
+    "start": "14:45",
+    "why": "Same numbers as the facility calculations"
    }
   ],
   "later": [
    {
-    "cardId": "c-mwzttgza-qh281",
-    "date": "2026-12-03",
-    "why": "Before Friday's Fields Committee"
-   },
-   {
     "cardId": "credit-card-receipt-work",
-    "date": "2026-12-04",
-    "why": "Before Friday's 2:00 finance call"
+    "date": "2026-12-07",
+    "why": "Before Monday's Finance Weekly with Nirmala"
    }
   ],
-  "summary": "The afternoon turns on the 1:30 Ops call with Mal. Restore the Bank of America access so the AP payments go out, then finish the indoor space total before the call."
+  "summary": "No meetings today, so clear the overdue work before Friday's three calls. Restore the Bank of America access first, then send the Dec 15 what-to-bring email and your Roster Rightsize input to Andy."
  },
  "inbox": {
   "added": 0,
@@ -201,48 +214,28 @@
   "brief": [
    {
     "label": "Today",
-    "text": "Restore the Bank of America ACH access so last week's and this week's AP payments can go out."
+    "text": "Restore the Bank of America access so the overdue and this week's AP payments can go out."
    },
    {
     "label": "Today",
-    "text": "Finish the full winter indoor space total before the 1:30 Ops call with Mal."
+    "text": "Email the community programming group what to bring to the Dec 15 planning meeting; the card is due today."
    },
    {
-    "label": "Today",
-    "text": "Settle at the Ops call who signs the Stephen Gaynor contract; the school is waiting on DUSC."
-   },
-   {
-    "label": "Thu 12/3",
-    "text": "Email the community programming group what to bring to the Dec 15 planning meeting."
+    "label": "Fri 12/4",
+    "text": "Sort out Friday at 1:00 PM: the Fields Committee has moved onto your Manhattan University call."
    },
    {
     "label": "Fri 12/4",
     "text": "Get at least 7 of the 14 eligible staff enrolled in a health plan before Friday's 11:59 PM cutoff."
+   },
+   {
+    "label": "Sat 12/5",
+    "text": "Send Andy your Roster Rightsize input and Paul his forecast numbers before Saturday's 10:00 call."
    }
   ],
   "cardsAdded": 0,
   "cardsCompleted": 0,
   "deadlines": [
-   {
-    "date": "2026-12-02",
-    "label": "Bank of America ACH access restored; this week's AP run is due today",
-    "who": "KP"
-   },
-   {
-    "date": "2026-12-02",
-    "label": "Ops Weekly Call (1:30): bring the winter indoor space total",
-    "who": "KP, Mal"
-   },
-   {
-    "date": "2026-12-02",
-    "label": "Girls Academy winter showcase, San Diego, Dec 2–7",
-    "who": "Leanne, Kyle"
-   },
-   {
-    "date": "2026-12-02",
-    "label": "MLS Next Fest, Mesa, Dec 2–13; Academy outdoor under HRPT permit through Dec 18",
-    "who": "Leanne"
-   },
    {
     "date": "2026-12-03",
     "label": "Email the community programming group what to bring on Dec 15",
@@ -250,13 +243,13 @@
    },
    {
     "date": "2026-12-04",
-    "label": "Fields Committee meeting (12:00)",
-    "who": "KP"
+    "label": "Fields Committee (moved to 1:00 PM) clashes with the Manhattan University call (1:00 PM)",
+    "who": "KP, Jason"
    },
    {
     "date": "2026-12-04",
-    "label": "First call with Manhattan University on spring field access (1:00)",
-    "who": "KP, Jason"
+    "label": "Weekly Finance Call with Andy and Paul (2:00 PM)",
+    "who": "KP, Andy, Paul"
    },
    {
     "date": "2026-12-04",
@@ -265,8 +258,18 @@
    },
    {
     "date": "2026-12-04",
+    "label": "January–February indoor schedule released",
+    "who": "Mal"
+   },
+   {
+    "date": "2026-12-04",
     "label": "Health plan open enrollment closes at 11:59 PM; 7 of 14 eligible staff needed",
     "who": "Paul, Nirmala, KP"
+   },
+   {
+    "date": "2026-12-05",
+    "label": "Extra finance call with Andy and Paul (10:00 AM)",
+    "who": "KP, Andy, Paul"
    },
    {
     "date": "2026-12-05",
@@ -279,14 +282,29 @@
     "who": "KP"
    },
    {
+    "date": "2026-12-07",
+    "label": "Girls Academy winter showcase in San Diego ends",
+    "who": "Leanne, Kyle"
+   },
+   {
     "date": "2026-12-08",
     "label": "Board meeting — financial forecast and audit",
     "who": "Paul, KP, Andy, Nirmala"
    },
    {
     "date": "2026-12-08",
+    "label": "Ops call with Dmitri on spring Parks permits (1:00 PM)",
+    "who": "KP, Mal"
+   },
+   {
+    "date": "2026-12-08",
     "label": "Follow up on NEST",
     "who": "KP"
+   },
+   {
+    "date": "2026-12-13",
+    "label": "MLS Next Fest in Mesa ends",
+    "who": "Leanne"
    },
    {
     "date": "2026-12-14",
@@ -295,13 +313,18 @@
    },
    {
     "date": "2026-12-15",
+    "label": "Finance Committee meeting (12:00)",
+    "who": "KP"
+   },
+   {
+    "date": "2026-12-15",
     "label": "Community programming planning meeting (1:00, in person)",
     "who": "KP, Mal, Gustavo"
    },
    {
-    "date": "2026-12-15",
-    "label": "Finance Committee meeting (12:00)",
-    "who": "KP"
+    "date": "2026-12-18",
+    "label": "Academy fall season ends; outdoor training under the HRPT permit stops",
+    "who": "Leanne"
    },
    {
     "date": "2027-01-05",
@@ -344,35 +367,35 @@
     "who": "Ops"
    }
   ],
-  "headline": "AP payments are stuck until the Bank of America ACH access is restored. The 1:30 Ops call still needs the full winter indoor space total.",
-  "lastRun": "2026-12-02T16:49:59Z",
+  "headline": "AP payments stay stuck until the Bank of America access is restored. On Friday at 1:00 PM the Fields Committee now sits on top of the Manhattan University call.",
+  "lastRun": "2026-12-03T10:53:10Z",
   "lastRunStatus": "ok",
-  "meetingsRefreshed": 17,
+  "meetingsRefreshed": 19,
   "notesScanned": 53,
   "themes": [
    {
     "name": "Deficit and forecast",
-    "text": "Tuesday's finance hour put the forecast annual deficit at $500,000 to $600,000. Paul leads a simple forecast for the Dec 8 board."
+    "text": "The forecast annual deficit is $500,000 to $600,000. Paul's worksheet for the Dec 8 board still needs KP's receivables, fields forecast and showcase numbers."
    },
    {
     "name": "Audit and board",
-    "text": "The audit is nearly finished. Nirmala is compiling answers and evidence for Andy's questions, and the auditors send their summary of changes by Friday."
+    "text": "The auditors owe their summary of changes by Friday. Friday's 2:00 call and an extra Saturday call with Andy and Paul lock what the board sees."
    },
    {
     "name": "Showcase spending",
-    "text": "The travel spending guidelines are ticked done as showcase and Fest travel begins. KP still owes a review of the GA showcase coach budget."
+    "text": "Andy has asked why the GA Winter Showcase is heading over and why 20 of 41 players pay less than $1,750. KP owes both answers."
    },
    {
     "name": "Finance capacity",
-    "text": "ACH payments are blocked until KP restores the Bank of America access. The finance hire now looks like January; KP's job description is overdue."
+    "text": "AP payments wait on KP restoring the Bank of America access. The finance hire looks like January; KP's job description is overdue."
    },
    {
     "name": "Healthcare",
-    "text": "The notice to staff is ticked done. Enrollment closes Friday at 11:59 PM and needs 7 of 14 eligible staff; Paul leads."
+    "text": "Enrollment closes Friday at 11:59 PM and needs 7 of 14 eligible staff. Paul leads; an extension was to be requested through Paychex."
    },
    {
     "name": "Winter space and permits",
-    "text": "KP ticked the Immaculate Conception bookings and the supply database done. The indoor total is owed today; Stephen Gaynor awaits a signature; Parks renewals close Dec 14."
+    "text": "Space is being finalized conservatively; two girls teams lack an indoor slot. Mal releases the January–February schedule Friday, and Parks renewals close Dec 14."
    }
   ],
   "waitingLong": [
