@@ -426,6 +426,65 @@
   "title": "Community Programming (Oct 14, 22 & Nov 5)",
   "url": "https://docs.google.com/document/d/1PxpYHnYCz1D6hlArX5ohCWRcJB5t-m4k6sapXfnnt7w/edit"
  },
+ "dusc-manhattan-university-initial-2026-12-04": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": "2026-12-07",
+    "id": "thomas-meet-anthony-curtain",
+    "note": "Anthony's schedule decides the date.",
+    "owner": "Thomas",
+    "raised": "2026-12-04",
+    "text": "Thomas Giovatto to see Anthony Curtain (Manhattan AD) on Monday and set up a meeting on a partnership and field access"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": "2026-12-11",
+    "id": "thomas-contact-will-capelli",
+    "note": null,
+    "owner": "Thomas",
+    "raised": "2026-12-04",
+    "text": "Thomas Giovatto to contact Will at Capelli and set a meeting date within the next week"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "thomas-arrange-capelli-conversation",
+    "note": "DUSC is in year 2 of 5 with Adidas.",
+    "owner": "Thomas",
+    "raised": "2026-12-04",
+    "text": "Thomas Giovatto to arrange a conversation with Capelli on what a collaboration could look like within DUSC's existing contract"
+   }
+  ],
+  "cats": [
+   "fields"
+  ],
+  "date": "2026-12-04",
+  "decisions": [
+   "Open exploratory talks with Capelli and with Manhattan's athletic director, without committing to a switch."
+  ],
+  "fileId": "1aJJ7NNqq92kMHbZzx_4GAeq4-3RS2aOH6U05_y4O01k",
+  "keyPoints": [
+   "Manhattan's new turf should be finished in about two weeks; a 9v9 training area is due to be turfed after January.",
+   "The university has further space plans that Thomas shared in confidence: see the notes doc.",
+   "Draddy Gymnasium could give indoor space for futsal and strength and conditioning.",
+   "Capelli helped fund the field and wants a New York club partner; it is willing to keep DUSC's branding.",
+   "DUSC is in year 2 of a 5-year Adidas contract, so KP was hesitant about any supplier change; exploratory talks only.",
+   "Both sides see the fit: Manhattan has no youth club on site and DUSC needs dependable training space."
+  ],
+  "kind": "Gemini meeting notes",
+  "modified": "2026-12-04T18:46:33.469Z",
+  "openQuestions": [
+   "What field time would DUSC get, and on what terms?",
+   "Can any Capelli arrangement sit alongside the Adidas contract?"
+  ],
+  "summary": "First call between KP, Jason Orban and Thomas Giovatto of Manhattan University on a wider facility partnership. Manhattan's new turf is about two weeks from finished, and both sides want to explore a training hub for DUSC there. Nothing was committed: next come talks with the athletic director, Anthony Curtain, and with Capelli, which helped fund the field.",
+  "title": "DUSC + Manhattan University Initial — Dec 4 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/1aJJ7NNqq92kMHbZzx_4GAeq4-3RS2aOH6U05_y4O01k/edit?usp=drivesdk&ouid=114282482648379906347"
+ },
  "dusc-rec-meeting-2026-11-05": {
   "actions": [
    {

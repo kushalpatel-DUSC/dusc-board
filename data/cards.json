@@ -3556,5 +3556,30 @@
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
+ },
+ "winter-schedule-release-comms-mal": {
+  "cats": [
+   "ops"
+  ],
+  "createdAt": "2026-12-04T19:06:19Z",
+  "doneAt": null,
+  "due": null,
+  "id": "winter-schedule-release-comms-mal",
+  "note": "Mal wanted the schedule live today; the Fields Committee asked whether families are being told March may look different.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Winter season setup",
+  "raised": "2026-12-04",
+  "source": "Email: Field Committee",
+  "sourceKind": "email",
+  "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-a:r7275807259367262144",
+  "status": "todo",
+  "title": "Tell Mal whether to hold the winter schedule release and how to communicate that it covers January and February only",
+  "updatedAt": "2026-12-04T19:06:19Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
  }
 }
