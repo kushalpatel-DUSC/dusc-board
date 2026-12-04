@@ -60,7 +60,7 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-03T20:48:06Z",
+  "at": "2026-12-04T10:51:16Z",
   "date": "2026-12-04",
   "items": [
    {
@@ -217,15 +217,15 @@
    },
    {
     "label": "Today",
-    "text": "Email the community programming group what to bring to the Dec 15 planning meeting; the card is due today."
+    "text": "Sort out 1:00 PM: the Fields Committee now sits on top of your Manhattan University call."
    },
    {
-    "label": "Fri 12/4",
-    "text": "Sort out Friday at 1:00 PM: the Fields Committee has moved onto your Manhattan University call."
+    "label": "Today",
+    "text": "Get at least 7 of the 14 eligible staff enrolled in a health plan before tonight's 11:59 PM cutoff."
    },
    {
-    "label": "Fri 12/4",
-    "text": "Get at least 7 of the 14 eligible staff enrolled in a health plan before Friday's 11:59 PM cutoff."
+    "label": "Today",
+    "text": "Email the community programming group what to bring to the Dec 15 planning meeting; the card was due Thursday."
    },
    {
     "label": "Sat 12/5",
@@ -235,11 +235,6 @@
   "cardsAdded": 0,
   "cardsCompleted": 0,
   "deadlines": [
-   {
-    "date": "2026-12-03",
-    "label": "Email the community programming group what to bring on Dec 15",
-    "who": "KP"
-   },
    {
     "date": "2026-12-04",
     "label": "Fields Committee (moved to 1:00 PM) clashes with the Manhattan University call (1:00 PM)",
@@ -366,8 +361,8 @@
     "who": "Ops"
    }
   ],
-  "headline": "AP payments stay stuck until the Bank of America access is restored. On Friday at 1:00 PM the Fields Committee now sits on top of the Manhattan University call.",
-  "lastRun": "2026-12-03T20:48:06Z",
+  "headline": "AP payments stay stuck until the Bank of America access is restored. Today at 1:00 PM the Fields Committee sits on top of the Manhattan University call.",
+  "lastRun": "2026-12-04T10:51:16Z",
   "lastRunStatus": "ok",
   "meetingsRefreshed": 19,
   "notesScanned": 53,
@@ -378,7 +373,7 @@
    },
    {
     "name": "Audit and board",
-    "text": "The auditors owe their summary of changes by Friday. Friday's 2:00 call and an extra Saturday call with Andy and Paul lock what the board sees."
+    "text": "The auditors owe their summary of changes today. Today's 2:00 call and an extra Saturday call with Andy and Paul lock what the board sees."
    },
    {
     "name": "Showcase spending",
@@ -390,11 +385,11 @@
    },
    {
     "name": "Healthcare",
-    "text": "Enrollment closes Friday at 11:59 PM and needs 7 of 14 eligible staff. Paul leads; an extension was to be requested through Paychex."
+    "text": "Enrollment closes tonight at 11:59 PM and needs 7 of 14 eligible staff. Paul leads; an extension was to be requested through Paychex."
    },
    {
     "name": "Winter space and permits",
-    "text": "Space is being finalized conservatively; two girls teams lack an indoor slot. Mal releases the January–February schedule Friday, and Parks renewals close Dec 14."
+    "text": "Space is being finalized conservatively; two girls teams lack an indoor slot. Mal releases the January–February schedule today, and Parks renewals close Dec 14."
    }
   ],
   "waitingLong": [
