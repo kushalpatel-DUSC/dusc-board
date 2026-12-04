@@ -1724,6 +1724,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "health-enrollment-calls-dec4": {
+  "cats": [
+   "staff"
+  ],
+  "createdAt": "2026-12-04T17:05:43Z",
+  "doneAt": null,
+  "due": "2026-12-04",
+  "id": "health-enrollment-calls-dec4",
+  "note": "Paul asked KP and Kyle to split the calls: sign-ups are below the number the plan needs, and Paul is in meetings until mid-afternoon.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": "urgent",
+  "project": "Staff and HR",
+  "raised": "2026-12-04",
+  "source": "Email: Annual Enrollment is Here!",
+  "sourceKind": "email",
+  "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1883025684262671695",
+  "status": "todo",
+  "title": "Call the full-time staff who declined or have not responded on the health plan before open enrollment closes at midnight tonight",
+  "updatedAt": "2026-12-04T17:05:43Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "hrpt-coi-renewal": {
   "area": "Finance",
   "cats": [
