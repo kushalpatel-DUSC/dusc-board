@@ -60,53 +60,51 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-04T10:51:16Z",
+  "at": "2026-12-04T16:52:00Z",
   "date": "2026-12-04",
   "items": [
    {
     "cardId": "bofa-ach-access-kristen",
     "mins": 30,
-    "start": "09:00",
-    "why": "Urgent: overdue AP payments cannot go out"
+    "start": "12:00",
+    "why": "Urgent; on the 2:00 agenda with Andy and Paul"
    },
    {
     "cardId": "community-planning-meeting-prep",
     "mins": 30,
-    "start": "09:30",
+    "start": "12:30",
     "why": "Was due Thursday; the group needs it before Dec 15"
-   },
-   {
-    "cardId": "finance-role-requirements",
-    "mins": 60,
-    "start": "10:15",
-    "why": "Overdue; on the 2:00 agenda with Andy and Paul"
-   },
-   {
-    "cardId": "c-mwzttgza-qh281",
-    "mins": 60,
-    "start": "11:30",
-    "why": "Before the 1:00 Fields Committee"
    },
    {
     "cardId": "roster-rightsize-input-andy",
     "mins": 60,
     "start": "15:15",
-    "why": "Urgent; Andy needs it before Saturday's 10:00 call"
+    "why": "Urgent; Andy wants it before Monday's 10:00 call"
    }
   ],
   "later": [
+   {
+    "cardId": "finance-role-requirements",
+    "date": "2026-12-07",
+    "why": "Overdue; agree the timing on today's 2:00 call first"
+   },
    {
     "cardId": "credit-card-receipt-work",
     "date": "2026-12-07",
     "why": "Before Monday's Finance Weekly with Nirmala"
    },
    {
-    "cardId": "indoor-space-budget-total",
+    "cardId": "c-mwzttgza-qh281",
     "date": "2026-12-08",
+    "why": "Before Tuesday's 1:00 Ops call on spring permits"
+   },
+   {
+    "cardId": "indoor-space-budget-total",
+    "date": "2026-12-09",
     "why": "Builds on the facility calculations; before Wednesday's Ops call"
    }
   ],
-  "summary": "Friday turns on the 1:00 clash and the 2:00 call with Andy and Paul. Restore the Bank of America access first, and finish the finance role requirements and facility calculations before 1:00."
+  "summary": "The afternoon turns on the 1:00 clash and the 2:00 call with Andy and Paul. Restore the Bank of America access before 1:00, and write your Roster Rightsize input once the calls are over."
  },
  "inbox": {
   "added": 0,
@@ -217,7 +215,7 @@
    },
    {
     "label": "Today",
-    "text": "Sort out 1:00 PM: the Fields Committee now sits on top of your Manhattan University call."
+    "text": "Sort out 1:00 PM: the Fields Committee still sits on top of your Manhattan University call."
    },
    {
     "label": "Today",
@@ -225,11 +223,11 @@
    },
    {
     "label": "Today",
-    "text": "Email the community programming group what to bring to the Dec 15 planning meeting; the card was due Thursday."
+    "text": "Change the date in the waiting agenda email to Andy and Paul: the extra call moved from Saturday to Monday Dec 7 at 10:00."
    },
    {
-    "label": "Sat 12/5",
-    "text": "Send Andy your Roster Rightsize input and Paul his forecast numbers before Saturday's 10:00 call."
+    "label": "Mon 12/7",
+    "text": "Send Andy your Roster Rightsize input and Paul his forecast numbers before Monday's 10:00 call."
    }
   ],
   "cardsAdded": 0,
@@ -262,11 +260,6 @@
    },
    {
     "date": "2026-12-05",
-    "label": "Extra finance call with Andy and Paul (10:00 AM)",
-    "who": "KP, Andy, Paul"
-   },
-   {
-    "date": "2026-12-05",
     "label": "Pier 40 Indoor available Dec 5–6 — plan needed",
     "who": "Ops"
    },
@@ -279,6 +272,11 @@
     "date": "2026-12-07",
     "label": "Girls Academy winter showcase in San Diego ends",
     "who": "Leanne, Kyle"
+   },
+   {
+    "date": "2026-12-07",
+    "label": "Finance call with Andy and Paul, moved from Saturday (10:00 AM)",
+    "who": "KP, Andy, Paul"
    },
    {
     "date": "2026-12-08",
@@ -362,10 +360,10 @@
    }
   ],
   "headline": "AP payments stay stuck until the Bank of America access is restored. Today at 1:00 PM the Fields Committee sits on top of the Manhattan University call.",
-  "lastRun": "2026-12-04T10:51:16Z",
-  "lastRunStatus": "ok",
+  "lastRun": "2026-12-04T16:52:00Z",
+  "lastRunStatus": "ok — Finance Andy + Paul moved from Sat Dec 5 to Mon Dec 7, 10:00 AM; its notes-doc section and its email draft still say Sat Dec 5 (the sync does not change drafts or existing doc text), so correct the date before sending",
   "meetingsRefreshed": 19,
-  "notesScanned": 53,
+  "notesScanned": 19,
   "themes": [
    {
     "name": "Deficit and forecast",
@@ -373,7 +371,7 @@
    },
    {
     "name": "Audit and board",
-    "text": "The auditors owe their summary of changes today. Today's 2:00 call and an extra Saturday call with Andy and Paul lock what the board sees."
+    "text": "The auditors owe their summary of changes today. Today's 2:00 call and Monday's 10:00 call with Andy and Paul lock what the board sees."
    },
    {
     "name": "Showcase spending",
