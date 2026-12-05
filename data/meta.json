@@ -60,41 +60,48 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-04T20:52:00Z",
-  "date": "2026-12-07",
+  "at": "2026-12-05T10:49:06Z",
+  "date": "2026-12-05",
   "items": [
    {
     "cardId": "roster-rightsize-input-andy",
     "mins": 45,
-    "start": "09:00",
-    "why": "Urgent; Andy wants it before the 10:00 call"
+    "start": "10:00",
+    "why": "Urgent; Andy wants it before Monday's 10:00 call"
    },
    {
-    "cardId": "bofa-ach-access-kristen",
+    "cardId": "academy-dleague-receivables-paul",
     "mins": 30,
-    "start": "10:45",
-    "why": "Urgent; overdue AP payments wait on this"
+    "start": "11:00",
+    "why": "Paul's forecast worksheet needs it before Monday's call"
+   }
+  ],
+  "later": [
+   {
+    "cardId": "bofa-ach-access-kristen",
+    "date": "2026-12-07",
+    "why": "Urgent; the bank is reachable again Monday morning"
+   },
+   {
+    "cardId": "health-enrollment-calls-dec4",
+    "date": "2026-12-07",
+    "why": "Enrollment closed Dec 4; confirm the final count"
    },
    {
     "cardId": "community-planning-meeting-prep",
-    "mins": 30,
-    "start": "11:15",
+    "date": "2026-12-07",
     "why": "Was due Dec 3; the group meets Dec 15"
    },
    {
     "cardId": "credit-card-receipt-work",
-    "mins": 45,
-    "start": "12:00",
+    "date": "2026-12-07",
     "why": "Before the 1:30 Finance Weekly with Nirmala"
    },
    {
     "cardId": "finance-role-requirements",
-    "mins": 60,
-    "start": "15:00",
+    "date": "2026-12-07",
     "why": "Overdue since Nov 27; interviews are this month"
-   }
-  ],
-  "later": [
+   },
    {
     "cardId": "c-mwzttgza-qh281",
     "date": "2026-12-08",
@@ -108,10 +115,10 @@
    {
     "cardId": "reimbursement-policies-system",
     "date": "2026-12-10",
-    "why": "Was due Dec 5; a clear day after the board"
+    "why": "Due today; a clear day after the board"
    }
   ],
-  "summary": "Monday turns on the 10:00 call with Andy and Paul, the last before Tuesday's board meeting. Send Andy your Roster Rightsize input before it, and clear the receipt work before Nirmala at 1:30."
+  "summary": "Nothing is on the calendar today. Two things have to reach Andy and Paul before Monday's 10:00 call: your Roster Rightsize input and the receivables for Paul's forecast worksheet."
  },
  "inbox": {
   "added": 0,
@@ -218,15 +225,11 @@
   "brief": [
    {
     "label": "Today",
-    "text": "Get at least 7 of the 14 eligible staff enrolled in a health plan before tonight's 11:59 PM cutoff."
-   },
-   {
-    "label": "Today",
-    "text": "Tell Mal whether the winter schedule release goes out or holds, and how to say it covers January and February only."
+    "text": "Confirm with Paul whether 7 of the 14 eligible staff enrolled in a health plan before Friday night's cutoff, or whether the extension came through."
    },
    {
     "label": "Mon 12/7",
-    "text": "Send Andy your Roster Rightsize input and Paul his forecast numbers before Monday's 10:00 call."
+    "text": "Send Andy your Roster Rightsize input and Paul the receivables and fields forecast before Monday's 10:00 call."
    },
    {
     "label": "Mon 12/7",
@@ -235,26 +238,15 @@
    {
     "label": "Stuck",
     "text": "Restore the Bank of America access so the overdue and this week's AP payments can go out."
+   },
+   {
+    "label": "Today",
+    "text": "Tell Mal whether the winter schedule release, due out Friday, goes out or holds, and how to say it covers January and February only."
    }
   ],
   "cardsAdded": 0,
   "cardsCompleted": 0,
   "deadlines": [
-   {
-    "date": "2026-12-04",
-    "label": "Auditors' summary of all changes to the financials",
-    "who": "Auditors, Nirmala"
-   },
-   {
-    "date": "2026-12-04",
-    "label": "January–February indoor schedule released",
-    "who": "Mal"
-   },
-   {
-    "date": "2026-12-04",
-    "label": "Health plan open enrollment closes at 11:59 PM; 7 of 14 eligible staff needed",
-    "who": "Paul, Nirmala, KP"
-   },
    {
     "date": "2026-12-05",
     "label": "Pier 40 Indoor available Dec 5–6 — plan needed",
@@ -377,8 +369,8 @@
    }
   ],
   "headline": "The board meets Tuesday Dec 8, and Monday's 10:00 call with Andy and Paul locks what it sees. AP payments stay stuck until the Bank of America access is restored.",
-  "lastRun": "2026-12-04T20:52:00Z",
-  "lastRunStatus": "ok — Finance Andy + Paul (Mon Dec 7, 10:00 AM): its notes-doc section and email draft still say Sat Dec 5 (the sync does not change drafts or existing doc text), so correct the date before sending. No Gemini notes yet from today's 2:00 call with Andy and Paul.",
+  "lastRun": "2026-12-05T10:49:06Z",
+  "lastRunStatus": "ok — no docs changed since Friday. Finance Andy + Paul (Mon Dec 7, 10:00 AM): its notes-doc section and email draft still say Sat Dec 5 (the sync does not change drafts or existing doc text), so correct the date before sending. No Gemini notes from Friday's 2:00 call with Andy and Paul.",
   "meetingsRefreshed": 18,
   "notesScanned": 55,
   "themes": [
@@ -388,7 +380,7 @@
    },
    {
     "name": "Audit and board",
-    "text": "The auditors owed their summary of changes today. Monday's 10:00 call with Andy and Paul locks what the board sees on Tuesday."
+    "text": "The auditors owed their summary of changes on Friday Dec 4; nothing in the notes confirms it arrived. Monday's 10:00 call with Andy and Paul locks what the board sees on Tuesday."
    },
    {
     "name": "Showcase spending",
@@ -400,11 +392,11 @@
    },
    {
     "name": "Healthcare",
-    "text": "Enrollment closes tonight at 11:59 PM and needs 7 of 14 eligible staff. Paul leads; an extension was to be requested through Paychex."
+    "text": "Enrollment closed Friday night and needed 7 of 14 eligible staff. The final count and the Paychex extension request are not in the notes yet; Paul leads."
    },
    {
     "name": "Winter space and permits",
-    "text": "Two girls teams still lack an indoor slot, and Mal waits on KP's word about holding the January–February schedule release. Parks renewals close Dec 14."
+    "text": "Two girls teams still lack an indoor slot, and Mal waits on KP's word about the January–February schedule release, due out Friday. Parks renewals close Dec 14."
    }
   ],
   "waitingLong": [
