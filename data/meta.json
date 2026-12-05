@@ -60,19 +60,19 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-05T10:49:06Z",
+  "at": "2026-12-05T16:50:00Z",
   "date": "2026-12-05",
   "items": [
    {
     "cardId": "roster-rightsize-input-andy",
     "mins": 45,
-    "start": "10:00",
+    "start": "12:00",
     "why": "Urgent; Andy wants it before Monday's 10:00 call"
    },
    {
     "cardId": "academy-dleague-receivables-paul",
     "mins": 30,
-    "start": "11:00",
+    "start": "13:30",
     "why": "Paul's forecast worksheet needs it before Monday's call"
    }
   ],
@@ -118,7 +118,7 @@
     "why": "Due today; a clear day after the board"
    }
   ],
-  "summary": "Nothing is on the calendar today. Two things have to reach Andy and Paul before Monday's 10:00 call: your Roster Rightsize input and the receivables for Paul's forecast worksheet."
+  "summary": "Nothing is on the calendar today. Two things have to reach Andy and Paul before Monday's 10:00 call: your Roster Rightsize input and the receivables for Paul's forecast."
  },
  "inbox": {
   "added": 0,
@@ -369,8 +369,8 @@
    }
   ],
   "headline": "The board meets Tuesday Dec 8, and Monday's 10:00 call with Andy and Paul locks what it sees. AP payments stay stuck until the Bank of America access is restored.",
-  "lastRun": "2026-12-05T10:49:06Z",
-  "lastRunStatus": "ok — no docs changed since Friday. Finance Andy + Paul (Mon Dec 7, 10:00 AM): its notes-doc section and email draft still say Sat Dec 5 (the sync does not change drafts or existing doc text), so correct the date before sending. No Gemini notes from Friday's 2:00 call with Andy and Paul.",
+  "lastRun": "2026-12-05T16:50:00Z",
+  "lastRunStatus": "ok — no docs changed since Friday; club calendar sheet unchanged. Finance Andy + Paul (Mon Dec 7, 10:00 AM): its notes-doc section and email draft still say Sat Dec 5 (the sync does not change drafts or existing doc text), so correct the date before sending, and add the finance support item yourself. No Gemini notes from Friday's 2:00 call with Andy and Paul.",
   "meetingsRefreshed": 18,
   "notesScanned": 55,
   "themes": [
@@ -388,7 +388,7 @@
    },
    {
     "name": "Finance capacity",
-    "text": "AP payments wait on KP restoring the Bank of America access. The finance hire looks like January; KP's job description is overdue."
+    "text": "AP payments wait on KP restoring the Bank of America access. The finance team has asked for more support, and Andy wants that and the open position on Monday's agenda."
    },
    {
     "name": "Healthcare",
