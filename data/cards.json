@@ -400,6 +400,32 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "board-finance-pres-benefit-audit-paul": {
+  "cats": [
+   "finance",
+   "board"
+  ],
+  "createdAt": "2026-12-06T19:05:23Z",
+  "doneAt": null,
+  "due": "2026-12-07",
+  "id": "board-finance-pres-benefit-audit-paul",
+  "note": "Paul needs final benefit revenue and expenses, an updated audit draft, and why the audit P&L shows $25K more revenue and expenses than Nirmala's numbers; Nirmala is preparing the items for Monday's meeting.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Reporting to Andy, Paul and the Board",
+  "raised": "2026-12-06",
+  "source": "Email: Draft Finance pres for Tues night Board",
+  "sourceKind": "email",
+  "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1883847219491132996",
+  "status": "todo",
+  "title": "Get back to Paul by end of Monday with the final Annual Benefit numbers and an explanation of the expense swings in the updated audit draft, for Tuesday's Board finance presentation",
+  "updatedAt": "2026-12-06T19:05:23Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "board-finance-report-budget-variance": {
   "area": "Finance",
   "cats": [
@@ -1584,6 +1610,7 @@
   "doneAt": "2026-12-06T18:17:01.271Z",
   "due": "2026-12-06",
   "id": "ga-showcase-coach-budget-review",
+  "later": false,
   "note": "Coach costs were budgeted at $4,000 per coach; the GA summer showcase ran about $20,000 over.",
   "owner": "KP",
   "pinned": false,
@@ -1599,8 +1626,7 @@
   "updatedAt": "2026-12-06T18:17:01.271Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "later": false
+  "waitingSince": null
  },
  "ga-showcase-overrun": {
   "area": "Finance",
@@ -2504,6 +2530,7 @@
   "doneAt": null,
   "due": "2026-12-11",
   "id": "onboarding-new-hire-procedures",
+  "later": false,
   "note": null,
   "owner": "KP",
   "pinned": false,
@@ -2519,8 +2546,7 @@
   "updatedAt": "2026-12-06T17:41:58.900Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "later": false
+  "waitingSince": null
  },
  "open-enrollment-staff-notice": {
   "area": "People",
@@ -3454,6 +3480,7 @@
    "finance"
   ],
   "createdAt": "2026-12-01T20:51:57Z",
+  "dismissedAt": "2026-12-06T17:42:52.052Z",
   "doneAt": null,
   "due": null,
   "id": "text-paul-leanne-club-card",
@@ -3472,8 +3499,7 @@
   "updatedAt": "2026-12-06T17:42:52.052Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "dismissedAt": "2026-12-06T17:42:52.052Z"
+  "waitingSince": null
  },
  "travel-spending-guidelines-kyle": {
   "area": "Finance",
