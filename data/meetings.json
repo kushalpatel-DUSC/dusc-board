@@ -2202,7 +2202,10 @@
   "status": "upcoming",
   "title": "Rec/Class/Camp Weekly Call",
   "updatedAt": "2026-12-06T16:48:00Z",
-  "userEdited": false
+  "userEdited": false,
+  "agendaSkip": [
+   "Promo table request: has media answered Oumou"
+  ]
  },
  "68tduhijb4iokfbtn99ujkhvku_20261215T150000Z": {
   "agenda": [],
