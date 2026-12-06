@@ -990,19 +990,22 @@
  },
  "finance-catchup-andy-paul-weekly": {
   "actions": [],
-  "area": "Finance",
+  "cats": [
+   "finance"
+  ],
   "date": "2026-12-04",
   "decisions": [],
   "fileId": "14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc",
   "keyPoints": [
-   "Newest section is Fri Dec 4, with seven agenda topics and space for Andy and Paul to add items.",
-   "Dec 4 topics: auditors' summary of changes, Dec 8 forecast, GA showcase overrun, healthcare enrollment, Bank of America access.",
-   "The Nov 25 and Nov 27 sections still have no notes, decisions or recap."
+   "The agenda was rewritten in the doc: the Dec 8 board meeting, the Bank of America issue, finance role cover, healthcare.",
+   "A finance function setup call is on the list: prep for the finance interviews and a review of the job description.",
+   "The earlier sections (Nov 25, Nov 27, Dec 4) are no longer in the doc.",
+   "The section heading still says Sat Dec 5; the call is Monday Dec 7 at 10:00."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-04T10:51:16Z",
+  "modified": "2026-12-06T17:14:09.061Z",
   "openQuestions": [],
-  "summary": "The shared notes doc for the calls with Andy and Paul. It now holds the agenda for Friday Dec 4 at the top; nothing has been typed under any section yet.",
+  "summary": "The shared notes doc for the calls with Andy and Paul. It now holds one section, for Monday's 10:00 call, with your five topics; its heading still reads Sat Dec 5.",
   "title": "Finance Catch Up - Andy + Paul Weekly (running notes)",
   "url": "https://docs.google.com/document/d/14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc/edit"
  },
@@ -1545,21 +1548,21 @@
   "fileId": "1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4",
   "id": "kyle-kushal",
   "keyPoints": [
-   "Club financial picture shared with Kyle: looking at a $550–600k deficit.",
-   "Finance hire is likely January; the job description is being finalized and goes out shortly.",
-   "Tryouts to fill open roster spots: Jason Orban is to send one clear email to promote them.",
-   "Added under the Nov 30 items: can showcase costs be scaled back, and flights and hotels refunded?",
-   "Per diem replenishment is listed with no notes yet; Byga, media responsibilities and fundraising were not reached."
+   "Dec 7 agenda rewritten in the doc: tryouts, winter schedule messaging for Jan/Feb, finance plan, per diem replenishment.",
+   "Per diem replenishment is flagged as something to change in 2027.",
+   "From Nov 30: the club is looking at a $550–600k deficit; the finance hire is likely January.",
+   "From Nov 30: Jason Orban is to send one clear tryout email to promote the open roster spots.",
+   "Still unanswered from Nov 30: can showcase costs be scaled back, or flights and hotels refunded?"
   ],
   "kind": "Running 1:1 notes",
-  "modified": "2026-12-04T10:51:16Z",
+  "modified": "2026-12-06T17:23:40.561Z",
   "openQuestions": [
    "Who owns the Adidas promo re-negotiation with Joe while Kyle is away?",
    "Which roles need replacing, and with whom?",
    "Who runs Compensation and makes key decisions?",
    "Can showcase travel costs still be scaled back, or flights and hotels refunded?"
   ],
-  "summary": "Running 1:1 notes with Kyle. The Nov 30 section now also asks whether showcase costs can be scaled back or flights and hotels refunded, and lists per diem replenishment; the next 1:1 is Monday Dec 7.",
+  "summary": "Running 1:1 notes with Kyle. The Dec 7 section now carries your own topics: tryouts for open roster spots, the winter schedule message, the finance plan and per diem replenishment.",
   "title": "Kyle / Kushal 1:1",
   "url": "https://docs.google.com/document/d/1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4/edit"
  },
