@@ -60,47 +60,38 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-05T20:50:00Z",
-  "date": "2026-12-07",
+  "at": "2026-12-06T10:50:00Z",
+  "date": "2026-12-06",
   "items": [
    {
     "cardId": "roster-rightsize-input-andy",
     "mins": 45,
-    "start": "09:00",
-    "why": "Urgent; Andy wants it before the 10:00 call"
-   },
-   {
-    "cardId": "finance-support-agenda-dec7",
-    "mins": 15,
-    "start": "09:45",
-    "why": "Due today; it goes on the 10:00 agenda"
-   },
-   {
-    "cardId": "bofa-ach-access-kristen",
-    "mins": 30,
-    "start": "10:45",
-    "why": "Urgent; bank is open and AP payments are waiting"
-   },
-   {
-    "cardId": "health-enrollment-calls-dec4",
-    "mins": 15,
-    "start": "11:15",
-    "why": "Enrollment closed Friday; confirm the final count"
-   },
-   {
-    "cardId": "credit-card-receipt-work",
-    "mins": 45,
-    "start": "12:30",
-    "why": "Before the 1:30 Finance Weekly with Nirmala"
+    "start": "10:00",
+    "why": "Urgent; Andy wants it before Monday's 10:00 call"
    },
    {
     "cardId": "community-planning-meeting-prep",
     "mins": 30,
-    "start": "15:00",
-    "why": "Was due Dec 3; the group meets Dec 15"
+    "start": "11:00",
+    "why": "Was due Dec 3; one email, the group meets Dec 15"
    }
   ],
   "later": [
+   {
+    "cardId": "bofa-ach-access-kristen",
+    "date": "2026-12-07",
+    "why": "Urgent; needs the bank open, AP payments are waiting"
+   },
+   {
+    "cardId": "health-enrollment-calls-dec4",
+    "date": "2026-12-07",
+    "why": "Enrollment closed Friday; confirm the final count Monday"
+   },
+   {
+    "cardId": "credit-card-receipt-work",
+    "date": "2026-12-07",
+    "why": "Before Monday's 1:30 Finance Weekly with Nirmala"
+   },
    {
     "cardId": "c-mwzttgza-qh281",
     "date": "2026-12-08",
@@ -122,7 +113,7 @@
     "why": "Was due Dec 5; a clearer day after the board"
    }
   ],
-  "summary": "Monday turns on the 10:00 call with Andy and Paul, the last before Tuesday's board meeting. Your Roster Rightsize input and the finance support agenda item have to be ready before it."
+  "summary": "Sunday has no meetings. The one thing worth doing today is your Roster Rightsize input, which Andy wants before Monday's 10:00 call, the last before Tuesday's board meeting."
  },
  "inbox": {
   "added": 0,
@@ -228,8 +219,12 @@
   "actionsAdded": 0,
   "brief": [
    {
+    "label": "Today",
+    "text": "Send Andy your Roster Rightsize input so he has it before Monday's 10:00 call."
+   },
+   {
     "label": "Mon 12/7",
-    "text": "Send Andy your Roster Rightsize input and Paul the receivables and fields forecast before Monday's 10:00 call."
+    "text": "Send Paul the receivables and the fields forecast for his worksheet before the 10:00 call with him and Andy."
    },
    {
     "label": "Mon 12/7",
@@ -240,10 +235,6 @@
     "text": "Restore the Bank of America access so the overdue and this week's AP payments can go out."
    },
    {
-    "label": "Mon 12/7",
-    "text": "Confirm with Paul whether 7 of the 14 eligible staff enrolled in a health plan by Friday's cutoff, or whether the extension came through."
-   },
-   {
     "label": "This week",
     "text": "Tell Mal whether the winter schedule release, due out last Friday, goes out or holds, and how to say it covers January and February only."
    }
@@ -251,16 +242,6 @@
   "cardsAdded": 0,
   "cardsCompleted": 0,
   "deadlines": [
-   {
-    "date": "2026-12-05",
-    "label": "Pier 40 Indoor available Dec 5–6 — plan needed",
-    "who": "Ops"
-   },
-   {
-    "date": "2026-12-05",
-    "label": "Reimbursement policies and system fixed",
-    "who": "KP"
-   },
    {
     "date": "2026-12-07",
     "label": "Girls Academy winter showcase in San Diego ends",
@@ -373,8 +354,8 @@
    }
   ],
   "headline": "The board meets Tuesday Dec 8, and Monday's 10:00 call with Andy and Paul locks what it sees. AP payments stay stuck until the Bank of America access is restored.",
-  "lastRun": "2026-12-05T20:50:00Z",
-  "lastRunStatus": "ok — no docs changed since Friday; club calendar sheet unchanged; no new agenda work or recaps due. Finance Andy + Paul (Mon Dec 7, 10:00 AM): its notes-doc section and email draft still say Sat Dec 5 (the sync does not change drafts or existing doc text), so correct the date before sending. No Gemini notes from Friday's 2:00 call with Andy and Paul.",
+  "lastRun": "2026-12-06T10:50:00Z",
+  "lastRunStatus": "ok — no docs changed since Friday; club calendar sheet unchanged; no agenda work due today (Tuesday's meetings are prepared on Monday) and no recaps due. Finance Andy + Paul (Mon Dec 7, 10:00 AM): its notes-doc section and email draft still say Sat Dec 5 (the sync does not change drafts or existing doc text), so correct the date before sending. No Gemini notes from Friday's 2:00 call with Andy and Paul.",
   "meetingsRefreshed": 18,
   "notesScanned": 55,
   "themes": [
