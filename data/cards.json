@@ -1860,7 +1860,7 @@
    "fields"
   ],
   "createdAt": "2026-11-24T19:07:18Z",
-  "doneAt": null,
+  "doneAt": "2026-12-06T18:17:11.173Z",
   "due": "2026-11-27",
   "id": "indoor-space-budget-total",
   "later": false,
@@ -1873,9 +1873,9 @@
   "raised": "2026-11-24",
   "source": "Ops Weekly Call — Nov 24 (Gemini)",
   "sourceUrl": "https://docs.google.com/document/d/13IW3tMS0oKvPntPj8vXqA5-p6_dI7hKrfCJv25YLxQE/edit?usp=drivesdk&ouid=114282482648379906347",
-  "status": "todo",
+  "status": "done",
   "title": "Put together the full winter indoor space budget over the break: every contract, hours and cost",
-  "updatedAt": "2026-11-29T03:00:22.555Z",
+  "updatedAt": "2026-12-06T18:17:11.173Z",
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
