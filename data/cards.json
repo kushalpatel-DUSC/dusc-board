@@ -1582,7 +1582,7 @@
   ],
   "createdAt": "2026-12-01T20:51:57Z",
   "doneAt": null,
-  "due": null,
+  "due": "2026-12-06",
   "id": "ga-showcase-coach-budget-review",
   "note": "Coach costs were budgeted at $4,000 per coach; the GA summer showcase ran about $20,000 over.",
   "owner": "KP",
@@ -1595,11 +1595,12 @@
   "sourceUrl": "https://docs.google.com/document/d/1KTTulmmGitRFXOdVv0IungKhjSnHUYOO_fmSWTimm7o/edit?usp=drivesdk&ouid=114282482648379906347",
   "status": "todo",
   "title": "Review the GA showcase coach budget for discrepancies and overruns",
-  "triage": "new",
-  "updatedAt": "2026-12-01T20:51:57Z",
-  "userEdited": false,
+  "triage": null,
+  "updatedAt": "2026-12-06T17:41:52.277Z",
+  "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null
+  "waitingSince": null,
+  "later": false
  },
  "ga-showcase-overrun": {
   "area": "Finance",
