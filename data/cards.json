@@ -3466,13 +3466,14 @@
   "raised": "2026-12-01",
   "source": "Recurring Finance meeting — Dec 1 (Gemini)",
   "sourceUrl": "https://docs.google.com/document/d/1KTTulmmGitRFXOdVv0IungKhjSnHUYOO_fmSWTimm7o/edit?usp=drivesdk&ouid=114282482648379906347",
-  "status": "todo",
+  "status": "dismissed",
   "title": "Text Paul to settle the approval and payment needed so Leanne's club credit card can be used",
-  "triage": "new",
-  "updatedAt": "2026-12-01T20:51:57Z",
-  "userEdited": false,
+  "triage": null,
+  "updatedAt": "2026-12-06T17:42:52.052Z",
+  "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null
+  "waitingSince": null,
+  "dismissedAt": "2026-12-06T17:42:52.052Z"
  },
  "travel-spending-guidelines-kyle": {
   "area": "Finance",
