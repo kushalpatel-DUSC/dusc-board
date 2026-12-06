@@ -1782,7 +1782,7 @@
    "staff"
   ],
   "createdAt": "2026-12-04T17:05:43Z",
-  "doneAt": null,
+  "doneAt": "2026-12-06T20:57:33.093Z",
   "due": "2026-12-04",
   "id": "health-enrollment-calls-dec4",
   "note": "Paul asked KP and Kyle to split the calls: sign-ups are below the number the plan needs, and Paul is in meetings until mid-afternoon.",
@@ -1795,10 +1795,10 @@
   "source": "Email: Annual Enrollment is Here!",
   "sourceKind": "email",
   "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1883025684262671695",
-  "status": "todo",
+  "status": "done",
   "title": "Call the full-time staff who declined or have not responded on the health plan before open enrollment closes at midnight tonight",
-  "updatedAt": "2026-12-04T17:05:43Z",
-  "userEdited": false,
+  "updatedAt": "2026-12-06T20:57:33.093Z",
+  "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
  },
