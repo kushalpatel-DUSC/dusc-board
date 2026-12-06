@@ -2502,7 +2502,7 @@
   ],
   "createdAt": "2026-12-01T20:51:57Z",
   "doneAt": null,
-  "due": null,
+  "due": "2026-12-11",
   "id": "onboarding-new-hire-procedures",
   "note": null,
   "owner": "KP",
@@ -2515,11 +2515,12 @@
   "sourceUrl": "https://docs.google.com/document/d/1KTTulmmGitRFXOdVv0IungKhjSnHUYOO_fmSWTimm7o/edit?usp=drivesdk&ouid=114282482648379906347",
   "status": "todo",
   "title": "Review the procedures for onboarding and managing new hires",
-  "triage": "new",
-  "updatedAt": "2026-12-01T20:51:57Z",
-  "userEdited": false,
+  "triage": null,
+  "updatedAt": "2026-12-06T17:41:58.900Z",
+  "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null
+  "waitingSince": null,
+  "later": false
  },
  "open-enrollment-staff-notice": {
   "area": "People",
