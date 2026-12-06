@@ -1169,7 +1169,7 @@
    "finance"
   ],
   "createdAt": "2026-11-27T10:51:21Z",
-  "doneAt": null,
+  "doneAt": "2026-12-06T18:17:14.340Z",
   "due": "2026-11-27",
   "id": "credit-card-receipt-work",
   "later": false,
@@ -1182,10 +1182,10 @@
   "raised": "2026-11-27",
   "source": "Things I need to fix (scratch list)",
   "sourceUrl": "https://docs.google.com/document/d/1VlIlCwpd-FOGIniNGhS1irdUhji22mTBQNbYWzsAd2I/edit?usp=drivesdk&ouid=114282482648379906347",
-  "status": "todo",
+  "status": "done",
   "title": "Sort out the credit card receipt work",
   "triage": null,
-  "updatedAt": "2026-11-27T21:13:43.230Z",
+  "updatedAt": "2026-12-06T18:17:14.340Z",
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
