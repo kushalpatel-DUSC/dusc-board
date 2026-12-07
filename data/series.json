@@ -42,7 +42,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "Monday's call with Andy and Paul set the picture for the Dec 8 board meeting: a $596,000 forecast deficit, reserves heading to 64 days. KP owes the board PowerPoint, a league and tournament transaction scrub and a finance streamlining plan. Next call is Friday Dec 11.",
-  "updatedAt": "2026-12-07T16:51:01Z",
+  "updatedAt": "2026-12-07T20:58:00Z",
   "userEdited": false
  },
  "community-rec": {
@@ -95,7 +95,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "The last notes are still from 11/5. Your prep sheet for the Dec 15 in-person planning meeting is in Drive, with tables for each person to fill in by Friday Dec 11. Tuesday's 12/8 call is the moment to point everyone to it.",
-  "updatedAt": "2026-12-07T16:51:01Z",
+  "updatedAt": "2026-12-07T20:58:00Z",
   "userEdited": false
  },
  "finance-weekly": {
@@ -122,13 +122,13 @@
    "Bank of America"
   ],
   "lastHeld": {
-   "date": "2026-12-01",
-   "noteId": "recurring-finance-2026-12-01",
-   "title": "Recurring Finance meeting — Dec 1 (Gemini notes)",
-   "url": "https://docs.google.com/document/d/1KTTulmmGitRFXOdVv0IungKhjSnHUYOO_fmSWTimm7o/edit?usp=drivesdk&ouid=114282482648379906347"
+   "date": "2026-12-07",
+   "noteId": "finance-weekly-2026-12-07",
+   "title": "Finance Weekly — Dec 7 (Gemini notes)",
+   "url": "https://docs.google.com/document/d/1D_SiNYkUniKvr_Wvi4sVQzx4lZdXEW3i2WYI-wNe7JU/edit?usp=drivesdk&ouid=114282482648379906347"
   },
   "name": "Finance Weekly (Nirmala)",
-  "nextAt": "2026-12-07T13:30:00-05:00",
+  "nextAt": "2026-12-08T13:30:00-05:00",
   "notesDoc": {
    "docId": "11vtYiwpOpm4eid8Z6-LUL0NpH_jIqk3uyd0Kg4qVkhc",
    "match": [
@@ -145,8 +145,8 @@
   "recurringEventId": "6nc6i1n4kcjaak7pfr2nv8f5r5",
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "Tuesday's 12/1 hour found the audit nearly finished and put the forecast deficit at $500,000 to $600,000. You rewrote today's 1:30 topics around the board forecast, Bill.com, Bank of America access, audit and healthcare. Tuesday's hour falls on the day the board meets.",
-  "updatedAt": "2026-12-07T16:51:01Z",
+  "summary": "Monday's 12/7 half-hour left Bank of America access still blocked and a Bill.com demo planned for next week. Nirmala owes Paul the board figures and you a list of finance role gaps by Dec 14. Tuesday's hour falls on the day the board meets.",
+  "updatedAt": "2026-12-07T20:58:00Z",
   "userEdited": false
  },
  "kyle-1on1": {
@@ -181,7 +181,7 @@
    "url": "https://docs.google.com/document/d/1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4/edit"
   },
   "name": "Kyle / Kushal 1:1",
-  "nextAt": "2026-12-07T14:00:00-05:00",
+  "nextAt": "2026-12-14T14:00:00-05:00",
   "notesDoc": {
    "docId": "1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4",
    "match": [
@@ -197,8 +197,8 @@
   "recurringEventId": "dl8u6u3aa631dog9ncdpbfkrbk",
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "Today's 2:00 agenda in the notes doc covers tryouts for open roster spots, the January–February schedule message, the Manhattan University partnership, the finance plan and per diem replenishment. The showcase cost questions from Nov 30 are still unanswered.",
-  "updatedAt": "2026-12-07T16:51:01Z",
+  "summary": "No notes from Monday 12/7's 1:1 have come in yet, so the picture is still the Nov 30 one: showcase cost questions, tryouts for open roster spots and per diem procedures. Next 1:1 is Monday Dec 14, the day after MLS NEXT Fest ends.",
+  "updatedAt": "2026-12-07T20:58:00Z",
   "userEdited": false
  },
  "kyle-andy-weekly": {
@@ -234,7 +234,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "Nothing is on your calendar for this series. What Andy needs from you now runs through Monday's 10:00 finance call and your Roster Rightsize input.",
-  "updatedAt": "2026-12-07T16:51:01Z",
+  "updatedAt": "2026-12-07T20:58:00Z",
   "userEdited": false
  },
  "ops-weekly": {
@@ -286,7 +286,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "On 12/2 you and Mal agreed to finalize winter space conservatively and release the uncommitted extra space. Still open: the two girls teams with no indoor slot, a second indoor day for U7/U8, and whether the January–February schedule release goes out or holds. Next is Tuesday's 1:00 PM call with Dmitri on spring permits.",
-  "updatedAt": "2026-12-07T16:51:01Z",
+  "updatedAt": "2026-12-07T20:58:00Z",
   "userEdited": false
  },
  "soccer-for-all": {
@@ -318,7 +318,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "The 11/18 committee meeting came off your calendar and no new date is set. The 11/19 SFA review agreed to count scholarships per program line; Nirmala is finalizing the SFA number with Simon for Morgan; Mal is adding about 60 missing names to her sheet and asking PlayMetrics how to report discounts. The Academy's 67 players include scholarship players, which skews the rate analysis.",
-  "updatedAt": "2026-12-07T16:51:01Z",
+  "updatedAt": "2026-12-07T20:58:00Z",
   "userEdited": false
  },
  "vendors": {
@@ -354,7 +354,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "Adidas has set up a monthly call; the first moved to Friday Dec 11 at 12:00 PM. The promo caps and the promo re-negotiation are still open from the November Soccer Post calls.",
-  "updatedAt": "2026-12-07T16:51:01Z",
+  "updatedAt": "2026-12-07T20:58:00Z",
   "userEdited": false
  }
 }

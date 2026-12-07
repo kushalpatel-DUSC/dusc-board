@@ -1480,6 +1480,32 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "finance-role-cover-meeting-noemi-nirmala": {
+  "cats": [
+   "finance",
+   "staff"
+  ],
+  "createdAt": "2026-12-07T20:58:00Z",
+  "doneAt": null,
+  "due": null,
+  "id": "finance-role-cover-meeting-noemi-nirmala",
+  "note": "From Monday's Finance Weekly; Nirmala brings her list of gaps and tasks by Dec 14.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Finance hire and coverage",
+  "raised": "2026-12-07",
+  "source": "Finance Weekly — Dec 7 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1D_SiNYkUniKvr_Wvi4sVQzx4lZdXEW3i2WYI-wNe7JU/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Reply to the email about replacing the finance role and set up the meeting with Noemi and Nirmala, aiming for next week",
+  "triage": "new",
+  "updatedAt": "2026-12-07T20:58:00Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "finance-role-requirements": {
   "area": "People",
   "cats": [
@@ -1602,6 +1628,32 @@
   "status": "todo",
   "title": "Add finance department support and the unfilled finance position to the agenda for Monday's 10am Finance Andy + Paul meeting",
   "updatedAt": "2026-12-05T13:05:28Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "finance-team-meeting-noemi-kristen": {
+  "cats": [
+   "finance",
+   "staff"
+  ],
+  "createdAt": "2026-12-07T20:58:00Z",
+  "doneAt": null,
+  "due": null,
+  "id": "finance-team-meeting-noemi-kristen",
+  "note": "From your notes under 'Finance Team Meeting' and Monday's Finance Weekly.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Finance hire and coverage",
+  "raised": "2026-12-07",
+  "source": "Nirmala Finance Weekly (running notes)",
+  "sourceUrl": "https://docs.google.com/document/d/11vtYiwpOpm4eid8Z6-LUL0NpH_jIqk3uyd0Kg4qVkhc/edit",
+  "status": "todo",
+  "title": "Set up a finance team meeting with Noemi and Kristen and join it",
+  "triage": "new",
+  "updatedAt": "2026-12-07T20:58:00Z",
   "userEdited": false,
   "waitingOn": null,
   "waitingSince": null

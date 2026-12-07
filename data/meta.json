@@ -60,39 +60,51 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-07T16:51:01Z",
-  "date": "2026-12-07",
+  "at": "2026-12-07T20:58:00Z",
+  "date": "2026-12-08",
   "items": [
    {
-    "cardId": "bofa-ach-access-kristen",
-    "mins": 30,
-    "start": "12:15",
-    "why": "Urgent; raise what is left with Nirmala at 1:30"
-   },
-   {
-    "cardId": "roster-rightsize-input-andy",
-    "mins": 30,
-    "start": "12:45",
-    "why": "Urgent; Andy asked for it before today's call"
-   },
-   {
-    "cardId": "board-finance-pres-benefit-audit-paul",
+    "cardId": "board-powerpoint-andy-dec8",
     "mins": 60,
-    "start": "14:45",
-    "why": "Due to Paul tonight; after the 1:30 with Nirmala"
+    "start": "09:00",
+    "why": "Andy needs it for today's board meeting"
    },
    {
     "cardId": "community-planning-meeting-prep",
     "mins": 15,
-    "start": "16:00",
-    "why": "Send the prep sheet before Tuesday's 10:00 Rec call"
+    "start": "10:30",
+    "why": "Right after the 10:00 Rec call"
+   },
+   {
+    "cardId": "board-finance-pres-benefit-audit-paul",
+    "mins": 45,
+    "start": "10:45",
+    "why": "Was due to Paul Monday; the board meets today"
+   },
+   {
+    "cardId": "bofa-ach-access-kristen",
+    "mins": 30,
+    "start": "11:30",
+    "why": "Urgent; raise what is left with Nirmala at 1:30"
+   },
+   {
+    "cardId": "nest-call",
+    "mins": 30,
+    "start": "14:30",
+    "why": "Due today; feeds the Dec 15 prep sheet"
+   },
+   {
+    "cardId": "roster-rightsize-input-andy",
+    "mins": 30,
+    "start": "15:00",
+    "why": "Urgent; Andy asked for it last week"
    }
   ],
   "later": [
    {
     "cardId": "finance-support-agenda-dec7",
-    "date": "2026-12-08",
-    "why": "The 10:00 call has happened; tick it off if covered"
+    "date": "2026-12-09",
+    "why": "The Dec 7 call has happened; tick it off if covered"
    },
    {
     "cardId": "c-mwzttgza-qh281",
@@ -105,7 +117,7 @@
     "why": "Was due Dec 5; a clearer day after the board"
    }
   ],
-  "summary": "The afternoon turns on tomorrow's board meeting: Paul needs the benefit numbers and audit explanation tonight, and Andy needs the board PowerPoint. Sort Bank of America access before the 1:30 with Nirmala."
+  "summary": "Tuesday turns on the board meeting: the PowerPoint for Andy and the Benefit numbers for Paul come first. Sort Bank of America before the 1:30 with Nirmala."
  },
  "inbox": {
   "added": 0,
@@ -208,30 +220,30 @@
   "updatedAt": "2026-11-25T02:00:00Z"
  },
  "sync": {
-  "actionsAdded": 5,
+  "actionsAdded": 4,
   "brief": [
    {
     "label": "Today",
-    "text": "Get Paul the final Annual Benefit numbers and the audit expense explanation by tonight, for Tuesday's board presentation."
+    "text": "Get Paul the final Annual Benefit numbers and the audit expense explanation tonight, for Tuesday's board presentation."
    },
    {
-    "label": "Today",
-    "text": "Email Andy the board presentation as a PowerPoint that opens cleanly, ahead of Tuesday's board meeting."
+    "label": "Tue 12/8",
+    "text": "Email Andy the board presentation as a PowerPoint that opens cleanly before the board meets."
    },
    {
     "label": "Stuck",
-    "text": "Restore the Bank of America access so AP payments can go out; Paul is setting up his own login to help."
+    "text": "Get Andy to log in to Bank of America as account owner; payables are going out by Zelle until access is back."
    },
    {
     "label": "This week",
-    "text": "Scrub the league and tournament transactions with Leanne so the July results can be explained before the audit is final."
+    "text": "Reply on the finance role and set up the meeting with Noemi and Nirmala for next week."
    },
    {
     "label": "This week",
     "text": "Send the community programming group the Dec 15 prep sheet so they can fill in their tables by Friday Dec 11."
    }
   ],
-  "cardsAdded": 6,
+  "cardsAdded": 2,
   "cardsCompleted": 0,
   "deadlines": [
    {
@@ -243,11 +255,6 @@
     "date": "2026-12-07",
     "label": "Thomas Giovatto sees Manhattan's athletic director to set up a partnership meeting",
     "who": "Thomas"
-   },
-   {
-    "date": "2026-12-07",
-    "label": "Finance Weekly with Nirmala (1:30 PM) and Kyle 1:1 (2:00 PM)",
-    "who": "KP, Nirmala, Kyle"
    },
    {
     "date": "2026-12-07",
@@ -278,6 +285,11 @@
     "date": "2026-12-08",
     "label": "Board presentation PowerPoint emailed to Andy for the board meeting",
     "who": "KP"
+   },
+   {
+    "date": "2026-12-08",
+    "label": "Expenditure and revenue figures to Paul for the board presentation",
+    "who": "Nirmala"
    },
    {
     "date": "2026-12-11",
@@ -313,6 +325,16 @@
     "date": "2026-12-14",
     "label": "NYC Parks spring/summer 2027 permit renewal window closes",
     "who": "Ops"
+   },
+   {
+    "date": "2026-12-14",
+    "label": "List of finance role gaps and tasks that can be systemized",
+    "who": "Nirmala"
+   },
+   {
+    "date": "2026-12-14",
+    "label": "Bill.com demo call, in the week of Dec 14",
+    "who": "Nirmala, KP"
    },
    {
     "date": "2026-12-15",
@@ -386,10 +408,10 @@
    }
   ],
   "headline": "The board meets Tuesday Dec 8 with a $596,000 forecast deficit in front of it. Paul needs the benefit numbers tonight and Andy needs the board PowerPoint.",
-  "lastRun": "2026-12-07T16:51:01Z",
-  "lastRunStatus": "ok — 2 docs changed: new Gemini notes from today's 10:00 Andy + Paul call (6 cards, 5 to-dos for others) and KP's own notes in the Andy + Paul notes doc. Recap added to that notes doc (decisions, action items and open items filled; the recap line had been typed over, so it was left). Club calendar sheet unchanged. Adidas monthly call now Fri Dec 11, filed under Vendors. No day-before agendas due this run.",
+  "lastRun": "2026-12-07T20:58:00Z",
+  "lastRunStatus": "ok — 2 docs changed: new Gemini notes from today's 1:30 Finance Weekly (2 cards, 4 to-dos for others) and your notes in the Nirmala notes doc. That doc's Dec 7 recap, decisions and action items were already filled in when this run reached it, so nothing was written there. No notes yet from today's 2:00 Kyle 1:1. Club calendar sheet unchanged. No day-before agendas due this run (Wednesday's Ops Weekly is prepared Tuesday). Day plan written for Tue Dec 8.",
   "meetingsRefreshed": 18,
-  "notesScanned": 57,
+  "notesScanned": 58,
   "themes": [
    {
     "name": "Deficit and forecast",
@@ -405,7 +427,7 @@
    },
    {
     "name": "Finance capacity",
-    "text": "AP payments still wait on Bank of America access; Paul is setting up his own login. KP maps Noemi's workflows and writes the streamlining plan; who leads HR is open."
+    "text": "Bank of America is still blocked; payables went out by Zelle and Andy must log in as owner. KP sets up the finance role meeting with Noemi and Nirmala; her gaps list is due Dec 14."
    },
    {
     "name": "Community programs",

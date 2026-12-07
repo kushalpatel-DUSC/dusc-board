@@ -1142,7 +1142,7 @@
    "Staff holiday bonus: the proposal is half now and half at season end, paid Dec 15."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-07T15:45:55.016Z",
+  "modified": "2026-12-07T16:49:57.810Z",
   "openQuestions": [],
   "summary": "The shared notes doc for the calls with Andy and Paul. During Monday's call you added notes under each topic, and the recap, decisions and action items from the Gemini notes are now filled in.",
   "title": "Finance Catch Up - Andy + Paul Weekly (running notes)",
@@ -1261,6 +1261,64 @@
   "summary": "KP and Nirmala's Monday finance call. Nirmala's audit items are in and the auditors are reviewing them; the one open piece is a controls report for PlayMetrics, which KP is chasing.",
   "title": "Finance Weekly — Nov 16 (Gemini notes)",
   "url": "https://docs.google.com/document/d/1ju38U_RTmGeF7iYstWewu06YqKgfp9TAPxdC_JvVHKg/edit?usp=drivesdk&ouid=114282482648379906347"
+ },
+ "finance-weekly-2026-12-07": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": "2026-12-08",
+    "id": "nirmala-figures-to-paul-board",
+    "note": null,
+    "owner": "Nirmala",
+    "raised": "2026-12-07",
+    "text": "Nirmala to send the expenditure and revenue figures to Paul for the board presentation"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "nirmala-billcom-demo-call",
+    "note": "Your notes say Nirmala sets up the call.",
+    "owner": "Nirmala",
+    "raised": "2026-12-07",
+    "text": "Nirmala to set up the Bill.com demo call with KP for next week"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": "2026-12-14",
+    "id": "nirmala-gaps-tasks-list",
+    "note": "Your notes ask for a brief list of topics by 12/14.",
+    "owner": "Nirmala",
+    "raised": "2026-12-07",
+    "text": "Nirmala to list the gaps the finance role left and the time-consuming tasks that can be systemized"
+   }
+  ],
+  "cats": [
+   "finance"
+  ],
+  "date": "2026-12-07",
+  "decisions": [
+   "Explore Bill.com for accounts payable, starting with a demo call next week.",
+   "Allocate unlabelled historical invoices for the audit by invoice date."
+  ],
+  "fileId": "1D_SiNYkUniKvr_Wvi4sVQzx4lZdXEW3i2WYI-wNe7JU",
+  "keyPoints": [
+   "Health insurance costs are over budget; Nirmala put annual expenditure at 71,886 from Zephyr data.",
+   "Bank of America access is still blocked; urgent per diems and payables went out by Zelle.",
+   "For the audit, about $200,000 of unlabelled expenses were allocated by invoice date and memo.",
+   "There is no central ordering system, which makes program allocation of expenses hard.",
+   "Accounting support has to cover AR and other tasks that were handled part-time."
+  ],
+  "kind": "Gemini meeting notes",
+  "modified": "2026-12-07T19:14:30.536Z",
+  "openQuestions": [
+   "Who covers AR and the other tasks the part-time finance role handled?"
+  ],
+  "summary": "Monday's half-hour with Nirmala before the board meeting. Bank of America access is still blocked, a Bill.com demo is planned for next week, and covering the open finance role is the next thing to organise.",
+  "title": "Finance Weekly — Dec 7 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/1D_SiNYkUniKvr_Wvi4sVQzx4lZdXEW3i2WYI-wNe7JU/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "finance-weekly-nov2": {
   "actions": [
@@ -1763,6 +1821,18 @@
   "url": "https://docs.google.com/document/d/1phxaRwR0BA6iU4fVRscwoi9Xh_zlKHw_wItqS5_iQ0I/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "nirmala-finance-weekly": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "andy-bofa-login-owner",
+    "note": "From your notes under the Dec 8 heading.",
+    "owner": "Andy",
+    "raised": "2026-12-07",
+    "text": "Andy to log in to Bank of America as account owner and sort out the account access"
+   }
+  ],
   "cats": [
    "finance"
   ],
@@ -1770,19 +1840,24 @@
   "decisions": [
    "Showcase and travel spending needs approval beforehand, not retroactive sign-off.",
    "Showcase spending policy: KP drafts it over the break and Nirmala reviews it Monday morning.",
-   "Use QuickBooks, not PlayMetrics, as the source for financial figures."
+   "Use QuickBooks, not PlayMetrics, as the source for financial figures.",
+   "Explore Bill.com for accounts payable, starting with a demo call next week.",
+   "Hold the credit card access for Kyle and KP until the Bank of America access is sorted."
   ],
   "fileId": "11vtYiwpOpm4eid8Z6-LUL0NpH_jIqk3uyd0Kg4qVkhc",
   "keyPoints": [
-   "Mon Dec 7 topics, rewritten by you: board forecast and Benefit numbers, Bill.com, Bank of America access, audit, healthcare, finance team meeting.",
-   "Tue Dec 8 section added today with seven agenda lines carried from Dec 1.",
-   "Latest recap (Dec 1): audit nearly finished; forecast deficit $500,000 to $600,000; winter showcase projected at 40 girls.",
-   "Recaps run from Nov 2 to Dec 1, each filled in from the Gemini notes of that call."
+   "Finance role cover: you set up a meeting with Noemi and Nirmala, aiming for next week.",
+   "Nirmala brings a brief list by Dec 14: gaps to cover and tasks that can be systemized.",
+   "Bank of America is still unresolved; Andy needs to log in as account owner.",
+   "Card access for Kyle and you waits until the bank access is sorted.",
+   "Soccer Post: a proper ordering system is needed, with more detail recorded when money is spent."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-07T10:50:30Z",
-  "openQuestions": [],
-  "summary": "The shared notes doc for the Monday and Tuesday calls with Nirmala. You rewrote Monday's topics: board forecast and Benefit numbers, Bill.com, Bank of America access, audit, healthcare and a finance team meeting.",
+  "modified": "2026-12-07T20:23:17.178Z",
+  "openQuestions": [
+   "What ordering system should Soccer Post purchases go through?"
+  ],
+  "summary": "The shared notes doc for the Monday and Tuesday calls with Nirmala. Monday's recap is in, and your notes sit under the Dec 8 heading: the finance role meeting, Bill.com, Bank of America and Soccer Post ordering.",
   "title": "Nirmala Finance Weekly (running notes)",
   "url": "https://docs.google.com/document/d/11vtYiwpOpm4eid8Z6-LUL0NpH_jIqk3uyd0Kg4qVkhc/edit"
  },
