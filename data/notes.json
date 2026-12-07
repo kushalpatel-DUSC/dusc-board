@@ -387,7 +387,7 @@
    }
   ],
   "area": "Programs",
-  "date": "2026-11-05",
+  "date": "2026-12-08",
   "decisions": [
    "Move classes to Little Red (space and permit)."
   ],
@@ -402,7 +402,7 @@
    "Expansion ideas: Socceroof growth, Battery Park (permit), Piers 25/42, BMCC via Gustavo, Governors Island spring festival; camps need a price/quality/programming refresh"
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-11-30T10:49:25.347Z",
+  "modified": "2026-12-07T10:50:30Z",
   "openQuestions": [
    "Bring weekday classes back, and where (weekday class space)?",
    "How do Classes, Rec and Camp come together as one pipeline?",
@@ -422,9 +422,67 @@
     "at": "2026-11-27T21:15:56.582Z"
    }
   },
-  "summary": "KP's running notes on community programming, now in the house format with the October notes kept under Earlier notes. Nothing new was added; the next Rec/Class/Camp agenda will land here.",
+  "summary": "KP's running notes on community programming, in the house format. The Tue Dec 8 Rec/Class/Camp section was added today with six agenda lines; nobody has typed under the Dec 1 topics.",
   "title": "Community Programming (Oct 14, 22 & Nov 5)",
   "url": "https://docs.google.com/document/d/1PxpYHnYCz1D6hlArX5ohCWRcJB5t-m4k6sapXfnnt7w/edit"
+ },
+ "community-programs-prep-sheet-dec15": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": "2026-12-11",
+    "id": "mal-prep-sheet-facilities-permits",
+    "note": null,
+    "owner": "Mal",
+    "raised": "2026-12-07",
+    "text": "Mal to fill in the Facilities and Permitting challenges tables, and St. Luke's with KP, on the Dec 15 prep sheet"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": "2026-12-11",
+    "id": "gustavo-prep-sheet-coaches-schools-camps",
+    "note": null,
+    "owner": "Gustavo",
+    "raised": "2026-12-07",
+    "text": "Gustavo to fill in the curriculum, coach roster, school programs and camp pricing tables on the Dec 15 prep sheet, with Paul Fox and David Criollo on schools"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": "2026-12-11",
+    "id": "oumou-cristian-prep-sheet-numbers",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-12-07",
+    "text": "Oumou and Cristian to fill in registrations and targets, spring schedules, prices and camp discounts on the Dec 15 prep sheet"
+   }
+  ],
+  "cats": [
+   "camps"
+  ],
+  "date": "2026-12-15",
+  "decisions": [],
+  "fileId": "1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw",
+  "keyPoints": [
+   "Nine topics: Spring 2027, Classes and Rec, curriculum, coaches, schools, camps, media, NEST, St. Luke's.",
+   "Each table names who fills it in; the deadline is Friday Dec 11.",
+   "Pre-filled: Rec 350 registered in fall against a budget of 275; Classes 170 against 140.",
+   "Winter budgets on the sheet: Rec 325, Classes 140.",
+   "Yours: the NEST outline, St. Luke's and P.S. 234 facilities with Malorie, and your top three priorities."
+  ],
+  "kind": "Planning notes",
+  "modified": "2026-12-07T03:46:52.207Z",
+  "openQuestions": [
+   "Who should own the community curriculum?",
+   "Parent coach videos: which age group first, and who writes the scripts?",
+   "When should Summer registration open?",
+   "High school showcase weeks: yes or no, and which weeks?"
+  ],
+  "summary": "The fill-in sheet for the Dec 15 community programs meeting, following its nine agenda topics. Everyone completes their tables by Friday Dec 11; almost all of it is still blank.",
+  "title": "Community Programs Prep Sheet — Dec 15 meeting",
+  "url": "https://docs.google.com/document/d/1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "dusc-manhattan-university-initial-2026-12-04": {
   "actions": [
@@ -989,23 +1047,22 @@
   "url": "https://docs.google.com/document/d/18macx6WmCSJCIIBKFN2K4k35XZ_0eYsI_WifSOBUUec/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "finance-catchup-andy-paul-weekly": {
-  "actions": [],
   "cats": [
    "finance"
   ],
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "decisions": [],
   "fileId": "14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc",
   "keyPoints": [
-   "The agenda was rewritten in the doc: the Dec 8 board meeting, the Bank of America issue, finance role cover, healthcare.",
+   "Seven topics for Monday's 10:00 call: Dec 8 board meeting, Bank of America, finance role cover, finance interviews, healthcare, showcase collections, holiday bonus.",
+   "New since Sunday: GA Showcase and MLS Next Fest collections and expense savings, and the staff holiday bonus.",
    "A finance function setup call is on the list: prep for the finance interviews and a review of the job description.",
-   "The earlier sections (Nov 25, Nov 27, Dec 4) are no longer in the doc.",
    "The section heading still says Sat Dec 5; the call is Monday Dec 7 at 10:00."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-06T17:14:09.061Z",
+  "modified": "2026-12-07T00:16:02.588Z",
   "openQuestions": [],
-  "summary": "The shared notes doc for the calls with Andy and Paul. It now holds one section, for Monday's 10:00 call, with your five topics; its heading still reads Sat Dec 5.",
+  "summary": "The shared notes doc for the calls with Andy and Paul. Monday's 10:00 section now has seven topics; you added showcase and MLS Next Fest collections and savings, and the staff holiday bonus.",
   "title": "Finance Catch Up - Andy + Paul Weekly (running notes)",
   "url": "https://docs.google.com/document/d/14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc/edit"
  },
@@ -1543,26 +1600,26 @@
   "cats": [
    "academy"
   ],
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "decisions": [],
   "fileId": "1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4",
   "id": "kyle-kushal",
   "keyPoints": [
-   "Dec 7 agenda rewritten in the doc: tryouts, winter schedule messaging for Jan/Feb, finance plan, per diem replenishment.",
+   "Dec 7 agenda in the doc: tryouts, winter schedule messaging for Jan/Feb, Manhattan University partnership, finance plan, per diem replenishment.",
+   "Manhattan University partnership is new on the Dec 7 list.",
    "Per diem replenishment is flagged as something to change in 2027.",
    "From Nov 30: the club is looking at a $550–600k deficit; the finance hire is likely January.",
-   "From Nov 30: Jason Orban is to send one clear tryout email to promote the open roster spots.",
-   "Still unanswered from Nov 30: can showcase costs be scaled back, or flights and hotels refunded?"
+   "From Nov 30: Jason Orban is to send one clear tryout email to promote the open roster spots."
   ],
   "kind": "Running 1:1 notes",
-  "modified": "2026-12-06T17:23:40.561Z",
+  "modified": "2026-12-07T02:19:12.135Z",
   "openQuestions": [
    "Who owns the Adidas promo re-negotiation with Joe while Kyle is away?",
    "Which roles need replacing, and with whom?",
    "Who runs Compensation and makes key decisions?",
    "Can showcase travel costs still be scaled back, or flights and hotels refunded?"
   ],
-  "summary": "Running 1:1 notes with Kyle. The Dec 7 section now carries your own topics: tryouts for open roster spots, the winter schedule message, the finance plan and per diem replenishment.",
+  "summary": "Running 1:1 notes with Kyle. You added the Manhattan University partnership to the Dec 7 topics, alongside tryouts, the winter schedule message, the finance plan and per diem replenishment.",
   "title": "Kyle / Kushal 1:1",
   "url": "https://docs.google.com/document/d/1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4/edit"
  },
@@ -1624,11 +1681,10 @@
   "url": "https://docs.google.com/document/d/1phxaRwR0BA6iU4fVRscwoi9Xh_zlKHw_wItqS5_iQ0I/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "nirmala-finance-weekly": {
-  "actions": [],
   "cats": [
    "finance"
   ],
-  "date": "2026-12-01",
+  "date": "2026-12-08",
   "decisions": [
    "Showcase and travel spending needs approval beforehand, not retroactive sign-off.",
    "Showcase spending policy: KP drafts it over the break and Nirmala reviews it Monday morning.",
@@ -1636,15 +1692,15 @@
   ],
   "fileId": "11vtYiwpOpm4eid8Z6-LUL0NpH_jIqk3uyd0Kg4qVkhc",
   "keyPoints": [
-   "Recaps run from Nov 2 to Dec 1, each filled in from the Gemini notes of that call.",
-   "The open-items list at the top carries every unfinished to-do for KP and Nirmala.",
+   "Mon Dec 7 topics, rewritten by you: board forecast and Benefit numbers, Bill.com, Bank of America access, audit, healthcare, finance team meeting.",
+   "Tue Dec 8 section added today with seven agenda lines carried from Dec 1.",
    "Latest recap (Dec 1): audit nearly finished; forecast deficit $500,000 to $600,000; winter showcase projected at 40 girls.",
-   "The Mon Nov 30 Finance Weekly section is empty; that call came off the calendar."
+   "Recaps run from Nov 2 to Dec 1, each filled in from the Gemini notes of that call."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-04T10:51:16Z",
+  "modified": "2026-12-07T10:50:30Z",
   "openQuestions": [],
-  "summary": "The shared notes doc for the Monday and Tuesday calls with Nirmala. The Dec 1 section now has its recap, one decision and five action items; nothing was typed under the agenda topics.",
+  "summary": "The shared notes doc for the Monday and Tuesday calls with Nirmala. You rewrote Monday's topics: board forecast and Benefit numbers, Bill.com, Bank of America access, audit, healthcare and a finance team meeting.",
   "title": "Nirmala Finance Weekly (running notes)",
   "url": "https://docs.google.com/document/d/11vtYiwpOpm4eid8Z6-LUL0NpH_jIqk3uyd0Kg4qVkhc/edit"
  },

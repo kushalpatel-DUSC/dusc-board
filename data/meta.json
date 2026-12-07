@@ -60,7 +60,7 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-06T20:49:11Z",
+  "at": "2026-12-07T10:52:45Z",
   "date": "2026-12-07",
   "items": [
    {
@@ -79,13 +79,7 @@
     "cardId": "bofa-ach-access-kristen",
     "mins": 30,
     "start": "10:45",
-    "why": "Urgent; bank is open, AP payments are waiting"
-   },
-   {
-    "cardId": "health-enrollment-calls-dec4",
-    "mins": 30,
-    "start": "11:15",
-    "why": "Enrollment closed Friday; confirm the final count"
+    "why": "Urgent; AP payments wait, raise with Nirmala at 1:30"
    },
    {
     "cardId": "board-finance-pres-benefit-audit-paul",
@@ -97,7 +91,7 @@
     "cardId": "community-planning-meeting-prep",
     "mins": 30,
     "start": "16:00",
-    "why": "Was due Dec 3; one email, the group meets Dec 15"
+    "why": "Prep sheet is ready; send before Tuesday's Rec call"
    }
   ],
   "later": [
@@ -215,19 +209,15 @@
   "updatedAt": "2026-11-25T02:00:00Z"
  },
  "sync": {
-  "actionsAdded": 0,
+  "actionsAdded": 3,
   "brief": [
    {
-    "label": "Mon 12/7",
+    "label": "Today",
     "text": "Send Andy your Roster Rightsize input before the 10:00 call with him and Paul."
    },
    {
-    "label": "Mon 12/7",
+    "label": "Today",
     "text": "Get Paul the final Annual Benefit numbers and the audit expense explanation by end of day, for Tuesday's board presentation."
-   },
-   {
-    "label": "Mon 12/7",
-    "text": "Send Paul the receivables and the fields forecast his worksheet still needs before the board meets Tuesday."
    },
    {
     "label": "Stuck",
@@ -235,21 +225,20 @@
    },
    {
     "label": "This week",
+    "text": "Send the community programming group the Dec 15 prep sheet so they can fill in their tables by Friday Dec 11."
+   },
+   {
+    "label": "This week",
     "text": "Tell Mal whether the winter schedule release goes out or holds, and how to say it covers January and February only."
    }
   ],
-  "cardsAdded": 0,
+  "cardsAdded": 2,
   "cardsCompleted": 0,
   "deadlines": [
    {
     "date": "2026-12-07",
     "label": "Girls Academy winter showcase in San Diego ends",
     "who": "Leanne, Kyle"
-   },
-   {
-    "date": "2026-12-07",
-    "label": "Finance call with Andy and Paul, moved from Saturday (10:00 AM)",
-    "who": "KP, Andy, Paul"
    },
    {
     "date": "2026-12-07",
@@ -267,6 +256,11 @@
     "who": "KP"
    },
    {
+    "date": "2026-12-07",
+    "label": "Finance call with Andy and Paul (10:00 AM)",
+    "who": "KP, Andy, Paul"
+   },
+   {
     "date": "2026-12-08",
     "label": "Board meeting — financial forecast and audit",
     "who": "Paul, KP, Andy, Nirmala"
@@ -282,6 +276,11 @@
     "who": "KP"
    },
    {
+    "date": "2026-12-08",
+    "label": "Rec/Class/Camp call (10:00 AM) and Recurring Finance meeting (1:30 PM)",
+    "who": "KP, Mal, Gustavo, Nirmala"
+   },
+   {
     "date": "2026-12-11",
     "label": "Thomas Giovatto sets a meeting date with Will at Capelli",
     "who": "Thomas"
@@ -290,6 +289,11 @@
     "date": "2026-12-11",
     "label": "Review the onboarding and new-hire procedures",
     "who": "KP"
+   },
+   {
+    "date": "2026-12-11",
+    "label": "Community Programs prep sheet filled in for the Dec 15 meeting",
+    "who": "KP, Mal, Gustavo, Oumou, Cristian"
    },
    {
     "date": "2026-12-13",
@@ -320,6 +324,16 @@
     "date": "2026-12-18",
     "label": "Fundraising Committee meeting (12:00)",
     "who": "KP"
+   },
+   {
+    "date": "2026-12-21",
+    "label": "Confirm the Dec 28–31 winter break camp (still Draft on the club calendar)",
+    "who": "KP"
+   },
+   {
+    "date": "2026-12-28",
+    "label": "Winter break camp, Dec 28–31",
+    "who": "Gustavo"
    },
    {
     "date": "2027-01-05",
@@ -362,11 +376,11 @@
     "who": "Ops"
    }
   ],
-  "headline": "The board meets Tuesday Dec 8. Monday's 10:00 call with Andy and Paul locks what it sees, and Paul needs the final benefit numbers and audit explanation by Monday night.",
-  "lastRun": "2026-12-06T20:49:11Z",
-  "lastRunStatus": "ok — 2 running notes docs changed (Kyle/Kushal Weekly, Finance Catch Up - Andy + Paul Weekly): agenda edits only, no new to-dos; club calendar sheet unchanged; no agenda work due today (Tuesday's meetings are prepared on Monday) and no recaps due. Still no Gemini notes from Friday's 2:00 call with Andy and Paul. The Andy + Paul notes-doc section heading still reads Sat Dec 5 (the sync does not change existing doc text).",
+  "headline": "The board meets Tuesday Dec 8. Today's 10:00 call with Andy and Paul locks what it sees, and Paul needs the final benefit numbers and audit explanation by tonight.",
+  "lastRun": "2026-12-07T10:52:45Z",
+  "lastRunStatus": "ok — 4 docs changed: new Community Programs Prep Sheet (1 card, 3 to-dos for others) and agenda edits in the Kyle, Nirmala and Andy + Paul notes docs (no new to-dos). Club calendar sheet unchanged; 1 card from it (winter break camp still Draft). Agenda and email draft made for 3 Tuesday meetings. No recaps due: no Gemini notes yet from the 12/1 Rec call or the 12/4 Andy + Paul call.",
   "meetingsRefreshed": 18,
-  "notesScanned": 55,
+  "notesScanned": 56,
   "themes": [
    {
     "name": "Deficit and forecast",
@@ -374,7 +388,7 @@
    },
    {
     "name": "Audit and board",
-    "text": "Paul needs the final Annual Benefit numbers and the reason for the audit draft's expense swings by Monday night. Monday's 10:00 call locks what the board sees on Tuesday."
+    "text": "Paul needs the final Annual Benefit numbers and the reason for the audit draft's expense swings by tonight. Today's 10:00 call locks what the board sees on Tuesday."
    },
    {
     "name": "Showcase spending",
@@ -382,11 +396,11 @@
    },
    {
     "name": "Finance capacity",
-    "text": "AP payments wait on KP restoring the Bank of America access. Finance cover and the interview process are on Monday's 10:00 agenda with Andy and Paul."
+    "text": "AP payments wait on KP restoring the Bank of America access. Finance cover and the interview process are on today's 10:00 agenda with Andy and Paul."
    },
    {
-    "name": "Healthcare",
-    "text": "Enrollment closed Friday night and needed 7 of 14 eligible staff. The final count and the Paychex extension request are not in the notes yet; Paul leads."
+    "name": "Community programs",
+    "text": "KP's prep sheet for the Dec 15 planning meeting is ready, with tables due Friday Dec 11. KP still has to send it to the group and fill in NEST and St. Luke's."
    },
    {
     "name": "Winter space and permits",

@@ -489,12 +489,20 @@
     },
     {
      "text": "Healthcare: final enrollment count",
-     "why": "Your card · due Dec 4"
+     "why": "Added in the notes doc"
+    },
+    {
+     "text": "GA Showcase and MLS Next Fest: collections and savings",
+     "why": "Added in the notes doc"
+    },
+    {
+     "text": "Staff holiday bonus",
+     "why": "Added in the notes doc"
     }
    ],
    "highlights": [
     "No notes yet from Fri 12/4's call — this is from the 11/30 audit review.",
-    "Your agenda in the notes doc: Dec 8 board meeting, Bank of America, finance role cover, finance interviews and job description, healthcare.",
+    "Your agenda in the notes doc: Dec 8 board meeting, Bank of America, finance role cover, finance interviews, healthcare, showcase collections and savings, staff holiday bonus.",
     "KP: get Paul the final Annual Benefit numbers and the audit expense-swing explanation by end of Monday.",
     "KP: send Paul the Academy and D-League receivables and, with Andy, the fields forecast for his worksheet.",
     "KP: send Andy your input on the Project Roster Rightsize plan; the card is marked urgent."
@@ -505,11 +513,11 @@
     "Bank of America: account access and signers",
     "Finance team support and the open finance position",
     "Finance interviews: process and the job description",
-    "Healthcare: final enrollment count",
-    "Project Roster Rightsize: kick-off and who does what"
+    "GA Showcase and MLS Next Fest: collections and savings",
+    "Staff holiday bonus"
    ],
-   "summary": "The extra call with Andy and Paul on Monday Dec 7, 10:00–10:40 AM, the last before the Dec 8 board meeting. Your agenda in the notes doc now leads with the board meeting, the Bank of America issue and finance cover.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "summary": "The extra call with Andy and Paul today, 10:00–10:40 AM, the last before the Dec 8 board meeting. Your notes-doc agenda now has seven topics, led by the board meeting, the Bank of America issue and finance cover.",
+   "updatedAt": "2026-12-07T10:52:45Z"
   },
   "prework": {
    "at": "2026-12-04T10:51:16Z",
@@ -528,7 +536,7 @@
   "start": "2026-12-07T10:00:00-05:00",
   "status": "upcoming",
   "title": "Finance Andy + Paul",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "2t97cp99fcjmoimt1qscon68qm": {
@@ -645,6 +653,10 @@
      "why": "Your card · due Dec 3"
     },
     {
+     "text": "Prep sheet: every table filled in before the meeting?",
+     "why": "Prep sheet · due Dec 11"
+    },
+    {
      "text": "Weekday classes: bring them back, and where",
      "why": "Open question"
     },
@@ -655,31 +667,37 @@
     {
      "text": "Academy players also in Rec: Simon's analysis",
      "why": "Carried from Nov 5"
+    },
+    {
+     "text": "Summer registration: when it opens",
+     "why": "Open question"
     }
    ],
    "highlights": [
     "No notes yet from the 11/17, 11/24 or 12/1 Rec calls — this is from 11/5.",
-    "11/5: 347 kids on 50+ teams; winter runs Jan 9/10–Mar 21/22 at Pier 40 Indoor.",
-    "Decided 11/24 on the Ops call: the December Classic tournament is cancelled.",
-    "KP: email the community programming group what to bring to this meeting."
+    "Your prep sheet covers nine topics, from Spring 2027 to NEST and St. Luke's; almost every table is still blank.",
+    "KP: email the community programming group what to bring; fill in NEST, St. Luke's and P.S. 234 yourself.",
+    "Mal: fill in Facilities and Permitting challenges. Gustavo: curriculum, coach roster, schools and camp pricing.",
+    "11/5: 347 kids on 50+ teams; winter runs Jan 9/10–Mar 21/22 at Pier 40 Indoor."
    ],
-   "oneLine": "Send the what-to-bring email now: it was due Dec 3 and the meeting is Dec 15.",
+   "oneLine": "Send the group the prep sheet: tables are due Friday Dec 11.",
    "suggested": [
-    "What each person brought: numbers, schedules and ideas",
-    "Winter Rec and classes: registrations and coach cover",
-    "Summer Camp 2027: fees and dates",
-    "Weekday classes: bring them back, and where",
-    "Schools programs and partnerships for spring"
+    "Spring 2027: registration targets and each person's top three priorities",
+    "Classes and Rec: schedules, facilities and prices",
+    "Coaches: curriculum, the roster and hiring gaps",
+    "School programs: where each school stands and the draft offering",
+    "Camps: pricing, discounts, permits and summer details",
+    "NEST and St. Luke's: what is proposed and the next step"
    ],
-   "summary": "The in-person community programming planning meeting Mal set up, two hours on Dec 15. Your email telling the group what to bring was due Dec 3 and is still open; it overlaps the 1:30 finance hour.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "summary": "The in-person community programming planning meeting, two hours on Dec 15. Your prep sheet follows its nine topics and is due Friday Dec 11; the what-to-bring email is still open, and it overlaps the 1:30 finance hour.",
+   "updatedAt": "2026-12-07T10:52:45Z"
   },
   "recurringEventId": null,
   "seriesKey": "community-rec",
   "start": "2026-12-15T13:00:00-05:00",
   "status": "upcoming",
   "title": "Class/Rec/Camps In Person Meeting",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "3lmv8ac6ne8fg7slprqv293vkr_20261110T183000Z": {
@@ -934,8 +952,44 @@
   "userEdited": false
  },
  "3lmv8ac6ne8fg7slprqv293vkr_20261208T183000Z": {
-  "agenda": [],
-  "agendaUpdatedAt": null,
+  "agenda": [
+   {
+    "addedAt": "2026-12-07T10:52:45Z",
+    "done": false,
+    "text": "Andy's audit questions: answers and evidence compiled?"
+   },
+   {
+    "addedAt": "2026-12-07T10:52:45Z",
+    "done": false,
+    "text": "PDM paperwork: processed?"
+   },
+   {
+    "addedAt": "2026-12-07T10:52:45Z",
+    "done": false,
+    "text": "October package: sent to Andy and Paul?"
+   },
+   {
+    "addedAt": "2026-12-07T10:52:45Z",
+    "done": false,
+    "text": "SFA number for Morgan: final?"
+   },
+   {
+    "addedAt": "2026-12-07T10:52:45Z",
+    "done": false,
+    "text": "Variance folder link and budget inconsistencies"
+   },
+   {
+    "addedAt": "2026-12-07T10:52:45Z",
+    "done": false,
+    "text": "Board meeting today: forecast and audit numbers final"
+   },
+   {
+    "addedAt": "2026-12-07T10:52:45Z",
+    "done": false,
+    "text": "GA showcase coach budget: what the review found"
+   }
+  ],
+  "agendaUpdatedAt": "2026-12-07T10:52:45Z",
   "attendees": [
    {
     "email": "nirmala.singh@dusc.net",
@@ -999,14 +1053,25 @@
     "W9s and the 1099 spreadsheet (due Jan 15)"
    ],
    "summary": "Nirmala's Tuesday hour on the day of the Dec 8 board meeting. Last check of the forecast and audit numbers, and the follow-ups from the Dec 1 hour.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "updatedAt": "2026-12-07T10:52:45Z"
+  },
+  "prework": {
+   "at": "2026-12-07T10:52:45Z",
+   "docKind": "notes",
+   "docTitle": "Nirmala Finance Weekly",
+   "docUrl": "https://docs.google.com/document/d/11vtYiwpOpm4eid8Z6-LUL0NpH_jIqk3uyd0Kg4qVkhc/edit",
+   "draftUrl": "https://mail.google.com/mail/#all?compose=thread-f:1883914251601238252%2Bmsg-a:r4116740335267983457",
+   "items": 7,
+   "note": null,
+   "subject": "Agenda for Tue Dec 8, 1:30 PM: Recurring Finance meeting",
+   "to": 1
   },
   "recurringEventId": "3lmv8ac6ne8fg7slprqv293vkr",
   "seriesKey": "finance-weekly",
   "start": "2026-12-08T13:30:00-05:00",
   "status": "upcoming",
   "title": "Recurring Finance meeting",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "3lmv8ac6ne8fg7slprqv293vkr_20261215T183000Z": {
@@ -1066,14 +1131,14 @@
     "W9s and the 1099 spreadsheet (due Jan 15)"
    ],
    "summary": "Nirmala's Tuesday hour a week after the board meeting. It overlaps the 1:00 Class/Rec/Camps in-person meeting, so one of the two has to give. Prep will sharpen after Dec 8.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "updatedAt": "2026-12-07T10:52:45Z"
   },
   "recurringEventId": "3lmv8ac6ne8fg7slprqv293vkr",
   "seriesKey": "finance-weekly",
   "start": "2026-12-15T13:30:00-05:00",
   "status": "upcoming",
   "title": "Recurring Finance meeting",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "3spidcv3apv6c4nbe6v6ircb0n": {
@@ -1240,14 +1305,14 @@
     "Decision and next step after this call"
    ],
    "summary": "Follow-up call with Playbook AI after the 11/24 demo, set up by Playbook. It sits on top of the 1:30 Finance Weekly with Nirmala, so one of the two has to move.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "updatedAt": "2026-12-07T10:52:45Z"
   },
   "recurringEventId": null,
   "seriesKey": null,
   "start": "2026-12-14T13:30:00-05:00",
   "status": "upcoming",
   "title": "DUSC X Playbook AI",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "5ggpj9v40a2q324at6j3n9ekvb": {
@@ -1722,14 +1787,14 @@
     "Parks spring permit renewals: submitted before Dec 14?"
    ],
    "summary": "Second Ops call of December, five days before Parks permit renewals close. Close out the indoor gaps from Dec 2: the two girls teams with no slot and a second indoor day for U7 and U8.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "updatedAt": "2026-12-07T10:52:45Z"
   },
   "recurringEventId": "606at15gvqj7ouob03ih8mg854_R20261111T183000",
   "seriesKey": "ops-weekly",
   "start": "2026-12-09T13:30:00-05:00",
   "status": "upcoming",
   "title": "Ops Weekly Call",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "606at15gvqj7ouob03ih8mg854_20261216T183000Z": {
@@ -1791,14 +1856,14 @@
     "Winter Rec at Pier 40 Indoor from Jan 9/10: ready?"
    ],
    "summary": "Last Ops call before the holidays, the day after the Dec 15 community programming meeting and two days after Parks renewals close. Confirm the indoor season starting Jan 11 is fully set.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "updatedAt": "2026-12-07T10:52:45Z"
   },
   "recurringEventId": "606at15gvqj7ouob03ih8mg854_R20261111T183000",
   "seriesKey": "ops-weekly",
   "start": "2026-12-16T13:30:00-05:00",
   "status": "upcoming",
   "title": "Ops Weekly Call",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "68tduhijb4iokfbtn99ujkhvku_20261117T150000Z": {
@@ -2116,7 +2181,38 @@
   "userEdited": false
  },
  "68tduhijb4iokfbtn99ujkhvku_20261208T150000Z": {
-  "agenda": [],
+  "agenda": [
+   {
+    "addedAt": "2026-12-07T10:52:45Z",
+    "done": false,
+    "text": "Winter Rec and classes: registrations against last year"
+   },
+   {
+    "addedAt": "2026-12-07T10:52:45Z",
+    "done": false,
+    "text": "Winter coach cover for Jan 9/10 at Pier 40 Indoor"
+   },
+   {
+    "addedAt": "2026-12-07T10:52:45Z",
+    "done": false,
+    "text": "Dec 15 prep sheet: fill in your tables by Fri Dec 11"
+   },
+   {
+    "addedAt": "2026-12-07T10:52:45Z",
+    "done": false,
+    "text": "Winter break camp Dec 28–31: confirmed or still draft?"
+   },
+   {
+    "addedAt": "2026-12-07T10:52:45Z",
+    "done": false,
+    "text": "Summer Camp 2027: fees by early January"
+   },
+   {
+    "addedAt": "2026-12-07T10:52:45Z",
+    "done": false,
+    "text": "Rec program review: which suggestions the group takes on"
+   }
+  ],
   "agendaSkip": [
    "Promo table request: has media answered Oumou",
    "Academy players also in Rec: Simon's analysis",
@@ -2124,7 +2220,7 @@
    "Dec 15 planning meeting: what each person brings",
    "Weekday classes: bring them back, and where"
   ],
-  "agendaUpdatedAt": null,
+  "agendaUpdatedAt": "2026-12-07T10:52:45Z",
   "attendees": [
    {
     "email": "malorie.warents@dusc.net",
@@ -2177,30 +2273,67 @@
     "title": "DUSC Rec Meeting — Nov 5 (Gemini notes)",
     "url": "https://docs.google.com/document/d/1pQJGL-JgWqbqMwHWwqfKcv_vV3l4ShQ491-o_kCRbK0/edit?usp=drivesdk&ouid=114282482648379906347"
    },
-   "draftAgenda": [],
+   "draftAgenda": [
+    {
+     "text": "Winter Rec and classes: registrations against last year",
+     "why": "Carried from Nov 5"
+    },
+    {
+     "text": "Winter coach cover for Jan 9/10 at Pier 40 Indoor",
+     "why": "Winter Rec · starts Jan 9"
+    },
+    {
+     "text": "Dec 15 prep sheet: fill in your tables by Fri Dec 11",
+     "why": "Prep sheet · due Dec 11"
+    },
+    {
+     "text": "Winter break camp Dec 28–31: confirmed or still draft?",
+     "why": "Club calendar · Dec 28"
+    },
+    {
+     "text": "Summer Camp 2027: fees by early January",
+     "why": "Carried from Nov 18"
+    },
+    {
+     "text": "Rec program review: which suggestions the group takes on",
+     "why": "Your card · done"
+    }
+   ],
    "highlights": [
     "No notes yet from Tue 11/17, 11/24 or 12/1 — this is from 11/5.",
+    "New: your Community Programs prep sheet for Dec 15; each person fills in their tables by Fri Dec 11.",
     "11/5: 347 kids on 50+ teams; winter runs Jan 9/10–Mar 21/22 at Pier 40 Indoor.",
-    "KP: the Rec program review is ticked done on the board; media contacts and email-list access are done.",
+    "The Dec 28–31 winter break camp is still marked Draft on the club calendar.",
     "Oumou: email the media team about the promo table and ask Simon how many Academy players also play Rec."
    ],
-   "oneLine": "Winter Rec starts Jan 9/10 at Pier 40 Indoor — check registration numbers and coach cover.",
+   "oneLine": "Ask everyone to fill in the Dec 15 prep sheet by Friday Dec 11.",
    "suggested": [
-    "Winter Rec and classes: registrations so far against last year, and the next blast",
-    "Summer Camp 2027: fees by early January, using the 11/18 rules (10% sibling discount, one-month early bird)",
-    "Weekday classes: bring them back, and where (Grace Church, cafeteria space)?",
-    "Rec program review: which of your suggestions the group takes on",
-    "Dec 15 planning meeting: what each person brings"
+    "Dec 15 prep sheet: who fills in what by Fri Dec 11",
+    "Winter Rec and classes: registrations so far against last year",
+    "Winter break camp Dec 28–31: confirm it runs",
+    "Summer Camp 2027: fees by early January",
+    "Rec program review: which of your suggestions the group takes on"
    ],
-   "summary": "Rec/Class/Camp call on the morning of the Dec 8 board meeting, a month before winter Rec starts. Check winter registrations and coach cover, and that Summer Camp 2027 fees are on track.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "summary": "Rec/Class/Camp call on the morning of the Dec 8 board meeting. Point everyone to the Dec 15 prep sheet, due Friday, and check winter registrations and coach cover.",
+   "updatedAt": "2026-12-07T10:52:45Z"
+  },
+  "prework": {
+   "at": "2026-12-07T10:52:45Z",
+   "docKind": "notes",
+   "docTitle": "Community Programming",
+   "docUrl": "https://docs.google.com/document/d/1PxpYHnYCz1D6hlArX5ohCWRcJB5t-m4k6sapXfnnt7w/edit",
+   "draftUrl": "https://mail.google.com/mail/#all?compose=thread-f:1883914250423946373%2Bmsg-a:r-4231291192725127104",
+   "items": 6,
+   "note": "1 recipient is outside dusc.net; calendar@dusc.net was left off. Line 3 points to your new prep sheet: share it first",
+   "subject": "Agenda for Tue Dec 8, 10:00 AM: Rec/Class/Camp Weekly Call",
+   "to": 9
   },
   "recurringEventId": "68tduhijb4iokfbtn99ujkhvku_R20261208T150000",
   "seriesKey": "community-rec",
   "start": "2026-12-08T10:00:00-05:00",
   "status": "upcoming",
   "title": "Rec/Class/Camp Weekly Call",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "68tduhijb4iokfbtn99ujkhvku_20261215T150000Z": {
@@ -2264,6 +2397,14 @@
      "why": "Your card"
     },
     {
+     "text": "Prep sheet: every table filled in before 1:00?",
+     "why": "Prep sheet · due Dec 11"
+    },
+    {
+     "text": "Winter break camp Dec 28–31: confirmed or still draft?",
+     "why": "Club calendar · Dec 28"
+    },
+    {
      "text": "Promo table request: has media answered Oumou",
      "why": "Carried from Nov 5"
     },
@@ -2282,9 +2423,9 @@
    ],
    "highlights": [
     "No notes yet from Tue 11/17, 11/24 or 12/1, and 12/8 comes first — this is from 11/5.",
+    "The Community Programs prep sheet was due Fri Dec 11; the in-person meeting follows at 1:00.",
     "11/5: 347 kids on 50+ teams; winter runs Jan 9/10–Mar 21/22 at Pier 40 Indoor.",
-    "Oumou: email the media team about the promo table and ask Simon how many Academy players also play Rec.",
-    "KP: email the community programming group what to bring to the Dec 15 planning meeting."
+    "KP: fill in the NEST outline, St. Luke's and P.S. 234 on the prep sheet by Dec 11."
    ],
    "oneLine": "Dec 15 is the community programming planning day — everyone should arrive with what was asked for.",
    "suggested": [
@@ -2295,14 +2436,14 @@
     "Weekday classes: bring them back, and where"
    ],
    "summary": "Rec/Class/Camp call on Dec 15, the day set for the community programming planning meeting and three weeks before winter Rec starts. Prep will sharpen after the Dec 8 call.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "updatedAt": "2026-12-07T10:52:45Z"
   },
   "recurringEventId": "68tduhijb4iokfbtn99ujkhvku_R20261208T150000",
   "seriesKey": "community-rec",
   "start": "2026-12-15T10:00:00-05:00",
   "status": "upcoming",
   "title": "Rec/Class/Camp Weekly Call",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "6bilrcbmht23o43aqm033ongef": {
@@ -2621,25 +2762,42 @@
     "title": "Finance Weekly — Nov 16 (Gemini notes)",
     "url": "https://docs.google.com/document/d/1ju38U_RTmGeF7iYstWewu06YqKgfp9TAPxdC_JvVHKg/edit?usp=drivesdk&ouid=114282482648379906347"
    },
-   "draftAgenda": [],
+   "draftAgenda": [
+    {
+     "text": "Bank of America: how you get access",
+     "why": "Your card · urgent"
+    },
+    {
+     "text": "Bill.com: next step for January",
+     "why": "Added in the notes doc"
+    },
+    {
+     "text": "Healthcare: final enrollment count",
+     "why": "Added in the notes doc"
+    },
+    {
+     "text": "Finance team meeting: when, and who joins",
+     "why": "Added in the notes doc"
+    }
+   ],
    "highlights": [
     "You met Nirmala Tue 12/1 since these 11/16 notes: audit nearly finished, forecast deficit $500,000 to $600,000.",
+    "Your topics in the notes doc: board forecast and Benefit numbers, Bill.com, Bank of America access, audit, healthcare, finance team meeting.",
     "From 12/1 — Nirmala: compile answers and evidence for Andy's audit questions; process the PDM paperwork.",
-    "From 12/1 — KP: the GA showcase coach budget review is ticked done; the new-hire procedures review is due Dec 11.",
-    "KP: add the JetBlue showcase flight costs, about $40,000, to the financial records.",
-    "KP: find out how to get the SOC report the auditors need."
+    "KP: get Paul the final Annual Benefit numbers and the audit expense explanation by end of today.",
+    "KP: add the JetBlue showcase flight costs, about $40,000, to the financial records."
    ],
    "oneLine": "Board meets Tuesday Dec 8: check the forecast numbers and the audit with Nirmala.",
    "suggested": [
-    "Dec 8 board forecast: final numbers and anything Paul still needs",
-    "Audit: Andy's questions, the auditors' summary of changes and the SOC report",
-    "GA showcase coach budget and the $59,000 hotel invoice",
-    "Accounting support and Bill.com: decisions for January",
-    "AP payments: Bank of America ACH access restored, runs caught up?",
-    "W9s and the 1099 spreadsheet (due Jan 15)"
+    "Dec 8 board forecast: final numbers and the Benefit figures Paul needs",
+    "Bank of America: how you get access so AP payments go out",
+    "Audit: Andy's questions and the auditors' summary of changes",
+    "Bill.com: next step for January",
+    "Healthcare: final enrollment count",
+    "Finance team meeting: when, and who joins"
    ],
-   "summary": "Monday half-hour with Nirmala, the day before the Dec 8 board meeting. Make sure the forecast numbers and the answers to Andy's audit questions are ready.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "summary": "Monday half-hour with Nirmala, the day before the Dec 8 board meeting. You rewrote the topics in the notes doc: board forecast and Benefit numbers first, then Bill.com, Bank of America access, audit and healthcare.",
+   "updatedAt": "2026-12-07T10:52:45Z"
   },
   "prework": {
    "at": "2026-12-04T10:51:16Z",
@@ -2657,7 +2815,7 @@
   "start": "2026-12-07T13:30:00-05:00",
   "status": "upcoming",
   "title": "Finance Weekly",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "6nc6i1n4kcjaak7pfr2nv8f5r5_20261214T183000Z": {
@@ -2722,14 +2880,14 @@
     "W9s and the 1099 spreadsheet (due Jan 15)"
    ],
    "summary": "Monday half-hour with Nirmala, the first after the Dec 8 board meeting. It clashes with the 1:30 Playbook AI call. Prep will sharpen after the board meets.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "updatedAt": "2026-12-07T10:52:45Z"
   },
   "recurringEventId": "6nc6i1n4kcjaak7pfr2nv8f5r5",
   "seriesKey": "finance-weekly",
   "start": "2026-12-14T13:30:00-05:00",
   "status": "upcoming",
   "title": "Finance Weekly",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "6r62hg7622qnio2m620uci69or": {
@@ -3134,14 +3292,14 @@
     "NYC Parks spring permit renewals close Dec 14"
    ],
    "summary": "First Friday call after the Dec 8 board meeting. Turn what the board said about the forecast and the audit into next steps, and settle the finance coverage for January.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "updatedAt": "2026-12-07T10:52:45Z"
   },
   "recurringEventId": "70lljkejnn3us5i0v89naed5q0",
   "seriesKey": "board-checkins",
   "start": "2026-12-11T14:00:00-05:00",
   "status": "upcoming",
   "title": "Weekly Finance Call Andy+Paul",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "70lljkejnn3us5i0v89naed5q0_20261218T190000Z": {
@@ -3204,14 +3362,14 @@
     "Year-end giving campaign: plan and owner (waiting on Andy since Nov 25)"
    ],
    "summary": "Last Friday call with Andy and Paul before the holidays, ten days after the Dec 8 board meeting. Close out the audit and set the finance coverage for January. Prep will sharpen after the Dec 11 call.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "updatedAt": "2026-12-07T10:52:45Z"
   },
   "recurringEventId": "70lljkejnn3us5i0v89naed5q0",
   "seriesKey": "board-checkins",
   "start": "2026-12-18T14:00:00-05:00",
   "status": "upcoming",
   "title": "Weekly Finance Call Andy+Paul",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "714f1ou8ft0mirjipdqn9ijlhg": {
@@ -3776,14 +3934,14 @@
     "Finance coverage from January: the hire, accounting support, Bill.com"
    ],
    "summary": "Finance Committee hour, a week after the Dec 8 board meeting. Expect the audit result, the $500,000 to $600,000 forecast deficit and the showcase overruns to be the questions.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "updatedAt": "2026-12-07T10:52:45Z"
   },
   "recurringEventId": null,
   "seriesKey": null,
   "start": "2026-12-15T12:00:00-05:00",
   "status": "upcoming",
   "title": "Finance Committee",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "_chqn6opd6coiqchg68r32c9h70oj4c1g81i7asr3": {
@@ -3903,14 +4061,14 @@
     "Fundraising targets against the forecast deficit"
    ],
    "summary": "Fundraising Committee hour on Dec 18, in the last two weeks of the year-end giving season. The plan and owner for the year-end giving campaign are still unconfirmed.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "updatedAt": "2026-12-07T10:52:45Z"
   },
   "recurringEventId": null,
   "seriesKey": null,
   "start": "2026-12-18T12:00:00-05:00",
   "status": "upcoming",
   "title": "Fundraising Committee",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "dl8u6u3aa631dog9ncdpbfkrbk_20261109T190000Z": {
@@ -4190,6 +4348,10 @@
      "why": "Added in the notes doc"
     },
     {
+     "text": "Manhattan University partnership: where it stands",
+     "why": "Added in the notes doc"
+    },
+    {
      "text": "Finance plan going forward",
      "why": "Added in the notes doc"
     },
@@ -4199,7 +4361,7 @@
     }
    ],
    "highlights": [
-    "Your Dec 7 topics in the notes doc: tryouts, winter schedule messaging for Jan/Feb, the finance plan, per diem replenishment.",
+    "Your Dec 7 topics in the notes doc: tryouts, winter schedule messaging for Jan/Feb, Manhattan University partnership, finance plan, per diem replenishment.",
     "From the Mon 11/30 1:1 notes: the club is looking at a $550–600k deficit.",
     "Finance hire: likely January; the job requirements card was ticked done on Dec 6.",
     "Jason Orban: send one clear tryout email to promote the open roster spots.",
@@ -4209,13 +4371,13 @@
    "suggested": [
     "Tryouts to fill open roster spots: plan and dates",
     "Winter schedule message for January and February",
+    "Manhattan University partnership: where it stands after the 12/4 call",
     "Finance plan going forward",
     "Per diem replenishment: what changes in 2027",
-    "Project Roster Rightsize: your input and Kyle's",
-    "Dec 8 board meeting: the forecast, the deficit and roster gaps"
+    "Project Roster Rightsize: your input and Kyle's"
    ],
-   "summary": "Second 1:1 after Kyle's return, the day before the Dec 8 board meeting. Your topics in the notes doc are tryouts for open roster spots, the winter schedule message, the finance plan and per diem replenishment.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "summary": "Second 1:1 after Kyle's return, the day before the Dec 8 board meeting. Your topics in the notes doc are tryouts, the winter schedule message, the Manhattan University partnership, the finance plan and per diem replenishment.",
+   "updatedAt": "2026-12-07T10:52:45Z"
   },
   "prework": {
    "at": "2026-12-04T10:51:16Z",
@@ -4234,7 +4396,7 @@
   "start": "2026-12-07T14:00:00-05:00",
   "status": "upcoming",
   "title": "Kyle/Kushal",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "dl8u6u3aa631dog9ncdpbfkrbk_20261214T190000Z": {
@@ -4289,19 +4451,40 @@
     "Staff Handbook 2027: parental leave and the full-time pay rule"
    ],
    "summary": "1:1 with Kyle the day after MLS NEXT Fest ends and the week after the board meeting. Review how the travel spending guidelines held and what the board said.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "updatedAt": "2026-12-07T10:52:45Z"
   },
   "recurringEventId": "dl8u6u3aa631dog9ncdpbfkrbk_R20261026T180000",
   "seriesKey": "kyle-1on1",
   "start": "2026-12-14T14:00:00-05:00",
   "status": "upcoming",
   "title": "Kyle/Kushal",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "epg84nj4u27l9tm0r7ttj945nn_20261208T180000Z": {
-  "agenda": [],
-  "agendaUpdatedAt": null,
+  "agenda": [
+   {
+    "addedAt": "2026-12-07T10:52:45Z",
+    "done": false,
+    "text": "Spring Parks permit renewals: what is in before Dec 14"
+   },
+   {
+    "addedAt": "2026-12-07T10:52:45Z",
+    "done": false,
+    "text": "New permits: the West 50s field under the highway"
+   },
+   {
+    "addedAt": "2026-12-07T10:52:45Z",
+    "done": false,
+    "text": "Lower Riverside Park new field: how to apply"
+   },
+   {
+    "addedAt": "2026-12-07T10:52:45Z",
+    "done": false,
+    "text": "Who checks the applications before they go in"
+   }
+  ],
+  "agendaUpdatedAt": "2026-12-07T10:52:45Z",
   "attendees": [
    {
     "email": "operations@dusc.net",
@@ -4361,14 +4544,25 @@
     "Fields Committee: moving the meeting to 1:00–1:30 PM"
    ],
    "summary": "Mal's Tuesday ops team call with Dmitri, which you joined on Dec 2 to stay on top of the spring Parks permit applications. Renewals close Dec 14, six days after this call.",
-   "updatedAt": "2026-12-06T20:49:11Z"
+   "updatedAt": "2026-12-07T10:52:45Z"
+  },
+  "prework": {
+   "at": "2026-12-07T10:52:45Z",
+   "docKind": "agenda",
+   "docTitle": "Agenda - Ops Call - Tue Dec 8",
+   "docUrl": "https://docs.google.com/document/d/11pU7Xt_8CnCdMJGdeWNZkQv2J7xZSvIlVMwB4O84lqE/edit",
+   "draftUrl": "https://mail.google.com/mail/#all?compose=thread-f:1883914251113033683%2Bmsg-a:r4872922682817548813",
+   "items": 4,
+   "note": "This is Mal's call: check you want to send it. One recipient is the operations@dusc.net group",
+   "subject": "Agenda for Tue Dec 8, 1:00 PM: Ops Call",
+   "to": 4
   },
   "recurringEventId": "epg84nj4u27l9tm0r7ttj945nn_R20261124T180000",
   "seriesKey": "ops-weekly",
   "start": "2026-12-08T13:00:00-05:00",
   "status": "upcoming",
   "title": "Ops Call",
-  "updatedAt": "2026-12-06T20:49:11Z",
+  "updatedAt": "2026-12-07T10:52:45Z",
   "userEdited": false
  },
  "rpbhb8ms4t31m9grlqoiesqufk": {

@@ -856,6 +856,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "cal-camps-holiday-winter-break-camp": {
+  "cats": [
+   "camps"
+  ],
+  "createdAt": "2026-12-07T10:52:45Z",
+  "doneAt": null,
+  "due": "2026-12-21",
+  "id": "cal-camps-holiday-winter-break-camp",
+  "note": "Runs Mon–Thu Dec 28–31; Dec 24, Dec 25 and Jan 1 are holidays. No owner is set on the calendar.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Camps and community programs",
+  "raised": "2026-12-07",
+  "source": "Club calendar",
+  "sourceUrl": "https://docs.google.com/spreadsheets/d/1gw2G8kcw1Umd4Cm1jRoVbY8yHm4k5sKgXb5iw8xGHzA/edit",
+  "status": "todo",
+  "title": "Confirm the Dec 28–31 winter break camp, still marked Draft on the club calendar",
+  "triage": "new",
+  "updatedAt": "2026-12-07T10:52:45Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "cal-camps-one-day-thanksgiving-friday-camp-optional": {
   "area": "Programs",
   "cats": [
@@ -1138,6 +1163,32 @@
   "title": "Email the community programming group what to bring to the Dec 15 planning meeting",
   "updatedAt": "2026-11-29T02:57:01.340Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "community-prep-sheet-fill-in-dec11": {
+  "cats": [
+   "camps",
+   "rec"
+  ],
+  "createdAt": "2026-12-07T10:52:45Z",
+  "doneAt": null,
+  "due": "2026-12-11",
+  "id": "community-prep-sheet-fill-in-dec11",
+  "note": "The sheet names Kushal for the NEST outline, and Kushal with Malorie for St. Luke's and the P.S. 234 school facilities table.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Camps and community programs",
+  "raised": "2026-12-07",
+  "source": "Community Programs Prep Sheet — Dec 15",
+  "sourceUrl": "https://docs.google.com/document/d/1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Fill in your parts of the Community Programs prep sheet by Friday Dec 11: NEST outline, St. Luke's, P.S. 234 facilities and your top three spring priorities",
+  "triage": "new",
+  "updatedAt": "2026-12-07T10:52:45Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
