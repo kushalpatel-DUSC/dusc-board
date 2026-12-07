@@ -429,7 +429,7 @@
   "agenda": [
    {
     "addedAt": "2026-12-04T10:51:16Z",
-    "done": false,
+    "done": true,
     "text": "Forecast worksheet: fields forecast and GA Winter Showcase numbers"
    },
    {
@@ -449,7 +449,7 @@
    },
    {
     "addedAt": "2026-12-04T10:51:16Z",
-    "done": false,
+    "done": true,
     "text": "Dec 8 board meeting: what gets presented, and by whom"
    }
   ],
@@ -539,9 +539,9 @@
   "recurringEventId": null,
   "seriesKey": "board-checkins",
   "start": "2026-12-07T10:00:00-05:00",
-  "status": "upcoming",
+  "status": "past",
   "title": "Finance Andy + Paul",
-  "updatedAt": "2026-12-07T10:52:45Z",
+  "updatedAt": "2026-12-07T17:06:11Z",
   "userEdited": false
  },
  "2t97cp99fcjmoimt1qscon68qm": {
