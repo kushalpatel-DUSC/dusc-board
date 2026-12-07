@@ -60,26 +60,20 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-07T10:52:45Z",
+  "at": "2026-12-07T16:51:01Z",
   "date": "2026-12-07",
   "items": [
    {
-    "cardId": "roster-rightsize-input-andy",
-    "mins": 45,
-    "start": "09:00",
-    "why": "Urgent; Andy wants it before the 10:00 call"
-   },
-   {
-    "cardId": "finance-support-agenda-dec7",
-    "mins": 15,
-    "start": "09:45",
-    "why": "Check it is on the 10:00 agenda"
-   },
-   {
     "cardId": "bofa-ach-access-kristen",
     "mins": 30,
-    "start": "10:45",
-    "why": "Urgent; AP payments wait, raise with Nirmala at 1:30"
+    "start": "12:15",
+    "why": "Urgent; raise what is left with Nirmala at 1:30"
+   },
+   {
+    "cardId": "roster-rightsize-input-andy",
+    "mins": 30,
+    "start": "12:45",
+    "why": "Urgent; Andy asked for it before today's call"
    },
    {
     "cardId": "board-finance-pres-benefit-audit-paul",
@@ -89,12 +83,17 @@
    },
    {
     "cardId": "community-planning-meeting-prep",
-    "mins": 30,
+    "mins": 15,
     "start": "16:00",
-    "why": "Prep sheet is ready; send before Tuesday's Rec call"
+    "why": "Send the prep sheet before Tuesday's 10:00 Rec call"
    }
   ],
   "later": [
+   {
+    "cardId": "finance-support-agenda-dec7",
+    "date": "2026-12-08",
+    "why": "The 10:00 call has happened; tick it off if covered"
+   },
    {
     "cardId": "c-mwzttgza-qh281",
     "date": "2026-12-09",
@@ -106,7 +105,7 @@
     "why": "Was due Dec 5; a clearer day after the board"
    }
   ],
-  "summary": "Monday turns on the 10:00 call with Andy and Paul, the last before Tuesday's board meeting. Send Andy your Roster Rightsize input first, and get Paul the benefit numbers after the 1:30 with Nirmala."
+  "summary": "The afternoon turns on tomorrow's board meeting: Paul needs the benefit numbers and audit explanation tonight, and Andy needs the board PowerPoint. Sort Bank of America access before the 1:30 with Nirmala."
  },
  "inbox": {
   "added": 0,
@@ -209,30 +208,30 @@
   "updatedAt": "2026-11-25T02:00:00Z"
  },
  "sync": {
-  "actionsAdded": 3,
+  "actionsAdded": 5,
   "brief": [
    {
     "label": "Today",
-    "text": "Send Andy your Roster Rightsize input before the 10:00 call with him and Paul."
+    "text": "Get Paul the final Annual Benefit numbers and the audit expense explanation by tonight, for Tuesday's board presentation."
    },
    {
     "label": "Today",
-    "text": "Get Paul the final Annual Benefit numbers and the audit expense explanation by end of day, for Tuesday's board presentation."
+    "text": "Email Andy the board presentation as a PowerPoint that opens cleanly, ahead of Tuesday's board meeting."
    },
    {
     "label": "Stuck",
-    "text": "Restore the Bank of America access so the overdue and this week's AP payments can go out."
+    "text": "Restore the Bank of America access so AP payments can go out; Paul is setting up his own login to help."
+   },
+   {
+    "label": "This week",
+    "text": "Scrub the league and tournament transactions with Leanne so the July results can be explained before the audit is final."
    },
    {
     "label": "This week",
     "text": "Send the community programming group the Dec 15 prep sheet so they can fill in their tables by Friday Dec 11."
-   },
-   {
-    "label": "This week",
-    "text": "Tell Mal whether the winter schedule release goes out or holds, and how to say it covers January and February only."
    }
   ],
-  "cardsAdded": 2,
+  "cardsAdded": 6,
   "cardsCompleted": 0,
   "deadlines": [
    {
@@ -256,11 +255,6 @@
     "who": "KP"
    },
    {
-    "date": "2026-12-07",
-    "label": "Finance call with Andy and Paul (10:00 AM)",
-    "who": "KP, Andy, Paul"
-   },
-   {
     "date": "2026-12-08",
     "label": "Board meeting — financial forecast and audit",
     "who": "Paul, KP, Andy, Nirmala"
@@ -281,6 +275,11 @@
     "who": "KP, Mal, Gustavo, Nirmala"
    },
    {
+    "date": "2026-12-08",
+    "label": "Board presentation PowerPoint emailed to Andy for the board meeting",
+    "who": "KP"
+   },
+   {
     "date": "2026-12-11",
     "label": "Thomas Giovatto sets a meeting date with Will at Capelli",
     "who": "Thomas"
@@ -296,9 +295,19 @@
     "who": "KP, Mal, Gustavo, Oumou, Cristian"
    },
    {
+    "date": "2026-12-11",
+    "label": "Adidas monthly call (12:00 PM) and Weekly Finance Call with Andy and Paul (2:00 PM)",
+    "who": "KP, Andy, Paul"
+   },
+   {
     "date": "2026-12-13",
     "label": "MLS Next Fest in Mesa ends",
     "who": "Leanne"
+   },
+   {
+    "date": "2026-12-13",
+    "label": "Staff holiday bonus structure decided, for a Dec 15 payout",
+    "who": "Andy, Paul, KP"
    },
    {
     "date": "2026-12-14",
@@ -376,19 +385,19 @@
     "who": "Ops"
    }
   ],
-  "headline": "The board meets Tuesday Dec 8. Today's 10:00 call with Andy and Paul locks what it sees, and Paul needs the final benefit numbers and audit explanation by tonight.",
-  "lastRun": "2026-12-07T10:52:45Z",
-  "lastRunStatus": "ok — 4 docs changed: new Community Programs Prep Sheet (1 card, 3 to-dos for others) and agenda edits in the Kyle, Nirmala and Andy + Paul notes docs (no new to-dos). Club calendar sheet unchanged; 1 card from it (winter break camp still Draft). Agenda and email draft made for 3 Tuesday meetings. No recaps due: no Gemini notes yet from the 12/1 Rec call or the 12/4 Andy + Paul call.",
+  "headline": "The board meets Tuesday Dec 8 with a $596,000 forecast deficit in front of it. Paul needs the benefit numbers tonight and Andy needs the board PowerPoint.",
+  "lastRun": "2026-12-07T16:51:01Z",
+  "lastRunStatus": "ok — 2 docs changed: new Gemini notes from today's 10:00 Andy + Paul call (6 cards, 5 to-dos for others) and KP's own notes in the Andy + Paul notes doc. Recap added to that notes doc (decisions, action items and open items filled; the recap line had been typed over, so it was left). Club calendar sheet unchanged. Adidas monthly call now Fri Dec 11, filed under Vendors. No day-before agendas due this run.",
   "meetingsRefreshed": 18,
-  "notesScanned": 56,
+  "notesScanned": 57,
   "themes": [
    {
     "name": "Deficit and forecast",
-    "text": "The forecast annual deficit is $500,000 to $600,000. Paul's worksheet for the Dec 8 board still needs KP's receivables, fields forecast and showcase numbers."
+    "text": "Paul's forecast shows a $596,000 year-end deficit, taking reserves from 107 days to 64. Academy and fundraising are more than $350,000 short; the board sees it Tuesday."
    },
    {
     "name": "Audit and board",
-    "text": "Paul needs the final Annual Benefit numbers and the reason for the audit draft's expense swings by tonight. Today's 10:00 call locks what the board sees on Tuesday."
+    "text": "The audit reconciliation now runs from July to the final numbers. KP owes Paul the benefit numbers tonight, Andy the board PowerPoint, and a league and tournament transaction scrub."
    },
    {
     "name": "Showcase spending",
@@ -396,7 +405,7 @@
    },
    {
     "name": "Finance capacity",
-    "text": "AP payments wait on KP restoring the Bank of America access. Finance cover and the interview process are on today's 10:00 agenda with Andy and Paul."
+    "text": "AP payments still wait on Bank of America access; Paul is setting up his own login. KP maps Noemi's workflows and writes the streamlining plan; who leads HR is open."
    },
    {
     "name": "Community programs",

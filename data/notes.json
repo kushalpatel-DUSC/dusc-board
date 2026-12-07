@@ -775,6 +775,86 @@
   "title": "Field Catchup — Nov 5 (Gemini notes)",
   "url": "https://docs.google.com/document/d/1NUz0uSInhoSB7nWClbCSpBREe1J_8PveM-I-hTHYKPI/edit?usp=drivesdk&ouid=114282482648379906347"
  },
+ "finance-andy-paul-2026-12-07": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "paul-reconcile-july-to-final",
+    "note": null,
+    "owner": "Paul",
+    "raised": "2026-12-07",
+    "text": "Paul to reconcile the financials from July to the final numbers and move the October comparison to the appendix"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "paul-bofa-online-login",
+    "note": null,
+    "owner": "Paul",
+    "raised": "2026-12-07",
+    "text": "Paul to set up his Bank of America online login so account access can be restored"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "paul-bofa-access-noemi-nirmala",
+    "note": null,
+    "owner": "Paul",
+    "raised": "2026-12-07",
+    "text": "Paul to work with Noemi and Nirmala to resolve the Bank of America account access and get the authorizations needed"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "group-hr-function-lead",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-12-07",
+    "text": "The group to decide who runs the HR function, in-house or an outside provider, and update the job description"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": "2026-12-13",
+    "id": "group-staff-bonus-structure",
+    "note": "Your notes say the decision is due Dec 13, for a Dec 15 payout.",
+    "owner": "TBD",
+    "raised": "2026-12-07",
+    "text": "The group to settle the split-payment proposal for staff holiday bonuses"
+   }
+  ],
+  "cats": [
+   "finance"
+  ],
+  "date": "2026-12-07",
+  "decisions": [
+   "Base the audit reconciliation on July to the final numbers; move the October comparison to the appendix.",
+   "Seek an extension to the health insurance open enrollment period.",
+   "Keep the finance committee and the audit committee separate."
+  ],
+  "fileId": "15O0DvXULly457Jl7TATDRd6eSwK9WtbULYTJ8Q7KbB4",
+  "keyPoints": [
+   "Academy and fundraising are more than $350,000 short of budget.",
+   "Preliminary December numbers: $123,000 and 107 days of reserves; the forecast takes reserves down to 64 days.",
+   "Bank of America access is still restricted; Paul is setting up his own login to restore it.",
+   "Health plan open enrollment closed with 4 sign-ups; cost was the reason given.",
+   "A bill-pay automation tool at $300 to $350 a month is being looked at; a demo comes next."
+  ],
+  "kind": "Gemini meeting notes",
+  "modified": "2026-12-07T15:50:35.245Z",
+  "openQuestions": [
+   "Who runs the HR function: someone in-house or an outside provider?",
+   "Are staff holiday bonuses paid half on Dec 15 and half at the end of the season?"
+  ],
+  "summary": "Monday's call with Andy and Paul, the last before the Dec 8 board meeting. The forecast is a $596,000 year-end deficit, taking reserves to 64 days, and you came away with six to-dos.",
+  "title": "Finance Andy + Paul — Dec 7 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/15O0DvXULly457Jl7TATDRd6eSwK9WtbULYTJ8Q7KbB4/edit?usp=drivesdk&ouid=114282482648379906347"
+ },
  "finance-call": {
   "actions": [
    {
@@ -1047,6 +1127,7 @@
   "url": "https://docs.google.com/document/d/18macx6WmCSJCIIBKFN2K4k35XZ_0eYsI_WifSOBUUec/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "finance-catchup-andy-paul-weekly": {
+  "actions": [],
   "cats": [
    "finance"
   ],
@@ -1054,15 +1135,16 @@
   "decisions": [],
   "fileId": "14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc",
   "keyPoints": [
-   "Seven topics for Monday's 10:00 call: Dec 8 board meeting, Bank of America, finance role cover, finance interviews, healthcare, showcase collections, holiday bonus.",
-   "New since Sunday: GA Showcase and MLS Next Fest collections and expense savings, and the staff holiday bonus.",
-   "A finance function setup call is on the list: prep for the finance interviews and a review of the job description.",
-   "The section heading still says Sat Dec 5; the call is Monday Dec 7 at 10:00."
+   "Bank of America: short term KP is added to the account; long term the club leaves the bank; Bill.com to be checked.",
+   "Paul is to log in and see whether he can restore access; Andy may have to act as account owner.",
+   "KP is working out the workflow for Noemi and Nirmala and a plan to streamline it.",
+   "Healthcare: open enrollment ended with 4 sign-ups and an extension is being sought.",
+   "Staff holiday bonus: the proposal is half now and half at season end, paid Dec 15."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-07T00:16:02.588Z",
+  "modified": "2026-12-07T15:45:55.016Z",
   "openQuestions": [],
-  "summary": "The shared notes doc for the calls with Andy and Paul. Monday's 10:00 section now has seven topics; you added showcase and MLS Next Fest collections and savings, and the staff holiday bonus.",
+  "summary": "The shared notes doc for the calls with Andy and Paul. During Monday's call you added notes under each topic, and the recap, decisions and action items from the Gemini notes are now filled in.",
   "title": "Finance Catch Up - Andy + Paul Weekly (running notes)",
   "url": "https://docs.google.com/document/d/14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc/edit"
  },

@@ -330,6 +330,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "bill-pay-software-demo": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-12-07T16:51:01Z",
+  "doneAt": null,
+  "due": null,
+  "id": "bill-pay-software-demo",
+  "note": "Gemini heard the name as Evenbuild; your own notes say Bill.com. Andy wants to know it can move with the club if the bank changes.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": null,
+  "raised": "2026-12-07",
+  "source": "Finance Andy + Paul — Dec 7 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/15O0DvXULly457Jl7TATDRd6eSwK9WtbULYTJ8Q7KbB4/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Attend a demo of the bill-pay automation tool Nirmala recommended and decide whether it is worth the $300 to $350 a month",
+  "triage": "new",
+  "updatedAt": "2026-12-07T16:51:01Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "billcom-review-january": {
   "area": "Systems",
   "cats": [
@@ -475,6 +500,32 @@
   "triage": null,
   "updatedAt": "2026-11-25T04:10:15.192Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "board-powerpoint-andy-dec8": {
+  "cats": [
+   "board",
+   "finance"
+  ],
+  "createdAt": "2026-12-07T16:51:01Z",
+  "doneAt": null,
+  "due": "2026-12-08",
+  "id": "board-powerpoint-andy-dec8",
+  "note": "The file sent to Andy earlier arrived corrupted.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Reporting to Andy, Paul and the Board",
+  "raised": "2026-12-07",
+  "source": "Finance Andy + Paul — Dec 7 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/15O0DvXULly457Jl7TATDRd6eSwK9WtbULYTJ8Q7KbB4/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Create the board presentation as a PowerPoint and email it to Andy, checking the file opens, for the Dec 8 board meeting",
+  "triage": "new",
+  "updatedAt": "2026-12-07T16:51:01Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
@@ -1480,6 +1531,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "finance-streamlining-plan": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-12-07T16:51:01Z",
+  "doneAt": null,
+  "due": null,
+  "id": "finance-streamlining-plan",
+  "note": "Follows the workflow mapping with Noemi.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Finance hire and coverage",
+  "raised": "2026-12-07",
+  "source": "Finance Andy + Paul — Dec 7 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/15O0DvXULly457Jl7TATDRd6eSwK9WtbULYTJ8Q7KbB4/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Write the plan to streamline the manual finance processes and send it to Andy and Paul for review",
+  "triage": "new",
+  "updatedAt": "2026-12-07T16:51:01Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "finance-summaries-nov6": {
   "area": "Finance",
   "cats": [
@@ -1853,6 +1929,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "health-plan-nonenrolled-outreach": {
+  "cats": [
+   "staff"
+  ],
+  "createdAt": "2026-12-07T16:51:01Z",
+  "doneAt": null,
+  "due": null,
+  "id": "health-plan-nonenrolled-outreach",
+  "note": "The group agreed to seek an extension to open enrollment.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Staff and HR",
+  "raised": "2026-12-07",
+  "source": "Finance Andy + Paul — Dec 7 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/15O0DvXULly457Jl7TATDRd6eSwK9WtbULYTJ8Q7KbB4/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Reach out to the staff who did not sign up for the health plan to learn why and encourage them to enrol",
+  "triage": "new",
+  "updatedAt": "2026-12-07T16:51:01Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "hrpt-coi-renewal": {
   "area": "Finance",
   "cats": [
@@ -2172,6 +2273,32 @@
   "title": "Write a policy for issuing laptops (before any further reimbursements)",
   "updatedAt": "2026-11-25T04:08:07.604Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "league-tournament-transactions-scrub": {
+  "cats": [
+   "finance",
+   "academy"
+  ],
+  "createdAt": "2026-12-07T16:51:01Z",
+  "doneAt": null,
+  "due": null,
+  "id": "league-tournament-transactions-scrub",
+  "note": "Andy asked for this before the audit is finalized.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Audit and year-end",
+  "raised": "2026-12-07",
+  "source": "Finance Andy + Paul — Dec 7 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/15O0DvXULly457Jl7TATDRd6eSwK9WtbULYTJ8Q7KbB4/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Scrub the league and tournament transaction history with Leanne and write a summary that explains the July results",
+  "triage": "new",
+  "updatedAt": "2026-12-07T16:51:01Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
@@ -2570,6 +2697,32 @@
   "triage": null,
   "updatedAt": "2026-11-25T04:06:25.989Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "noemi-workflow-mapping": {
+  "cats": [
+   "finance",
+   "staff"
+  ],
+  "createdAt": "2026-12-07T16:51:01Z",
+  "doneAt": null,
+  "due": null,
+  "id": "noemi-workflow-mapping",
+  "note": "From the Dec 7 call with Andy and Paul.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Finance hire and coverage",
+  "raised": "2026-12-07",
+  "source": "Finance Andy + Paul — Dec 7 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/15O0DvXULly457Jl7TATDRd6eSwK9WtbULYTJ8Q7KbB4/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Meet Noemi to map her current workflows and manual tasks and find what can be automated",
+  "triage": "new",
+  "updatedAt": "2026-12-07T16:51:01Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
