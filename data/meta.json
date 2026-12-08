@@ -60,45 +60,53 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-08T16:49:15Z",
-  "date": "2026-12-08",
+  "at": "2026-12-08T20:50:00Z",
+  "date": "2026-12-09",
   "items": [
    {
     "cardId": "board-powerpoint-andy-dec8",
-    "mins": 45,
-    "start": "12:00",
-    "why": "Andy needs it before tonight's board meeting"
+    "mins": 15,
+    "start": "09:00",
+    "why": "Board met Tuesday: send it or tick it off"
    },
    {
     "cardId": "academy-dleague-registrations-tie-andy",
     "mins": 45,
-    "start": "14:30",
-    "why": "Must tie to Paul's board numbers tonight"
+    "start": "09:15",
+    "why": "Was due Tuesday; ties to Paul's board numbers"
    },
    {
     "cardId": "board-finance-pres-benefit-audit-paul",
     "mins": 30,
-    "start": "15:15",
-    "why": "Was due to Paul Monday; board meets tonight"
+    "start": "10:00",
+    "why": "Was due to Paul on Monday"
+   },
+   {
+    "cardId": "bofa-ach-access-kristen",
+    "mins": 30,
+    "start": "10:30",
+    "why": "Urgent: this week's payables depend on it"
+   },
+   {
+    "cardId": "c-mwzttgza-qh281",
+    "mins": 60,
+    "start": "11:00",
+    "why": "Overdue since Nov 27; before the 1:30 Ops call"
    },
    {
     "cardId": "community-planning-meeting-prep",
     "mins": 15,
-    "start": "16:00",
-    "why": "One email pointing the group to the sheet"
+    "start": "13:00",
+    "why": "One email; it comes up at the 1:30 Ops call"
+   },
+   {
+    "cardId": "nest-call",
+    "mins": 30,
+    "start": "15:00",
+    "why": "Feeds your prep sheet tables, due Dec 14"
    }
   ],
   "later": [
-   {
-    "cardId": "c-mwzttgza-qh281",
-    "date": "2026-12-09",
-    "why": "Overdue since Nov 27; before Wednesday's Ops call"
-   },
-   {
-    "cardId": "bofa-ach-access-kristen",
-    "date": "2026-12-09",
-    "why": "Raise at today's 1:30; finish once Andy logs in"
-   },
    {
     "cardId": "roster-rightsize-input-andy",
     "date": "2026-12-10",
@@ -107,15 +115,10 @@
    {
     "cardId": "reimbursement-policies-system",
     "date": "2026-12-10",
-    "why": "Was due Dec 5; a clearer day after the board"
-   },
-   {
-    "cardId": "nest-call",
-    "date": "2026-12-11",
-    "why": "Feeds your prep sheet tables, due Dec 14"
+    "why": "Was due Dec 5; Thursday has no meetings"
    }
   ],
-  "summary": "The afternoon turns on tonight's board meeting: the PowerPoint goes to Andy before the 1:00 call, then the registrations report and Paul's Benefit numbers after the 1:30 finance hour."
+  "summary": "Wednesday starts with what the board meeting left open: the registrations report for Andy and Paul's Benefit numbers. Finish the winter facility calculations and the prep sheet email before the 1:30 Ops call."
  },
  "inbox": {
   "added": 0,
@@ -251,11 +254,6 @@
    },
    {
     "date": "2026-12-08",
-    "label": "Ops call with Dmitri on spring Parks permits (1:00 PM)",
-    "who": "KP, Mal"
-   },
-   {
-    "date": "2026-12-08",
     "label": "Follow up on NEST",
     "who": "KP"
    },
@@ -268,11 +266,6 @@
     "date": "2026-12-08",
     "label": "Expenditure and revenue figures to Paul for the board presentation",
     "who": "Nirmala"
-   },
-   {
-    "date": "2026-12-08",
-    "label": "Recurring Finance meeting (1:30 PM)",
-    "who": "KP, Nirmala"
    },
    {
     "date": "2026-12-08",
@@ -401,9 +394,9 @@
    }
   ],
   "headline": "The board meets tonight with a $596,000 forecast deficit in front of it. Andy still needs the PowerPoint and the registrations report, and Paul the overdue Benefit numbers.",
-  "lastRun": "2026-12-08T16:49:15Z",
-  "lastRunStatus": "ok — 1 doc changed: the Dec 15 prep sheet, where the coach roster now lists 12 coaches (other tables still blank). No new to-dos. No Gemini notes yet from Monday's Kyle 1:1 or today's 10:00 Rec call, so no recaps. Club calendar sheet unchanged. No day-before agendas due this run. New on the calendar: the Dec 22 Rec/Class/Camp call. Day plan rewritten for the rest of Tue Dec 8.",
-  "meetingsRefreshed": 18,
+  "lastRun": "2026-12-08T20:50:00Z",
+  "lastRunStatus": "ok — no Drive docs changed since the 11:49 run, so no new to-dos or digests. No Gemini notes yet from today's Rec call, the Ops call with Dmitri or the 1:30 finance hour, or from Monday's Kyle 1:1, so no recaps. Club calendar sheet unchanged. No day-before agendas due this run. New on the calendar: the Dec 22 Recurring Finance meeting. Day plan written for Wed Dec 9.",
+  "meetingsRefreshed": 17,
   "notesScanned": 60,
   "themes": [
    {
@@ -420,7 +413,7 @@
    },
    {
     "name": "Finance capacity",
-    "text": "Bank of America is still blocked; payables went out by Zelle and Andy must log in as owner. KP sets up the finance role meeting with Noemi and Nirmala; her gaps list is due Dec 14."
+    "text": "Bank of America is still blocked; payables went out by Zelle and Andy must log in as owner. KP sets up the finance role meeting; Nirmala's gaps list is due Dec 14."
    },
    {
     "name": "Community programs",
@@ -428,7 +421,7 @@
    },
    {
     "name": "Winter space and permits",
-    "text": "Two girls teams still lack an indoor slot, and Mal waits on KP's word about the January–February schedule release. Parks renewals close Dec 14; Dmitri's call is today at 1:00."
+    "text": "Two girls teams still lack an indoor slot, and Mal waits on KP's word about the January–February schedule release. Parks renewals close Dec 14; Wednesday's Ops call picks up today's permits call."
    }
   ],
   "waitingLong": [
