@@ -466,23 +466,45 @@
   "decisions": [],
   "fileId": "1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw",
   "keyPoints": [
-   "Nine topics: Spring 2027, Classes and Rec, curriculum, coaches, schools, camps, media, NEST, St. Luke's.",
-   "Each table names who fills it in; the deadline is Friday Dec 11.",
-   "Pre-filled: Rec 350 registered in fall against a budget of 275; Classes 170 against 140.",
+   "Eight topics now: Spring 2027, Classes and Rec, camps, coaches, schools, Community to Academy, media, facilities.",
+   "The fill-in deadline on the sheet moved from Friday Dec 11 to Monday Dec 14.",
+   "Pre-filled fall numbers now read Rec 343 against a budget of 275, Classes 153 against 140.",
    "Winter budgets on the sheet: Rec 325, Classes 140.",
-   "Yours: the NEST outline, St. Luke's and P.S. 234 facilities with Malorie, and your top three priorities."
+   "Yours: top three priorities, school facilities and new space options with Malorie, Community-to-Academy ideas with Oumou."
   ],
   "kind": "Planning notes",
-  "modified": "2026-12-07T03:46:52.207Z",
+  "modified": "2026-12-08T03:42:01.077Z",
   "openQuestions": [
-   "Who should own the community curriculum?",
-   "Parent coach videos: which age group first, and who writes the scripts?",
    "When should Summer registration open?",
-   "High school showcase weeks: yes or no, and which weeks?"
+   "How do we improve the Advanced Player Pathway camp?",
+   "Who from the Academy needs to agree to the Community-to-Academy ideas?"
   ],
-  "summary": "The fill-in sheet for the Dec 15 community programs meeting, following its nine agenda topics. Everyone completes their tables by Friday Dec 11; almost all of it is still blank.",
+  "summary": "The fill-in sheet for the Dec 15 community programs meeting, now eight topics. The deadline on the sheet moved to Monday Dec 14, and the tables are still almost all blank.",
   "title": "Community Programs Prep Sheet — Dec 15 meeting",
   "url": "https://docs.google.com/document/d/1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw/edit?usp=drivesdk&ouid=114282482648379906347"
+ },
+ "community-programs-prep-sheet-dec15-copy": {
+  "actions": [],
+  "cats": [
+   "camps"
+  ],
+  "date": "2026-12-15",
+  "decisions": [],
+  "fileId": "12Qj-kkC8qOe-UTO_nod1LZvi42q2u0uTV0kqb_FHWR0",
+  "keyPoints": [
+   "Same eight topics as the main prep sheet, and the same Monday Dec 14 deadline.",
+   "Fall numbers differ: this copy says Rec 350 and Classes 170; the main sheet says 343 and 153.",
+   "This copy has a camp pricing table; the main sheet has the permitting and school facilities tables instead.",
+   "Community to Academy is marked \"Fill in: Later\" here; the main sheet gives it to you and Oumou."
+  ],
+  "kind": "Planning notes",
+  "modified": "2026-12-08T02:37:03.227Z",
+  "openQuestions": [
+   "Which copy of the prep sheet does the group fill in?"
+  ],
+  "summary": "A second copy of the Dec 15 prep sheet, created Monday night. It differs a little from the main sheet, so settle which one the group fills in before you send the link.",
+  "title": "Community Programs Prep Sheet Dec 15_1 (second copy)",
+  "url": "https://docs.google.com/document/d/12Qj-kkC8qOe-UTO_nod1LZvi42q2u0uTV0kqb_FHWR0/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "dusc-manhattan-university-initial-2026-12-04": {
   "actions": [
@@ -1853,7 +1875,7 @@
    "Soccer Post: a proper ordering system is needed, with more detail recorded when money is spent."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-07T20:23:17.178Z",
+  "modified": "2026-12-07T20:48:29.358Z",
   "openQuestions": [
    "What ordering system should Soccer Post purchases go through?"
   ],
@@ -2198,7 +2220,7 @@
   "cats": [
    "ops"
   ],
-  "date": "2026-12-02",
+  "date": "2026-12-09",
   "decisions": [
    "Jesse's futsal program goes ahead (TD/DOC → Ops → KP financial check).",
    "Decision process for new programs: TD/DOC → Ops → financial viability (KP).",
@@ -2215,7 +2237,7 @@
    "Still under Add your items: camp pricing, and Stephen Gaynor is waiting for DUSC to sign the contract."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-02T20:23:30.238Z",
+  "modified": "2026-12-08T10:49:30Z",
   "openQuestions": [
    "What do Thompson Street and Charlton cost this winter?",
    "How much has the GA Winter Showcase cost against the $54,000 taken in?",
