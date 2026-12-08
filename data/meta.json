@@ -60,44 +60,32 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-08T10:51:26Z",
+  "at": "2026-12-08T16:49:15Z",
   "date": "2026-12-08",
   "items": [
    {
     "cardId": "board-powerpoint-andy-dec8",
-    "mins": 60,
-    "start": "09:00",
-    "why": "Andy needs it for today's board meeting"
+    "mins": 45,
+    "start": "12:00",
+    "why": "Andy needs it before tonight's board meeting"
+   },
+   {
+    "cardId": "academy-dleague-registrations-tie-andy",
+    "mins": 45,
+    "start": "14:30",
+    "why": "Must tie to Paul's board numbers tonight"
+   },
+   {
+    "cardId": "board-finance-pres-benefit-audit-paul",
+    "mins": 30,
+    "start": "15:15",
+    "why": "Was due to Paul Monday; board meets tonight"
    },
    {
     "cardId": "community-planning-meeting-prep",
     "mins": 15,
-    "start": "10:30",
-    "why": "Right after the 10:00 Rec call"
-   },
-   {
-    "cardId": "board-finance-pres-benefit-audit-paul",
-    "mins": 45,
-    "start": "10:45",
-    "why": "Was due to Paul Monday; the board meets today"
-   },
-   {
-    "cardId": "bofa-ach-access-kristen",
-    "mins": 30,
-    "start": "11:30",
-    "why": "Urgent; raise what is left with Nirmala at 1:30"
-   },
-   {
-    "cardId": "nest-call",
-    "mins": 30,
-    "start": "14:30",
-    "why": "Due today; after the finance hour"
-   },
-   {
-    "cardId": "roster-rightsize-input-andy",
-    "mins": 30,
-    "start": "15:00",
-    "why": "Urgent; Andy asked for it last week"
+    "start": "16:00",
+    "why": "One email pointing the group to the sheet"
    }
   ],
   "later": [
@@ -107,12 +95,27 @@
     "why": "Overdue since Nov 27; before Wednesday's Ops call"
    },
    {
+    "cardId": "bofa-ach-access-kristen",
+    "date": "2026-12-09",
+    "why": "Raise at today's 1:30; finish once Andy logs in"
+   },
+   {
+    "cardId": "roster-rightsize-input-andy",
+    "date": "2026-12-10",
+    "why": "Urgent; before Friday's call with Andy and Paul"
+   },
+   {
     "cardId": "reimbursement-policies-system",
     "date": "2026-12-10",
     "why": "Was due Dec 5; a clearer day after the board"
+   },
+   {
+    "cardId": "nest-call",
+    "date": "2026-12-11",
+    "why": "Feeds your prep sheet tables, due Dec 14"
    }
   ],
-  "summary": "Tuesday turns on the board meeting: the PowerPoint for Andy and the Benefit numbers for Paul come first. Sort Bank of America before the 1:30 with Nirmala."
+  "summary": "The afternoon turns on tonight's board meeting: the PowerPoint goes to Andy before the 1:00 call, then the registrations report and Paul's Benefit numbers after the 1:30 finance hour."
  },
  "inbox": {
   "added": 0,
@@ -219,15 +222,15 @@
   "brief": [
    {
     "label": "Today",
-    "text": "Email Andy the board presentation as a PowerPoint that opens cleanly before the board meets."
+    "text": "Email Andy the board presentation as a PowerPoint that opens cleanly before tonight's board meeting."
+   },
+   {
+    "label": "Today",
+    "text": "Send Andy the Academy and D-League registrations report that ties to the numbers in Paul's board presentation."
    },
    {
     "label": "Today",
     "text": "Get Paul the final Annual Benefit numbers and the audit expense explanation; they were due Monday."
-   },
-   {
-    "label": "Today",
-    "text": "Tell the 10:00 Rec call which prep sheet to fill in and by when: the sheet now says Monday Dec 14."
    },
    {
     "label": "Stuck",
@@ -258,11 +261,6 @@
    },
    {
     "date": "2026-12-08",
-    "label": "Rec/Class/Camp call (10:00 AM) and Recurring Finance meeting (1:30 PM)",
-    "who": "KP, Mal, Gustavo, Nirmala"
-   },
-   {
-    "date": "2026-12-08",
     "label": "Board presentation PowerPoint emailed to Andy for the board meeting",
     "who": "KP"
    },
@@ -270,6 +268,16 @@
     "date": "2026-12-08",
     "label": "Expenditure and revenue figures to Paul for the board presentation",
     "who": "Nirmala"
+   },
+   {
+    "date": "2026-12-08",
+    "label": "Recurring Finance meeting (1:30 PM)",
+    "who": "KP, Nirmala"
+   },
+   {
+    "date": "2026-12-08",
+    "label": "Academy/D-League registrations report that ties to Paul's board numbers",
+    "who": "KP"
    },
    {
     "date": "2026-12-09",
@@ -280,11 +288,6 @@
     "date": "2026-12-11",
     "label": "Thomas Giovatto sets a meeting date with Will at Capelli",
     "who": "Thomas"
-   },
-   {
-    "date": "2026-12-11",
-    "label": "Review the onboarding and new-hire procedures",
-    "who": "KP"
    },
    {
     "date": "2026-12-11",
@@ -397,19 +400,19 @@
     "who": "Ops"
    }
   ],
-  "headline": "The board meets today with a $596,000 forecast deficit in front of it. Andy needs the PowerPoint and Paul the overdue Benefit numbers.",
-  "lastRun": "2026-12-08T10:51:26Z",
-  "lastRunStatus": "ok — 2 docs changed, both the Dec 15 prep sheet: the main sheet now says fill in by Monday Dec 14 (your card and Monday's agenda email say Friday Dec 11) and a second copy \"…Dec 15_1\" appeared in Drive. No new to-dos. Nirmala notes doc: no new material since the last run. No Gemini notes yet from Monday's Kyle 1:1. Club calendar sheet unchanged. Day-before agenda done for Wednesday's Ops Weekly Call: section added to the Ops notes doc, email to Mal and Leanne drafted, not sent. No recaps due. Day plan written for Tue Dec 8.",
+  "headline": "The board meets tonight with a $596,000 forecast deficit in front of it. Andy still needs the PowerPoint and the registrations report, and Paul the overdue Benefit numbers.",
+  "lastRun": "2026-12-08T16:49:15Z",
+  "lastRunStatus": "ok — 1 doc changed: the Dec 15 prep sheet, where the coach roster now lists 12 coaches (other tables still blank). No new to-dos. No Gemini notes yet from Monday's Kyle 1:1 or today's 10:00 Rec call, so no recaps. Club calendar sheet unchanged. No day-before agendas due this run. New on the calendar: the Dec 22 Rec/Class/Camp call. Day plan rewritten for the rest of Tue Dec 8.",
   "meetingsRefreshed": 18,
   "notesScanned": 60,
   "themes": [
    {
     "name": "Deficit and forecast",
-    "text": "Paul's forecast shows a $596,000 year-end deficit, taking reserves from 107 days to 64. Academy and fundraising are more than $350,000 short; the board sees it today."
+    "text": "Paul's forecast shows a $596,000 year-end deficit, taking reserves from 107 days to 64. Academy and fundraising are more than $350,000 short; the board sees it tonight."
    },
    {
     "name": "Audit and board",
-    "text": "The audit reconciliation now runs from July to the final numbers. KP owes Andy the board PowerPoint today, Paul the overdue benefit numbers, and a league and tournament transaction scrub."
+    "text": "The audit reconciliation now runs from July to the final numbers. KP owes Andy the board PowerPoint and a registrations report today, and Paul the overdue benefit numbers."
    },
    {
     "name": "Showcase spending",
@@ -421,7 +424,7 @@
    },
    {
     "name": "Community programs",
-    "text": "The Dec 15 prep sheet now says fill in by Monday Dec 14, and a second copy is in Drive. KP picks one, sends it to the group and fills in his own tables."
+    "text": "The Dec 15 prep sheet is due Monday Dec 14; the coach roster is started and the other tables are blank. KP sends it to the group and fills in his own tables."
    },
    {
     "name": "Winter space and permits",
