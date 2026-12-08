@@ -2783,7 +2783,7 @@
    "staff"
   ],
   "createdAt": "2026-12-01T20:51:57Z",
-  "doneAt": null,
+  "doneAt": "2026-12-08T03:36:05.440Z",
   "due": "2026-12-11",
   "id": "onboarding-new-hire-procedures",
   "later": false,
@@ -2796,10 +2796,10 @@
   "raised": "2026-12-01",
   "source": "Recurring Finance meeting — Dec 1 (Gemini)",
   "sourceUrl": "https://docs.google.com/document/d/1KTTulmmGitRFXOdVv0IungKhjSnHUYOO_fmSWTimm7o/edit?usp=drivesdk&ouid=114282482648379906347",
-  "status": "todo",
+  "status": "done",
   "title": "Review the procedures for onboarding and managing new hires",
   "triage": null,
-  "updatedAt": "2026-12-06T17:41:58.900Z",
+  "updatedAt": "2026-12-08T03:36:05.440Z",
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
