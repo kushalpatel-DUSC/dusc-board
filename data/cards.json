@@ -67,6 +67,32 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "academy-dleague-registrations-tie-andy": {
+  "cats": [
+   "finance",
+   "academy"
+  ],
+  "createdAt": "2026-12-08T13:05:20Z",
+  "doneAt": null,
+  "due": "2026-12-08",
+  "id": "academy-dleague-registrations-tie-andy",
+  "note": "Andy's report is as of Nov 12 and Paul's numbers came from the PlayMetrics dashboard dated 11/13; Nirmala has since sent registrant data as of Dec 1. Board meets tonight.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Reporting to Andy, Paul and the Board",
+  "raised": "2026-12-08",
+  "source": "Email: Draft Finance pres for Tues night Board",
+  "sourceKind": "email",
+  "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1883847219491132996",
+  "status": "todo",
+  "title": "Send Andy an updated Academy/D-League registrations-against-budget report that ties to the numbers in Paul's Board finance presentation",
+  "updatedAt": "2026-12-08T13:05:20Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "academy-roster-gaps-jason-alex": {
   "area": "Programs",
   "cats": [
