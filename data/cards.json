@@ -1612,7 +1612,7 @@
    "staff"
   ],
   "createdAt": "2026-12-05T13:05:28Z",
-  "doneAt": null,
+  "doneAt": "2026-12-08T03:35:59.773Z",
   "due": "2026-12-07",
   "id": "finance-support-agenda-dec7",
   "note": "Andy forwarded the finance team's Dec 3 request for additional support and an update on filling the open finance position, and asked for it to go on Monday morning's agenda.",
@@ -1625,10 +1625,10 @@
   "source": "Email: Follow-Up on Replacement - Support and Workload",
   "sourceKind": "email",
   "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1883579811994204144",
-  "status": "todo",
+  "status": "done",
   "title": "Add finance department support and the unfilled finance position to the agenda for Monday's 10am Finance Andy + Paul meeting",
-  "updatedAt": "2026-12-05T13:05:28Z",
-  "userEdited": false,
+  "updatedAt": "2026-12-08T03:35:59.773Z",
+  "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
  },
