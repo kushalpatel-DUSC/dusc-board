@@ -122,15 +122,15 @@
  },
  "inbox": {
   "added": 0,
-  "cardsAdded": 0,
+  "cardsAdded": 1,
   "categorised": 0,
   "cleared": 0,
   "connectChecked": 0,
   "connected": 0,
   "flagged": 0,
-  "lastRun": "2026-12-08T21:05:28Z",
+  "lastRun": "2026-12-08T23:05:48Z",
   "lastRunStatus": "ok",
-  "meetingsChanged": 0,
+  "meetingsChanged": 1,
   "meetingsProcessed": 0,
   "scanned": 7
  },

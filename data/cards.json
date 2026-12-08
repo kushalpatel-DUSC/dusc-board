@@ -3662,6 +3662,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "st-lukes-rental-agreement-review": {
+  "cats": [
+   "fields"
+  ],
+  "createdAt": "2026-12-08T23:05:48Z",
+  "doneAt": null,
+  "due": null,
+  "id": "st-lukes-rental-agreement-review",
+  "note": "Michael sent the draft agreement for the spring roof field (Apr 1 to Jun 11) to Malorie and KP; he will set the fee and payment schedule once the dates are confirmed.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Fields and space",
+  "raised": "2026-12-08",
+  "source": "Email: DUSC: Winter Space 2027 (St. Luke's)",
+  "sourceKind": "email",
+  "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1879132465925691264",
+  "status": "todo",
+  "title": "Review the St. Luke's roof field rental agreement draft with Mal and send Michael Prater what he needs: the highlighted details, the rental dates, lump sum or installments, and the COI",
+  "updatedAt": "2026-12-08T23:05:48Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "staff-handbook-2027": {
   "area": "People",
   "cats": [
