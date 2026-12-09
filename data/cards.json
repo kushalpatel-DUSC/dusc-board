@@ -457,7 +457,7 @@
    "board"
   ],
   "createdAt": "2026-12-06T19:05:23Z",
-  "doneAt": null,
+  "doneAt": "2026-12-09T05:14:04.544Z",
   "due": "2026-12-07",
   "id": "board-finance-pres-benefit-audit-paul",
   "note": "Paul needs final benefit revenue and expenses, an updated audit draft, and why the audit P&L shows $25K more revenue and expenses than Nirmala's numbers; Nirmala is preparing the items for Monday's meeting.",
@@ -470,10 +470,10 @@
   "source": "Email: Draft Finance pres for Tues night Board",
   "sourceKind": "email",
   "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1883847219491132996",
-  "status": "todo",
+  "status": "done",
   "title": "Get back to Paul by end of Monday with the final Annual Benefit numbers and an explanation of the expense swings in the updated audit draft, for Tuesday's Board finance presentation",
-  "updatedAt": "2026-12-06T19:05:23Z",
-  "userEdited": false,
+  "updatedAt": "2026-12-09T05:14:04.544Z",
+  "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
  },
