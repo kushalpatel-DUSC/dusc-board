@@ -73,7 +73,7 @@
    "academy"
   ],
   "createdAt": "2026-12-08T13:05:20Z",
-  "doneAt": null,
+  "doneAt": "2026-12-09T05:14:08.218Z",
   "due": "2026-12-08",
   "id": "academy-dleague-registrations-tie-andy",
   "note": "Andy's report is as of Nov 12 and Paul's numbers came from the PlayMetrics dashboard dated 11/13; Nirmala has since sent registrant data as of Dec 1. Board meets tonight.",
@@ -86,10 +86,10 @@
   "source": "Email: Draft Finance pres for Tues night Board",
   "sourceKind": "email",
   "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1883847219491132996",
-  "status": "todo",
+  "status": "done",
   "title": "Send Andy an updated Academy/D-League registrations-against-budget report that ties to the numbers in Paul's Board finance presentation",
-  "updatedAt": "2026-12-08T13:05:20Z",
-  "userEdited": false,
+  "updatedAt": "2026-12-09T05:14:08.218Z",
+  "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
  },
