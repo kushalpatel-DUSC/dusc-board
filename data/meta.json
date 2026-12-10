@@ -87,11 +87,11 @@
   "connectChecked": 0,
   "connected": 0,
   "flagged": 0,
-  "lastRun": "2026-12-10T12:31:10Z",
+  "lastRun": "2026-12-10T16:31:22Z",
   "lastRunStatus": "ok",
   "meetingsChanged": 0,
   "meetingsProcessed": 0,
-  "scanned": 35
+  "scanned": 32
  },
  "prework": {
   "createdAt": "2026-11-25T03:20:14Z",
