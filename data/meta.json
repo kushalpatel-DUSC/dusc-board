@@ -60,7 +60,7 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-10T03:36:22Z",
+  "at": "2026-12-10T10:52:33Z",
   "date": "2026-12-10",
   "items": [
    {
@@ -180,11 +180,11 @@
   "updatedAt": "2026-11-25T02:00:00Z"
  },
  "sync": {
-  "actionsAdded": 2,
+  "actionsAdded": 0,
   "brief": [
    {
-    "label": "Thu 12/10",
-    "text": "Clear the winter facility calculations, overdue since Nov 27, on Thursday while the calendar is empty."
+    "label": "Today",
+    "text": "Clear the winter facility calculations, overdue since Nov 27, while Thursday's calendar is empty."
    },
    {
     "label": "Fri 12/11",
@@ -203,7 +203,7 @@
     "text": "Send Andy the explanation of the GA Winter Showcase overrun and the latest MLS Next Fest estimates; he asked on Dec 1."
    }
   ],
-  "cardsAdded": 1,
+  "cardsAdded": 0,
   "cardsCompleted": 0,
   "deadlines": [
    {
@@ -342,10 +342,10 @@
     "who": "Ops, Leanne"
    }
   ],
-  "headline": "Friday is the pinch point: the streamlining plan is due before the 2:00 call with Andy and Paul, and your prep sheet tables are due too. Thursday has no meetings to get both done.",
-  "lastRun": "2026-12-10T03:36:22Z",
-  "lastRunStatus": "ok — 2 docs changed (Ops Meeting notes, Dec 15 prep sheet). 1 card from the club calendar (new Parks permit window, opens Dec 30); 2 to-dos for others. The Dec 9 Ops recap was already in the notes doc, so nothing was written to it. No day-before agendas due this run; Friday's two are due Thursday. Still no Gemini notes from the Dec 8 Rec call, Ops call with Dmitri, finance hour or board meeting, the Dec 7 Kyle 1:1 or the Dec 4 Andy+Paul call. New on the calendar: Finance - Additional Workflow (Thu Dec 17) and the Dec 23 Ops Weekly Call. Club calendar sheet unchanged. Day plan written for Thu Dec 10. The last sync before this one that saved to the board was Dec 8, 3:46 PM.",
-  "meetingsRefreshed": 18,
+  "headline": "Friday is the pinch point: the streamlining plan is due before the 2:00 call with Andy and Paul, and your prep sheet tables are due too. Today has no meetings to get both done.",
+  "lastRun": "2026-12-10T10:52:33Z",
+  "lastRunStatus": "ok — no docs changed since the Dec 9 10:24 PM run, so no new cards or to-dos. Day-before agendas made for Friday's two meetings: Weekly Finance Call Andy+Paul (7 lines added to the notes doc) and adidas x DUSC Monthly (new agenda doc, 3 lines, 1 held back); both email drafts are waiting, not sent. Still no Gemini notes from the Dec 8 Rec call, Ops Call, finance hour or board meeting, the Dec 7 Kyle 1:1 or the Dec 4 Andy+Paul call, so no recaps were due. The Dec 15 10:00 Rec call is cancelled; the 1:00 in-person meeting stands. Club calendar sheet unchanged. Day plan written for Thu Dec 10.",
+  "meetingsRefreshed": 17,
   "notesScanned": 59,
   "themes": [
    {
