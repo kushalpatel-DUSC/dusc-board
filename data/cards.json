@@ -1353,7 +1353,7 @@
   "area": "Programs",
   "cats": [],
   "createdAt": "2026-11-04T23:45:00Z",
-  "doneAt": null,
+  "doneAt": "2026-12-10T03:26:22.304Z",
   "due": null,
   "id": "criollo-bros-meeting",
   "later": true,
@@ -1365,10 +1365,12 @@
   "raised": "2026-11-04",
   "source": "DUSC Ops Meeting",
   "sourceUrl": "https://docs.google.com/document/d/1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg/edit",
-  "status": "todo",
+  "status": "done",
   "title": "KP and Mal to set up meeting with the Criollo Bros (schools programs)",
-  "updatedAt": "2026-11-27T03:31:55.867Z",
-  "userEdited": true
+  "updatedAt": "2026-12-10T03:26:22.304Z",
+  "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
  },
  "email-gabi-ajami": {
   "area": "Programs",
@@ -2447,7 +2449,7 @@
    "staff"
   ],
   "createdAt": "2026-11-24T19:07:18Z",
-  "doneAt": null,
+  "doneAt": "2026-12-10T03:25:39.539Z",
   "due": null,
   "id": "leo-liam-roles-meeting",
   "note": "Idea: fold media requests into a monthly planning meeting so groups come to them instead of ad hoc asks.",
@@ -2459,10 +2461,10 @@
   "raised": "2026-11-24",
   "source": "Ops Weekly Call — Nov 24 (Gemini)",
   "sourceUrl": "https://docs.google.com/document/d/13IW3tMS0oKvPntPj8vXqA5-p6_dI7hKrfCJv25YLxQE/edit?usp=drivesdk&ouid=114282482648379906347",
-  "status": "todo",
+  "status": "done",
   "title": "Set up a meeting with Leo and Liam to make their roles clear and start a regular media planning meeting",
-  "updatedAt": "2026-11-24T19:07:18Z",
-  "userEdited": false,
+  "updatedAt": "2026-12-10T03:25:39.539Z",
+  "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
  },
@@ -4011,7 +4013,7 @@
    "ops"
   ],
   "createdAt": "2026-12-04T19:06:19Z",
-  "doneAt": null,
+  "doneAt": "2026-12-10T03:25:54.973Z",
   "due": null,
   "id": "winter-schedule-release-comms-mal",
   "note": "Mal wanted the schedule live today; the Fields Committee asked whether families are being told March may look different.",
@@ -4024,10 +4026,10 @@
   "source": "Email: Field Committee",
   "sourceKind": "email",
   "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-a:r7275807259367262144",
-  "status": "todo",
+  "status": "done",
   "title": "Tell Mal whether to hold the winter schedule release and how to communicate that it covers January and February only",
-  "updatedAt": "2026-12-04T19:06:19Z",
-  "userEdited": false,
+  "updatedAt": "2026-12-10T03:25:54.973Z",
+  "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
  }
