@@ -2521,7 +2521,7 @@
    "academy"
   ],
   "createdAt": "2026-12-01T17:06:26Z",
-  "doneAt": null,
+  "doneAt": "2026-12-10T03:25:33.737Z",
   "due": null,
   "id": "media-day-photos-share-kyle",
   "note": "Kyle does not have the photos and will reply to the board member asking when they are released; the GA showcase is Thursday.",
@@ -2534,10 +2534,10 @@
   "source": "Email: media day for older GA girls?",
   "sourceKind": "email",
   "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1881661823871913734",
-  "status": "todo",
+  "status": "done",
   "title": "Share the Media Day photos with Kyle",
-  "updatedAt": "2026-12-01T17:06:26Z",
-  "userEdited": false,
+  "updatedAt": "2026-12-10T03:25:33.737Z",
+  "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
  },
