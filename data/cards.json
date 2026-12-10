@@ -47,7 +47,7 @@
    "academy"
   ],
   "createdAt": "2026-11-29T23:05:34Z",
-  "doneAt": null,
+  "doneAt": "2026-12-10T19:20:44.721Z",
   "due": null,
   "id": "academy-dleague-receivables-paul",
   "note": "Paul adds it to the collections through Nov 13 in KP's spreadsheet to forecast the full year; he also needs Leanne's latest GA Winter Showcase estimates.",
@@ -60,10 +60,10 @@
   "source": "Email: Forecast worksheet",
   "sourceKind": "email",
   "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1883233885292295268",
-  "status": "todo",
+  "status": "done",
   "title": "Send Paul the total Academy and D-League receivables, including the remaining January 1 payment, for his forecast worksheet",
-  "updatedAt": "2026-11-29T23:05:34Z",
-  "userEdited": false,
+  "updatedAt": "2026-12-10T19:20:44.721Z",
+  "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
  },
