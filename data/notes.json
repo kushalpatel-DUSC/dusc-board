@@ -1153,20 +1153,20 @@
   "cats": [
    "finance"
   ],
-  "date": "2026-12-07",
+  "date": "2026-12-11",
   "decisions": [],
   "fileId": "14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc",
   "keyPoints": [
-   "Bank of America: short term KP is added to the account; long term the club leaves the bank; Bill.com to be checked.",
-   "Paul is to log in and see whether he can restore access; Andy may have to act as account owner.",
-   "KP is working out the workflow for Noemi and Nirmala and a plan to streamline it.",
-   "Healthcare: open enrollment ended with 4 sign-ups and an extension is being sought.",
-   "Staff holiday bonus: the proposal is half now and half at season end, paid Dec 15."
+   "Friday's agenda: Bank of America access, audit, healthcare, showcase overruns, the finance hire's job description, coach replenishment.",
+   "New under 'Add your items': near-term income from Academy, D-League and program receivables and showcase contributions.",
+   "Also new: near-term savings from showcase expense avoidance, other expense commitments and the general expense culture.",
+   "Also new: short-term cash flow forecasting, managing operating cash against reserves.",
+   "Andy was the last to edit the doc, at 11:01 AM on Thu Dec 10."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-07T16:49:57.810Z",
+  "modified": "2026-12-10T16:01:34.581Z",
   "openQuestions": [],
-  "summary": "The shared notes doc for the calls with Andy and Paul. During Monday's call you added notes under each topic, and the recap, decisions and action items from the Gemini notes are now filled in.",
+  "summary": "The shared notes doc for the calls with Andy and Paul. Friday's agenda now has six topics, and three near-term cash items were added under 'Add your items': receivables, savings and cash flow forecasting.",
   "title": "Finance Catch Up - Andy + Paul Weekly (running notes)",
   "url": "https://docs.google.com/document/d/14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc/edit"
  },

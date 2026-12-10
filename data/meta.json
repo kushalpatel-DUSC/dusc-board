@@ -60,24 +60,24 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-10T10:52:33Z",
+  "at": "2026-12-10T16:52:55Z",
   "date": "2026-12-10",
   "items": [
    {
-    "cardId": "c-mwzttgza-qh281",
-    "mins": 60,
-    "start": "09:00",
-    "why": "Overdue since Nov 27; Thursday has no meetings"
-   },
-   {
     "cardId": "reimbursement-policies-system",
     "mins": 90,
-    "start": "10:30",
-    "why": "Was due Dec 5; Ops agreed receipts replace replenishments"
+    "start": "13:00",
+    "why": "Coach replenishment is on Friday's agenda; was due Dec 5"
+   },
+   {
+    "cardId": "c-mwzttgza-qh281",
+    "mins": 60,
+    "start": "15:00",
+    "why": "Overdue since Nov 27; no meetings this afternoon"
    }
   ],
   "later": [],
-  "summary": "Thursday has no meetings: use the morning to clear the two overdue items, the winter facility calculations and the reimbursement policy. Friday brings the Adidas call and the 2:00 with Andy and Paul, when the streamlining plan is due."
+  "summary": "No meetings today: use the afternoon for the reimbursement policy, now on Friday's agenda as coach replenishment, and the winter facility calculations. The streamlining plan is due before Friday's 2:00 call with Andy and Paul."
  },
  "inbox": {
   "added": 0,
@@ -184,11 +184,15 @@
   "brief": [
    {
     "label": "Today",
-    "text": "Clear the winter facility calculations, overdue since Nov 27, while Thursday's calendar is empty."
+    "text": "Check the agenda email draft for Friday's call before it goes out; it still lists the earlier seven lines, not the doc's six topics."
    },
    {
     "label": "Fri 12/11",
     "text": "Send Andy and Paul the finance streamlining plan before Friday's 2:00 call; it is due that day."
+   },
+   {
+    "label": "Fri 12/11",
+    "text": "Bring receivables, showcase contribution and cash flow numbers to Friday's call; those items were added to the notes doc after Andy's edit."
    },
    {
     "label": "Fri 12/11",
@@ -197,10 +201,6 @@
    {
     "label": "This week",
     "text": "Send the invite and agenda for the in-person ops meeting on Tue Dec 15 at about 3:00 PM."
-   },
-   {
-    "label": "Stuck",
-    "text": "Send Andy the explanation of the GA Winter Showcase overrun and the latest MLS Next Fest estimates; he asked on Dec 1."
    }
   ],
   "cardsAdded": 0,
@@ -342,19 +342,19 @@
     "who": "Ops, Leanne"
    }
   ],
-  "headline": "Friday is the pinch point: the streamlining plan is due before the 2:00 call with Andy and Paul, and your prep sheet tables are due too. Today has no meetings to get both done.",
-  "lastRun": "2026-12-10T10:52:33Z",
-  "lastRunStatus": "ok — no docs changed since the Dec 9 10:24 PM run, so no new cards or to-dos. Day-before agendas made for Friday's two meetings: Weekly Finance Call Andy+Paul (7 lines added to the notes doc) and adidas x DUSC Monthly (new agenda doc, 3 lines, 1 held back); both email drafts are waiting, not sent. Still no Gemini notes from the Dec 8 Rec call, Ops Call, finance hour or board meeting, the Dec 7 Kyle 1:1 or the Dec 4 Andy+Paul call, so no recaps were due. The Dec 15 10:00 Rec call is cancelled; the 1:00 in-person meeting stands. Club calendar sheet unchanged. Day plan written for Thu Dec 10.",
+  "headline": "Friday's 2:00 call with Andy and Paul is the pinch point: the streamlining plan is due, and new cash items in the notes doc call for receivables and showcase numbers.",
+  "lastRun": "2026-12-10T16:52:55Z",
+  "lastRunStatus": "ok — 1 doc changed: the Andy + Paul notes doc. Friday's agenda there now has six topics, and three near-term cash items sit under 'Add your items' (Andy was the last to edit it, at 11:01 AM); none is a to-do, so no new cards. The email draft for Friday's call still lists the earlier seven lines: check it before it goes out. No day-before agendas were due (Monday's meetings get theirs on Friday). Still no Gemini notes from the Dec 8 Rec call, Ops Call or finance hour, the Dec 7 Kyle 1:1 or the Dec 4 Andy+Paul call, so no recaps were due. Club calendar sheet unchanged. Day plan rewritten for Thursday afternoon.",
   "meetingsRefreshed": 17,
-  "notesScanned": 59,
+  "notesScanned": 61,
   "themes": [
    {
     "name": "Deficit and forecast",
-    "text": "The board saw the $596,000 forecast deficit on Dec 8; no notes from that meeting are in. KP carries the follow-ups into Friday's call with Andy and Paul."
+    "text": "The board saw the $596,000 forecast deficit on Dec 8; no notes from that meeting are in. Friday's call now adds near-term cash: receivables, savings and a cash flow forecast; KP brings the numbers."
    },
    {
     "name": "Showcase spending",
-    "text": "Ops agreed deposits for showcase players and budgets that include coach and SFA costs. KP still owes Andy the Winter Showcase overrun explanation and builds the spring budget with Leanne."
+    "text": "Ops agreed deposits for showcase players and budgets that include coach and SFA costs. KP still owes Andy the Winter Showcase overrun explanation, now on Friday's agenda, and builds the spring budget with Leanne."
    },
    {
     "name": "Finance capacity",
