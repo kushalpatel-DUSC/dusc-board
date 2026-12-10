@@ -2472,7 +2472,7 @@
    "fields"
   ],
   "createdAt": "2026-11-14T05:05:48Z",
-  "doneAt": null,
+  "doneAt": "2026-12-10T02:44:02.586Z",
   "due": null,
   "id": "manhattan-univ-tom-meeting",
   "mins": null,
@@ -2485,11 +2485,11 @@
   "raised": "2026-11-11",
   "source": "Ops Weekly Call — Nov 11 (Gemini)",
   "sourceUrl": "https://docs.google.com/document/d/1Yjp_F2bd1aySYpm3dHyOSGrfMQICEq2B4TgSV6hj_Kc/edit?usp=drivesdk&ouid=114282482648379906347",
-  "status": "doing",
+  "status": "done",
   "time": null,
   "title": "Meet Tom about Manhattan University field access for spring and propose paying to secure more time",
   "triage": null,
-  "updatedAt": "2026-11-29T02:58:52.427Z",
+  "updatedAt": "2026-12-10T02:44:02.586Z",
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
