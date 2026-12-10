@@ -466,20 +466,20 @@
   "decisions": [],
   "fileId": "1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw",
   "keyPoints": [
-   "Eight topics: Spring 2027, Classes and Rec, camps, coaches, schools, Community to Academy, media, facilities.",
-   "The coach roster now lists 12 Rec and Classes coaches, some with years at DUSC and licence.",
-   "Fill-in deadline on the sheet is Monday Dec 14; your card and the agenda email say Friday Dec 11.",
-   "Pre-filled numbers: fall Rec 343 against a budget of 275, Classes 153 against 140; winter budgets 325 and 140.",
-   "Yours: top three priorities, school facilities and new space options with Malorie, Community-to-Academy ideas with Oumou."
+   "Cristian and Malorie have entered their top three spring priorities; yours and five others are blank.",
+   "Spring Classes schedule is in: six classes at St. Luke's rooftop and Pier 40, April 3 to June 6.",
+   "Classes stay at $475; multi-week, sibling and early-bird camp discounts are recommended, with amounts still blank.",
+   "The coach roster now lists 18 coaches; registrations, facilities, schools and camp pricing are still empty.",
+   "Yours, all still blank: top three priorities, school facilities, new space options and the Community-to-Academy ideas."
   ],
   "kind": "Planning notes",
-  "modified": "2026-12-08T15:42:56Z",
+  "modified": "2026-12-09T18:26:30.320Z",
   "openQuestions": [
    "When should Summer registration open?",
    "How do we improve the Advanced Player Pathway camp?",
    "Who from the Academy needs to agree to the Community-to-Academy ideas?"
   ],
-  "summary": "The fill-in sheet for the Dec 15 community programs meeting, due Monday Dec 14. The coach roster has been started with 12 names; the other tables are still blank.",
+  "summary": "The fill-in sheet for the Dec 15 community programs meeting, due Monday Dec 14. Cristian and Malorie have started on it; your own tables are still blank.",
   "title": "Community Programs Prep Sheet — Dec 15 meeting",
   "url": "https://docs.google.com/document/d/1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw/edit?usp=drivesdk&ouid=114282482648379906347"
  },
@@ -2215,6 +2215,26 @@
     "owner": "TBD",
     "raised": "2026-12-02",
     "text": "Sign the Stephen Gaynor contract: the school is waiting on DUSC"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "jesse-winter-tournament-plans",
+    "note": "From KP's Ops notes for Dec 9: everyone was asked to finalize, and Jesse's plans are still awaited.",
+    "owner": "Jesse",
+    "raised": "2026-12-09",
+    "text": "Jesse to finalize his teams' January–February tournament plans so they can go into PlayMetrics"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "jose-luis-mauricio-winter-tournament-plans",
+    "note": "From KP's Ops notes for Dec 9; KP is texting Mauricio for a status.",
+    "owner": "TBD",
+    "raised": "2026-12-09",
+    "text": "Jose Luis and Mauricio to finalize the boys' January–February tournament plans so they can go into PlayMetrics"
    }
   ],
   "cats": [
@@ -2222,6 +2242,10 @@
   ],
   "date": "2026-12-09",
   "decisions": [
+   "Players attending major showcases pay a deposit, lost if they withdraw without a valid reason.",
+   "Coach replenishments end; coaches submit receipts and are reimbursed on a set timeline.",
+   "Showcase and event budgets must include coach and SFA player expenses.",
+   "Hotel rooms on travel events are two people per room.",
    "Jesse's futsal program goes ahead (TD/DOC → Ops → KP financial check).",
    "Decision process for new programs: TD/DOC → Ops → financial viability (KP).",
    "Max and Jason W make the Media Day college brochures.",
@@ -2230,22 +2254,23 @@
   ],
   "fileId": "1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg",
   "keyPoints": [
-   "Dec 2 call: winter space is being finalized conservatively and the uncommitted extra space released.",
-   "Every team has an indoor slot except two girls teams; U7 and U8 get one indoor session a week.",
-   "About $55,000 remains in the facilities budget through spring, including Queens College.",
-   "KP, Mal, Leanne and Kyle are to join a call with Dmitri on Tuesday at 1pm about spring Parks permits.",
-   "Still under Add your items: camp pricing, and Stephen Gaynor is waiting for DUSC to sign the contract."
+   "Dec 9: girls teams without an indoor slot train outside, with indoor space or Thompson Street in bad weather.",
+   "A second indoor day for U7 and U8 is not there yet, but worth building on.",
+   "January–February tournament plans are still awaited from Jesse, Jose Luis and Mauricio.",
+   "Kyle sends the winter message to parents on Friday Dec 11.",
+   "You added the GA Spring Showcase (April 1–4), showcase deposits and a reimbursement timeline for coaches."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-08T10:49:30Z",
+  "modified": "2026-12-09T20:47:58.664Z",
   "openQuestions": [
    "What do Thompson Street and Charlton cost this winter?",
    "How much has the GA Winter Showcase cost against the $54,000 taken in?",
    "How many kids make the DUSC Classic viable?",
    "What is the plan for NEST?",
-   "How does DUSC go about getting new Parks permits, such as the new Lower Riverside Park field?"
+   "How does DUSC go about getting new Parks permits, such as the new Lower Riverside Park field?",
+   "How can DUSC make the most of outdoor space over time?"
   ],
-  "summary": "The ops hub: action table, winter space tracker and meeting log. The Dec 2 section now holds the call's notes, decisions, action items and recap; the January–February indoor schedule is due out Friday.",
+  "summary": "The ops hub: action table, winter space tracker and meeting log. The Dec 9 section now holds your notes, the decisions, action items and recap; the next meeting is in person on Tue Dec 15.",
   "title": "DUSC Ops Meeting (running notes)",
   "url": "https://docs.google.com/document/d/1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg/edit"
  },

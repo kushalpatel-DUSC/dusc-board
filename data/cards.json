@@ -989,6 +989,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window": {
+  "cats": [
+   "fields"
+  ],
+  "createdAt": "2026-12-10T03:36:22Z",
+  "doneAt": null,
+  "due": "2027-01-30",
+  "id": "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window",
+  "note": "The new-field request window opens Dec 30. Raised so far: the West 50s field under the highway and the new Lower Riverside Park field.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Fields and space",
+  "raised": "2026-12-09",
+  "source": "Club calendar",
+  "sourceUrl": "https://docs.google.com/spreadsheets/d/1gw2G8kcw1Umd4Cm1jRoVbY8yHm4k5sKgXb5iw8xGHzA/edit",
+  "status": "todo",
+  "title": "Get the NYC Parks new permit applications for spring/summer 2027 fields submitted between Dec 30 and Jan 30",
+  "triage": "new",
+  "updatedAt": "2026-12-10T03:36:22Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "cal-general-nyc-parks-spring-summer-2027-permit-renewal-window": {
   "area": "Facilities",
   "cats": [
