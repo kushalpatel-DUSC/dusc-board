@@ -364,6 +364,8 @@
   "doneAt": null,
   "due": null,
   "id": "bill-pay-software-demo",
+  "later": true,
+  "laterAt": "2026-12-09T05:21:51.739Z",
   "note": "Gemini heard the name as Evenbuild; your own notes say Bill.com. Andy wants to know it can move with the club if the bank changes.",
   "owner": "KP",
   "pinned": false,
@@ -379,9 +381,7 @@
   "updatedAt": "2026-12-09T05:21:51.739Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "later": true,
-  "laterAt": "2026-12-09T05:21:51.739Z"
+  "waitingSince": null
  },
  "billcom-review-january": {
   "area": "Systems",
@@ -537,6 +537,7 @@
    "finance"
   ],
   "createdAt": "2026-12-07T16:51:01Z",
+  "dismissedAt": "2026-12-09T05:21:57.473Z",
   "doneAt": null,
   "due": "2026-12-08",
   "id": "board-powerpoint-andy-dec8",
@@ -555,8 +556,7 @@
   "updatedAt": "2026-12-09T05:21:57.473Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "dismissedAt": "2026-12-09T05:21:57.473Z"
+  "waitingSince": null
  },
  "board-presentation": {
   "area": "Board",
@@ -941,6 +941,7 @@
    "camps"
   ],
   "createdAt": "2026-12-07T10:52:45Z",
+  "dismissedAt": "2026-12-09T05:22:42.407Z",
   "doneAt": null,
   "due": "2026-12-21",
   "id": "cal-camps-holiday-winter-break-camp",
@@ -959,8 +960,7 @@
   "updatedAt": "2026-12-09T05:22:42.407Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "dismissedAt": "2026-12-09T05:22:42.407Z"
+  "waitingSince": null
  },
  "cal-camps-one-day-thanksgiving-friday-camp-optional": {
   "area": "Programs",
@@ -1256,6 +1256,7 @@
   "doneAt": null,
   "due": "2026-12-11",
   "id": "community-prep-sheet-fill-in-dec11",
+  "later": false,
   "note": "The sheet names Kushal for the NEST outline, and Kushal with Malorie for St. Luke's and the P.S. 234 school facilities table.",
   "owner": "KP",
   "pinned": false,
@@ -1271,8 +1272,7 @@
   "updatedAt": "2026-12-09T05:22:48.584Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "later": false
+  "waitingSince": null
  },
  "confirm-registrant-counts": {
   "area": "Finance",
@@ -1517,6 +1517,7 @@
    "staff"
   ],
   "createdAt": "2026-12-07T20:58:00Z",
+  "dismissedAt": "2026-12-09T05:21:35.023Z",
   "doneAt": null,
   "due": null,
   "id": "finance-role-cover-meeting-noemi-nirmala",
@@ -1535,8 +1536,7 @@
   "updatedAt": "2026-12-09T05:21:35.023Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "dismissedAt": "2026-12-09T05:21:35.023Z"
+  "waitingSince": null
  },
  "finance-role-requirements": {
   "area": "People",
@@ -1597,6 +1597,7 @@
   "doneAt": null,
   "due": "2026-12-11",
   "id": "finance-streamlining-plan",
+  "later": false,
   "note": "Follows the workflow mapping with Noemi.",
   "owner": "KP",
   "pinned": false,
@@ -1612,8 +1613,7 @@
   "updatedAt": "2026-12-09T05:22:05.004Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "later": false
+  "waitingSince": null
  },
  "finance-summaries-nov6": {
   "area": "Finance",
@@ -1674,6 +1674,7 @@
   "doneAt": null,
   "due": "2026-12-11",
   "id": "finance-team-meeting-noemi-kristen",
+  "later": false,
   "note": "From your notes under 'Finance Team Meeting' and Monday's Finance Weekly.",
   "owner": "KP",
   "pinned": false,
@@ -1689,8 +1690,7 @@
   "updatedAt": "2026-12-09T05:21:41.045Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "later": false
+  "waitingSince": null
  },
  "finance-workflows-review": {
   "area": "Finance",
@@ -2023,6 +2023,7 @@
   "doneAt": "2026-12-10T02:44:11.654Z",
   "due": "2026-12-09",
   "id": "health-plan-nonenrolled-outreach",
+  "later": false,
   "note": "The group agreed to seek an extension to open enrollment.",
   "owner": "KP",
   "pinned": false,
@@ -2038,8 +2039,7 @@
   "updatedAt": "2026-12-10T02:44:11.654Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "later": false
+  "waitingSince": null
  },
  "hrpt-coi-renewal": {
   "area": "Finance",
@@ -2100,7 +2100,7 @@
    "academy"
   ],
   "createdAt": "2026-12-02T23:07:58Z",
-  "doneAt": null,
+  "doneAt": "2026-12-10T03:07:04Z",
   "due": null,
   "id": "indoor-slots-u7-u8-leanne",
   "note": "Check her indoor schedule sheet covers every team; ideas were girls at LREI Thompson on Saturdays and boys in the Immaculate Conception ballroom on a weekday.",
@@ -2112,9 +2112,9 @@
   "raised": "2026-12-02",
   "source": "Ops Weekly Call — Dec 2 (Gemini)",
   "sourceUrl": "https://docs.google.com/document/d/1J-AwvlCESB9Ch8EGZZEEvj3VUkq0e5q2MeafvIdfhEE/edit?usp=drivesdk&ouid=114282482648379906347",
-  "status": "todo",
+  "status": "done",
   "title": "Follow up with Leanne on the two girls teams with no indoor slot and on a second indoor day for U7 and U8",
-  "updatedAt": "2026-12-02T23:07:58Z",
+  "updatedAt": "2026-12-10T03:07:04Z",
   "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
@@ -2372,6 +2372,7 @@
   "doneAt": "2026-12-10T02:44:35.338Z",
   "due": "2026-12-11",
   "id": "league-tournament-transactions-scrub",
+  "later": false,
   "note": "Andy asked for this before the audit is finalized.",
   "owner": "KP",
   "pinned": false,
@@ -2387,8 +2388,7 @@
   "updatedAt": "2026-12-10T02:44:35.338Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "later": false
+  "waitingSince": null
  },
  "leanne-september-receipts": {
   "area": "Finance",
@@ -2797,6 +2797,8 @@
   "doneAt": null,
   "due": "2026-12-11",
   "id": "noemi-workflow-mapping",
+  "later": false,
+  "mins": null,
   "note": "From the Dec 7 call with Andy and Paul.",
   "owner": "KP",
   "pinned": false,
@@ -2807,15 +2809,13 @@
   "source": "Finance Andy + Paul — Dec 7 (Gemini notes)",
   "sourceUrl": "https://docs.google.com/document/d/15O0DvXULly457Jl7TATDRd6eSwK9WtbULYTJ8Q7KbB4/edit?usp=drivesdk&ouid=114282482648379906347",
   "status": "doing",
+  "time": null,
   "title": "Meet Noemi to map her current workflows and manual tasks and find what can be automated",
   "triage": null,
   "updatedAt": "2026-12-10T02:44:28.702Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "later": false,
-  "time": null,
-  "mins": null
+  "waitingSince": null
  },
  "onboarding-new-hire-procedures": {
   "cats": [
@@ -2868,6 +2868,30 @@
   "title": "With Nirmala and Kristen, tell the full-time staff that medical open enrollment has started, where to find the plan information and how to sign up",
   "updatedAt": "2026-12-02T03:47:03.342Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "ops-meeting-dec15-agenda-invite": {
+  "cats": [
+   "ops"
+  ],
+  "createdAt": "2026-12-10T03:07:04Z",
+  "doneAt": null,
+  "due": "2026-12-15",
+  "id": "ops-meeting-dec15-agenda-invite",
+  "note": "Replaces the Wed Dec 16 call; 3:15–3:30 was floated and Leanne can come in for 3:00. The agenda is where Mal and Leanne list the processes to fix, change or automate. Leanne is booking the small room next to the boardroom.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": null,
+  "raised": "2026-12-09",
+  "source": "Ops Weekly Call — Dec 9 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1rPE4AtrACpeqVg6BPbqQ6GywHXKMhL2-5AfFB0tWMec/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Prepare the agenda and send the invite for the in-person ops meeting on Tue Dec 15 at about 3:00 PM",
+  "updatedAt": "2026-12-10T03:07:04Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
@@ -3651,6 +3675,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "spring-showcase-budget-leanne": {
+  "cats": [
+   "finance",
+   "academy"
+  ],
+  "createdAt": "2026-12-10T03:07:04Z",
+  "doneAt": null,
+  "due": null,
+  "id": "spring-showcase-budget-leanne",
+  "note": "The showcase is April 1–4 in North Carolina for the 15s and 17s. Leanne will send her numbers and quotes to go over together; coach travel was never its own budget line before.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Budget gap and costs",
+  "raised": "2026-12-09",
+  "source": "Ops Weekly Call — Dec 9 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1rPE4AtrACpeqVg6BPbqQ6GywHXKMhL2-5AfFB0tWMec/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Build the GA Spring Showcase budget with Leanne, including coach and SFA player expenses",
+  "updatedAt": "2026-12-10T03:07:04Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "st-lukes-look": {
   "area": "Facilities",
   "cats": [
@@ -3792,6 +3841,31 @@
   "title": "Build the supply-vs-demand dashboard: aggregate field-unit hours and expense across all locations, split December vs Jan–Mar and weekday vs weekend, with locked-in % and cost per unit",
   "updatedAt": "2026-11-18T04:45:02.032Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "text-mauricio-tournament-plans": {
+  "cats": [
+   "academy",
+   "ops"
+  ],
+  "createdAt": "2026-12-10T03:07:04Z",
+  "doneAt": null,
+  "due": null,
+  "id": "text-mauricio-tournament-plans",
+  "note": "Leanne is still waiting on Jose Luis and Mauricio (both in Arizona) for the boys' winter tournament plans before they go into PlayMetrics; Jesse is circulating his with Zone 1.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Winter season setup",
+  "raised": "2026-12-09",
+  "source": "Ops Weekly Call — Dec 9 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1rPE4AtrACpeqVg6BPbqQ6GywHXKMhL2-5AfFB0tWMec/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Text Mauricio to find out where his winter tournament planning stands",
+  "updatedAt": "2026-12-10T03:07:04Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },

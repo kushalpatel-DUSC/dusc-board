@@ -1793,12 +1793,12 @@
   "agenda": [
    {
     "addedAt": "2026-12-08T10:51:26Z",
-    "done": false,
+    "done": true,
     "text": "Two girls teams with no indoor slot: where they go"
    },
    {
     "addedAt": "2026-12-08T10:51:26Z",
-    "done": false,
+    "done": true,
     "text": "U7 and U8: a second indoor day"
    },
    {
@@ -1808,7 +1808,7 @@
    },
    {
     "addedAt": "2026-12-08T10:51:26Z",
-    "done": false,
+    "done": true,
     "text": "Winter message to parents: who sends it, and when"
    },
    {
@@ -1920,9 +1920,9 @@
   "recurringEventId": "606at15gvqj7ouob03ih8mg854_R20261111T183000",
   "seriesKey": "ops-weekly",
   "start": "2026-12-09T13:30:00-05:00",
-  "status": "upcoming",
+  "status": "past",
   "title": "Ops Weekly Call",
-  "updatedAt": "2026-12-08T20:50:00Z",
+  "updatedAt": "2026-12-10T03:07:04Z",
   "userEdited": false
  },
  "606at15gvqj7ouob03ih8mg854_20261216T183000Z": {

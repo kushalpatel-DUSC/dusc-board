@@ -2650,8 +2650,8 @@
  "ops-weekly-call-2026-12-02": {
   "actions": [
    {
-    "done": false,
-    "doneAt": null,
+    "done": true,
+    "doneAt": "2026-12-10T03:07:04Z",
     "due": null,
     "id": "mal-add-kp-team-parent-chat",
     "note": null,
@@ -2708,6 +2708,110 @@
   "summary": "A 25-minute call between KP and Mal (Leanne was away). Winter indoor space is being finalized conservatively, with the uncommitted extra space released; two girls teams still have no indoor slot and U7/U8 get one indoor session a week. KP joins Mal's Tuesday 1:00 PM ops call with Dmitri to stay on top of spring permits.",
   "title": "Ops Weekly Call — Dec 2 (Gemini notes)",
   "url": "https://docs.google.com/document/d/1J-AwvlCESB9Ch8EGZZEEvj3VUkq0e5q2MeafvIdfhEE/edit?usp=drivesdk&ouid=114282482648379906347"
+ },
+ "ops-weekly-call-2026-12-09": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": "2026-12-15",
+    "id": "leanne-book-room-dec15",
+    "note": null,
+    "owner": "Leanne",
+    "raised": "2026-12-09",
+    "text": "Leanne to book a small meeting room next to the boardroom for the Dec 15 ops meeting"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": "2026-12-11",
+    "id": "kyle-winter-message-parents-dec11",
+    "note": "From KP's Ops notes for Dec 9.",
+    "owner": "Kyle",
+    "raised": "2026-12-09",
+    "text": "Kyle to send the winter message to parents on Friday Dec 11"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "showcase-deposit-requirement",
+    "note": "Leanne and Kyle both favour it: the deposit is lost when a player withdraws without a valid reason.",
+    "owner": "TBD",
+    "raised": "2026-12-09",
+    "text": "Set up the deposit requirement for players going to the GA spring flex and summer showcase, with a matching rule for SFA players"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": "2026-12-15",
+    "id": "process-fix-list-dec15",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-12-09",
+    "text": "Mal and Leanne to add the processes that need fixing, changing or automating to the agenda before the Dec 15 meeting"
+   }
+  ],
+  "cats": [
+   "finance"
+  ],
+  "date": "2026-12-09",
+  "decisions": [
+   "Players going to the major showcases pay a deposit and lose it if they withdraw without a valid reason.",
+   "Coach replenishments end; coaches submit receipts and are reimbursed on a set timeline.",
+   "Showcase and event budgets must include coach and SFA player expenses.",
+   "Hotel rooms on travel events are two people to a room.",
+   "The girls teams without an indoor slot train outside this winter; no second indoor day for U7 and U8 this season.",
+   "Next ops meeting is in person on Tue Dec 15, about 3:00–3:30 PM, instead of Wed Dec 16."
+  ],
+  "fileId": "1rPE4AtrACpeqVg6BPbqQ6GywHXKMhL2-5AfFB0tWMec",
+  "keyPoints": [
+   "The recent trip went well on and off the field, with 52 colleges at one boys game. The GA Spring Showcase is April 1–4 in North Carolina for the 15s and 17s, and GA is looking at smaller, shorter events with no rest days for 2027–28.",
+   "55 teams have at least one indoor slot a week. The girls teams without one are fine training outside, with Pier 40 indoor or Thompson Street in bad weather; a second indoor day for U7 and U8 is a goal for next winter, not this one.",
+   "Winter tournaments: Alex Keaney approved entering the season-plan events in PlayMetrics and the girls side is going in. The boys side is waiting on Jesse, Jose Luis and Mauricio; KP wants this collected before Thanksgiving in future.",
+   "KP reported a projected $600,000 deficit: 65 fewer Academy players (about 40 on the girls side, roughly $350,000) plus $200,000 the board planned for raises and retention. Travel, shirts and other major spending now get talked through first.",
+   "Coach replenishments, projected at over $100,000 a year, give way to receipt-based reimbursement, hopefully for spring; Leanne asked for a clear timeline, such as submit by Tuesday and paid the following week.",
+   "Bank of America access problems delayed vendor payments by about two weeks; KP intends to leave the bank and move reimbursements to phone-based submission and approval."
+  ],
+  "kind": "Gemini meeting notes",
+  "modified": "2026-12-09T19:47:08.150Z",
+  "openQuestions": [
+   "When do Jose Luis and Mauricio finalize the boys' winter tournament plans?",
+   "How big is the showcase deposit, and how does the rule work for SFA players?",
+   "Does receipt-based reimbursement start in spring or next year, and what is the payout timeline?",
+   "Where does a second indoor day for U7 and U8 come from next winter, given space and coach schedules?"
+  ],
+  "summary": "A 44-minute call with Mal and Leanne, started at 2:00. Leanne reported a strong showcase trip, the girls teams without an indoor slot will train outside, and the boys' winter tournament plans are still out with three coaches. KP walked through the projected $600,000 deficit, and the group agreed showcase deposits, receipt-based coach reimbursements and showcase budgets that include coach and SFA player costs; the next meeting is in person on Tue Dec 15.",
+  "title": "Ops Weekly Call — Dec 9 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/1rPE4AtrACpeqVg6BPbqQ6GywHXKMhL2-5AfFB0tWMec/edit?usp=drivesdk&ouid=114282482648379906347"
+ },
+ "ops-weekly-call-2026-12-09-pre-call": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "leanne-ai-agent-invite-mal",
+    "note": null,
+    "owner": "Leanne",
+    "raised": "2026-12-09",
+    "text": "Leanne to send Mal the text invite for the AI agent she uses for receipts and forms"
+   }
+  ],
+  "date": "2026-12-09",
+  "decisions": [],
+  "fileId": "1jgYp4QHx92gETuWLKC11hCNlkuz47TDOg0vEwadPM8o",
+  "keyPoints": [
+   "Leanne uses an AI agent, run by text message, that pulls receipts from her inbox, fills in PDF forms and drafts emails.",
+   "Feedback on the health plan paperwork: the form for declining coverage is confusing, and emailing a Social Security number with several people copied is a worry.",
+   "The call was pushed to 2:00, with Mal needing to leave around 2:40."
+  ],
+  "kind": "Gemini meeting notes",
+  "modified": "2026-12-09T18:37:26.304Z",
+  "openQuestions": [],
+  "summary": "A three-minute recording at 1:30 with Mal and Leanne only, before the call moved to 2:00 at KP's request. Leanne described an AI agent she uses by text message for receipts and forms, and there was feedback that the paperwork for declining health coverage is hard to follow.",
+  "title": "Ops Weekly Call — Dec 9, pre-call (Gemini notes)",
+  "url": "https://docs.google.com/document/d/1jgYp4QHx92gETuWLKC11hCNlkuz47TDOg0vEwadPM8o/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "ops-winter-sep30": {
   "actions": [
