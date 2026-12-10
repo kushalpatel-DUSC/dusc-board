@@ -910,6 +910,54 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "c-mxhyfuzw-ix9ut": {
+  "area": null,
+  "cats": [
+   "ops"
+  ],
+  "connect": {
+   "askedAt": "2026-12-10T19:33:19.147Z",
+   "at": "2026-12-10T20:34:49Z",
+   "context": "GA and MLS Next families were told Dec 8: a Wednesday in January, 4–7pm at Socceroof Wall Street, exact date to follow.",
+   "dupOf": null,
+   "links": [
+    {
+     "kind": "email",
+     "ref": "1a2572afb6ab6df0",
+     "title": "Kushal: Media Day postponed to January",
+     "url": "https://mail.google.com/mail/#all/thread-f:1884038118133951984",
+     "why": "Your notice promising families a January date"
+    }
+   ],
+   "listId": "qmxhyfuzv",
+   "state": "done",
+   "suggest": {
+    "due": null,
+    "project": null
+   }
+  },
+  "createdAt": "2026-12-10T19:33:19.147Z",
+  "doneAt": null,
+  "due": "2026-12-11",
+  "id": "c-mxhyfuzw-ix9ut",
+  "mins": null,
+  "note": null,
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "raised": "2026-12-10",
+  "source": "Quick list",
+  "sourceKind": "quick",
+  "sourceUrl": null,
+  "status": "todo",
+  "time": null,
+  "title": "Schedule Media Day for youngers and Media Day pt 2 for Olders",
+  "updatedAt": "2026-12-10T19:33:19.147Z",
+  "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "cafeteria-space-photo-jesse-gustavo": {
   "area": "Facilities",
   "cats": [
@@ -4057,36 +4105,5 @@
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
- },
- "c-mxhyfuzw-ix9ut": {
-  "title": "Schedule Media Day for youngers and Media Day pt 2 for Olders",
-  "owner": "KP",
-  "area": null,
-  "cats": [
-   "ops"
-  ],
-  "status": "todo",
-  "due": "2026-12-11",
-  "time": null,
-  "mins": null,
-  "raised": "2026-12-10",
-  "priority": null,
-  "note": null,
-  "source": "Quick list",
-  "sourceUrl": null,
-  "sourceKind": "quick",
-  "connect": {
-   "state": "pending",
-   "askedAt": "2026-12-10T19:33:19.147Z",
-   "listId": "qmxhyfuzv"
-  },
-  "pinned": false,
-  "pinnedAt": null,
-  "waitingOn": null,
-  "waitingSince": null,
-  "createdAt": "2026-12-10T19:33:19.147Z",
-  "updatedAt": "2026-12-10T19:33:19.147Z",
-  "doneAt": null,
-  "userEdited": true
  }
 }
