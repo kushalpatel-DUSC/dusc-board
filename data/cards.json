@@ -4057,5 +4057,36 @@
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
+ },
+ "c-mxhyfuzw-ix9ut": {
+  "title": "Schedule Media Day for youngers and Media Day pt 2 for Olders",
+  "owner": "KP",
+  "area": null,
+  "cats": [
+   "ops"
+  ],
+  "status": "todo",
+  "due": "2026-12-11",
+  "time": null,
+  "mins": null,
+  "raised": "2026-12-10",
+  "priority": null,
+  "note": null,
+  "source": "Quick list",
+  "sourceUrl": null,
+  "sourceKind": "quick",
+  "connect": {
+   "state": "pending",
+   "askedAt": "2026-12-10T19:33:19.147Z",
+   "listId": "qmxhyfuzv"
+  },
+  "pinned": false,
+  "pinnedAt": null,
+  "waitingOn": null,
+  "waitingSince": null,
+  "createdAt": "2026-12-10T19:33:19.147Z",
+  "updatedAt": "2026-12-10T19:33:19.147Z",
+  "doneAt": null,
+  "userEdited": true
  }
 }
