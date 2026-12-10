@@ -60,24 +60,52 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-10T16:52:55Z",
-  "date": "2026-12-10",
+  "at": "2026-12-10T20:52:57Z",
+  "date": "2026-12-11",
   "items": [
    {
-    "cardId": "reimbursement-policies-system",
+    "cardId": "finance-streamlining-plan",
     "mins": 90,
-    "start": "13:00",
-    "why": "Coach replenishment is on Friday's agenda; was due Dec 5"
+    "start": "09:00",
+    "why": "Due today; Andy and Paul expect it at 2:00"
+   },
+   {
+    "cardId": "community-prep-sheet-fill-in-dec11",
+    "mins": 60,
+    "start": "10:45",
+    "why": "Due today; the group's deadline is Monday"
+   },
+   {
+    "cardId": "c-mxhyfuzw-ix9ut",
+    "mins": 30,
+    "start": "12:30",
+    "why": "Due today; right after the noon Adidas call"
+   },
+   {
+    "cardId": "finance-team-meeting-noemi-kristen",
+    "mins": 15,
+    "start": "15:15",
+    "why": "Due today; a quick invite after the finance call"
+   }
+  ],
+  "later": [
+   {
+    "cardId": "reimbursement-policies-system",
+    "date": "2026-12-14",
+    "why": "Before Monday's 1:1 with Kyle on coach receipts"
    },
    {
     "cardId": "c-mwzttgza-qh281",
-    "mins": 60,
-    "start": "15:00",
-    "why": "Overdue since Nov 27; no meetings this afternoon"
+    "date": "2026-12-16",
+    "why": "Wednesday's Ops call moved to Tuesday, leaving room"
+   },
+   {
+    "cardId": "noemi-workflow-mapping",
+    "date": "2026-12-17",
+    "why": "Workflow session with Noemi and Nirmala is Thursday 1:30"
    }
   ],
-  "later": [],
-  "summary": "No meetings today: use the afternoon for the reimbursement policy, now on Friday's agenda as coach replenishment, and the winter facility calculations. The streamlining plan is due before Friday's 2:00 call with Andy and Paul."
+  "summary": "Friday turns on the 2:00 call with Andy and Paul: finish and send the streamlining plan in the morning. The prep sheet tables and the Media Day dates are also due and fit around the noon Adidas call."
  },
  "inbox": {
   "added": 0,
@@ -184,7 +212,7 @@
   "brief": [
    {
     "label": "Today",
-    "text": "Check the agenda email draft for Friday's call before it goes out; it still lists the earlier seven lines, not the doc's six topics."
+    "text": "Check the two agenda email drafts for Friday's calls before they go out; the Andy and Paul one lists the earlier seven lines."
    },
    {
     "label": "Fri 12/11",
@@ -192,11 +220,11 @@
    },
    {
     "label": "Fri 12/11",
-    "text": "Bring receivables, showcase contribution and cash flow numbers to Friday's call; those items were added to the notes doc after Andy's edit."
+    "text": "Fill in your tables on the Community Programs prep sheet; they are still blank and the group's deadline is Monday."
    },
    {
     "label": "Fri 12/11",
-    "text": "Fill in your tables on the Community Programs prep sheet; they are still blank and the group's deadline is Monday."
+    "text": "Set the January Media Day dates for the youngers and the olders; families were told a date would follow."
    },
    {
     "label": "This week",
@@ -223,7 +251,7 @@
    },
    {
     "date": "2026-12-11",
-    "label": "Your cards due: finance streamlining plan to Andy and Paul, Noemi workflow mapping, finance team meeting, prep sheet tables",
+    "label": "Your cards due: finance streamlining plan to Andy and Paul, Noemi workflow mapping, finance team meeting, prep sheet tables, Media Day dates",
     "who": "KP"
    },
    {
@@ -342,19 +370,19 @@
     "who": "Ops, Leanne"
    }
   ],
-  "headline": "Friday's 2:00 call with Andy and Paul is the pinch point: the streamlining plan is due, and new cash items in the notes doc call for receivables and showcase numbers.",
-  "lastRun": "2026-12-10T16:52:55Z",
-  "lastRunStatus": "ok — 1 doc changed: the Andy + Paul notes doc. Friday's agenda there now has six topics, and three near-term cash items sit under 'Add your items' (Andy was the last to edit it, at 11:01 AM); none is a to-do, so no new cards. The email draft for Friday's call still lists the earlier seven lines: check it before it goes out. No day-before agendas were due (Monday's meetings get theirs on Friday). Still no Gemini notes from the Dec 8 Rec call, Ops Call or finance hour, the Dec 7 Kyle 1:1 or the Dec 4 Andy+Paul call, so no recaps were due. Club calendar sheet unchanged. Day plan rewritten for Thursday afternoon.",
+  "headline": "Friday's 2:00 call with Andy and Paul is the pinch point: the streamlining plan is still due, while the receivables, showcase overrun and forecast numbers are now ticked done.",
+  "lastRun": "2026-12-10T20:52:57Z",
+  "lastRunStatus": "ok — 1 doc changed: the Community Programs prep sheet (the spring classes table now has eight classes, the roster 20 coaches, and two camp discount amounts are in; your own tables are still blank). No new to-dos in it, so no new cards. You ticked three cards for Andy and Paul done this afternoon (receivables, forecast numbers, Winter Showcase overrun) and added a Media Day card; prep and draft agendas now reflect that. No day-before agendas were due (Monday's meetings get theirs on Friday). Still no Gemini notes from the Dec 8 Rec call, Ops Call or finance hour, the Dec 7 Kyle 1:1 or the Dec 4 Andy+Paul call, so no recaps were due. Club calendar sheet unchanged. Day plan written for Friday Dec 11.",
   "meetingsRefreshed": 17,
-  "notesScanned": 61,
+  "notesScanned": 60,
   "themes": [
    {
     "name": "Deficit and forecast",
-    "text": "The board saw the $596,000 forecast deficit on Dec 8; no notes from that meeting are in. Friday's call now adds near-term cash: receivables, savings and a cash flow forecast; KP brings the numbers."
+    "text": "The board saw the $596,000 forecast deficit on Dec 8; no notes from that meeting are in. Friday's call adds near-term cash: receivables, savings and a cash flow forecast; KP's receivables card is ticked done."
    },
    {
     "name": "Showcase spending",
-    "text": "Ops agreed deposits for showcase players and budgets that include coach and SFA costs. KP still owes Andy the Winter Showcase overrun explanation, now on Friday's agenda, and builds the spring budget with Leanne."
+    "text": "Ops agreed deposits for showcase players and budgets that include coach and SFA costs. The Winter Showcase overrun explanation for Andy is ticked done; KP builds the spring budget with Leanne next."
    },
    {
     "name": "Finance capacity",
@@ -362,11 +390,11 @@
    },
    {
     "name": "Community programs",
-    "text": "The Dec 15 prep sheet is due Monday: Cristian and Malorie have started, and KP's tables are blank. The planning meeting is Tuesday at 1:00, in person."
+    "text": "The Dec 15 prep sheet is due Monday: classes, coaches and camp discounts are filling in, and KP's tables are blank. The planning meeting is Tuesday at 1:00, in person."
    },
    {
     "name": "Winter season",
-    "text": "Indoor slots are settled for this winter and Kyle sends the parent message Friday. The boys' tournament plans are still out with Jose Luis and Mauricio; KP is texting Mauricio."
+    "text": "Indoor slots are settled and Kyle sends the parent message Friday. Boys' tournament plans are still out with Jose Luis and Mauricio; KP texts Mauricio and sets the January Media Day dates."
    },
    {
     "name": "Fields and permits",

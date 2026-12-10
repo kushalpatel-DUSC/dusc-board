@@ -41,8 +41,8 @@
   "recurringEventId": null,
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "The board met on Dec 8 with a $596,000 forecast deficit in front of it; no notes from that meeting are in. Friday's agenda in the notes doc now has six topics, and near-term cash items (receivables, savings, a cash flow forecast) were added after Andy's edit on Thursday; the email draft still shows the earlier seven lines. The streamlining plan and the Winter Showcase overrun explanation for Andy are still open.",
-  "updatedAt": "2026-12-10T16:52:55Z",
+  "summary": "The board met on Dec 8 with a $596,000 forecast deficit in front of it; no notes from that meeting are in. Friday's agenda in the notes doc has six topics plus near-term cash items: receivables, savings and a cash flow forecast. You ticked the receivables, forecast and Winter Showcase overrun cards done on Thursday; the streamlining plan is still open, and the email draft shows the earlier seven lines.",
+  "updatedAt": "2026-12-10T20:52:57Z",
   "userEdited": false
  },
  "community-rec": {
@@ -94,8 +94,8 @@
   "recurringEventId": "68tduhijb4iokfbtn99ujkhvku_R20261117T150000",
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "No notes from the Dec 8 call have come in; the last are still from 11/5. The Dec 15 prep sheet is due Monday Dec 14: Cristian and Malorie have started and your own tables are blank. The Dec 15 10:00 call is cancelled, so the group next meets in person that day at 1:00.",
-  "updatedAt": "2026-12-10T16:52:55Z",
+  "summary": "No notes from the Dec 8 call have come in; the last are still from 11/5. The Dec 15 prep sheet is due Monday Dec 14: more classes, coaches and camp discount amounts are in, and your own tables are blank. The Dec 15 10:00 call is cancelled, so the group next meets in person that day at 1:00.",
+  "updatedAt": "2026-12-10T20:52:57Z",
   "userEdited": false
  },
  "finance-weekly": {
@@ -146,7 +146,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "No notes yet from Tuesday 12/8's hour; the last are from Monday 12/7. Nirmala's gaps list is due Dec 14 and the Bill.com demo is planned for that week. You have set a workflow session with Noemi and Nirmala for Thu Dec 17.",
-  "updatedAt": "2026-12-10T16:52:55Z",
+  "updatedAt": "2026-12-10T20:52:57Z",
   "userEdited": false
  },
  "kyle-1on1": {
@@ -197,8 +197,8 @@
   "recurringEventId": "dl8u6u3aa631dog9ncdpbfkrbk",
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "No notes from Monday 12/7's 1:1 have come in, so the picture is still the Nov 30 one: tryouts for open roster spots and per diem procedures. The Dec 9 Ops call added showcase deposits and the end of coach replenishments, and Kyle sends the winter message to parents on Friday. Next 1:1 is Monday Dec 14.",
-  "updatedAt": "2026-12-10T16:52:55Z",
+  "summary": "No notes from Monday 12/7's 1:1 have come in, so the picture is still the Nov 30 one: tryouts for open roster spots and per diem procedures. The Dec 9 Ops call added showcase deposits and the end of coach replenishments, and Kyle sends the winter message to parents on Friday. Next 1:1 is Monday Dec 14; your card to set the January Media Day dates is due Friday.",
+  "updatedAt": "2026-12-10T20:52:57Z",
   "userEdited": false
  },
  "kyle-andy-weekly": {
@@ -233,8 +233,8 @@
   "recurringEventId": "86kib75mjqprf5pkuvckq8lv64",
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "Nothing is on your calendar for this series. The registrations report and your Roster Rightsize input for Andy are both ticked done; the GA Winter Showcase overrun explanation is what he is still waiting for.",
-  "updatedAt": "2026-12-10T16:52:55Z",
+  "summary": "Nothing is on your calendar for this series. The registrations report, your Roster Rightsize input and the GA Winter Showcase overrun explanation for Andy are all ticked done.",
+  "updatedAt": "2026-12-10T20:52:57Z",
   "userEdited": false
  },
  "ops-weekly": {
@@ -286,7 +286,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "After Dec 9 the indoor questions are closed for this winter. The group agreed showcase deposits, receipt-based coach reimbursements and showcase budgets that include coach and SFA player costs; the boys' winter tournament plans are still out. The next meeting is in person on Tue Dec 15 at about 3:00 PM, and the Wed Dec 16 call is still on the calendar.",
-  "updatedAt": "2026-12-10T16:52:55Z",
+  "updatedAt": "2026-12-10T20:52:57Z",
   "userEdited": false
  },
  "soccer-for-all": {
@@ -318,7 +318,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "The 11/18 committee meeting came off your calendar and no new date is set. The 11/19 SFA review agreed to count scholarships per program line; Nirmala is finalizing the SFA number with Simon for Morgan; Mal is adding about 60 missing names to her sheet and asking PlayMetrics how to report discounts. The Academy's 67 players include scholarship players, which skews the rate analysis.",
-  "updatedAt": "2026-12-10T16:52:55Z",
+  "updatedAt": "2026-12-10T20:52:57Z",
   "userEdited": false
  },
  "vendors": {
@@ -354,7 +354,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "Adidas has set up a monthly call; the first is Friday Dec 11 at 12:00 PM, and its agenda doc and email draft are ready for you to check. The promo caps and the promo re-negotiation are still open from the November Soccer Post calls.",
-  "updatedAt": "2026-12-10T16:52:55Z",
+  "updatedAt": "2026-12-10T20:52:57Z",
   "userEdited": false
  }
 }
