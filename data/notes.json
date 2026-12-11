@@ -467,19 +467,19 @@
   "fileId": "1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw",
   "keyPoints": [
    "Cristian and Malorie have entered their top three spring priorities; yours and five others are blank.",
-   "Spring Classes schedule now has eight classes at St. Luke's rooftop and Pier 40, April 3 to June 6.",
-   "Classes stay at $475; camp discounts recommended are $50 off each week for multi-week and 10% for siblings.",
-   "The coach roster now lists 20 coaches; registrations, facilities, schools and camp pricing are still empty.",
+   "Fall registrations are in: Rec 343 against a budget of 275, Classes 156 against 140.",
+   "Spring Rec: Saturdays 3–7 PM at Chelsea Waterside, Sundays 12–3 PM at Pier 40 indoor.",
+   "Spring Classes run Saturdays at St. Luke's rooftop and Sundays at Pier 40, April 3 to June 6.",
    "Yours, all still blank: top three priorities, school facilities, new space options and the Community-to-Academy ideas."
   ],
   "kind": "Planning notes",
-  "modified": "2026-12-10T19:03:45.345Z",
+  "modified": "2026-12-10T22:17:28.903Z",
   "openQuestions": [
    "When should Summer registration open?",
    "How do we improve the Advanced Player Pathway camp?",
    "Who from the Academy needs to agree to the Community-to-Academy ideas?"
   ],
-  "summary": "The fill-in sheet for the Dec 15 community programs meeting, due Monday Dec 14. More classes, coaches and camp discount amounts are in; your own tables are still blank.",
+  "summary": "The fill-in sheet for the Dec 15 community programs meeting, due Monday Dec 14. Fall registrations, the spring Rec schedule and Sunday classes are now in; your own tables are still blank.",
   "title": "Community Programs Prep Sheet — Dec 15 meeting",
   "url": "https://docs.google.com/document/d/1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw/edit?usp=drivesdk&ouid=114282482648379906347"
  },
@@ -2255,13 +2255,13 @@
   "fileId": "1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg",
   "keyPoints": [
    "Dec 9: girls teams without an indoor slot train outside, with indoor space or Thompson Street in bad weather.",
-   "A second indoor day for U7 and U8 is not there yet, but worth building on.",
    "January–February tournament plans are still awaited from Jesse, Jose Luis and Mauricio.",
    "Kyle sends the winter message to parents on Friday Dec 11.",
-   "You added the GA Spring Showcase (April 1–4), showcase deposits and a reimbursement timeline for coaches."
+   "You added the GA Spring Showcase (April 1–4), showcase deposits and a reimbursement timeline for coaches.",
+   "Dec 2 items now struck through: Mal added you to the parent chat and confirmed Immaculate Conception Thursdays."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-09T20:47:58.664Z",
+  "modified": "2026-12-11T01:08:14.052Z",
   "openQuestions": [
    "What do Thompson Street and Charlton cost this winter?",
    "How much has the GA Winter Showcase cost against the $54,000 taken in?",
@@ -2270,7 +2270,7 @@
    "How does DUSC go about getting new Parks permits, such as the new Lower Riverside Park field?",
    "How can DUSC make the most of outdoor space over time?"
   ],
-  "summary": "The ops hub: action table, winter space tracker and meeting log. The Dec 9 section now holds your notes, the decisions, action items and recap; the next meeting is in person on Tue Dec 15.",
+  "summary": "The ops hub: action table, winter space tracker and meeting log. Mal's Dec 2 items are now struck through; the next meeting is planned in person on Tue Dec 15.",
   "title": "DUSC Ops Meeting (running notes)",
   "url": "https://docs.google.com/document/d/1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg/edit"
  },
@@ -2685,8 +2685,8 @@
     "text": "Mal to add KP to the team parent chat"
    },
    {
-    "done": false,
-    "doneAt": null,
+    "done": true,
+    "doneAt": "2026-12-11T10:53:23Z",
     "due": null,
     "id": "mal-confirm-immaculate-thursday-cris",
     "note": null,
