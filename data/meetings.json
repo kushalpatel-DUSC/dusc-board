@@ -3734,22 +3734,22 @@
   "agenda": [
    {
     "addedAt": "2026-12-10T10:52:33Z",
-    "done": false,
+    "done": true,
     "text": "Dec 8 board meeting: follow-ups on forecast and audit"
    },
    {
     "addedAt": "2026-12-10T10:52:33Z",
-    "done": false,
+    "done": true,
     "text": "Bank of America access: is Paul's login restored?"
    },
    {
     "addedAt": "2026-12-10T10:52:33Z",
-    "done": false,
+    "done": true,
     "text": "July results: league and tournament transaction summary"
    },
    {
     "addedAt": "2026-12-10T10:52:33Z",
-    "done": false,
+    "done": true,
     "text": "HR function: who leads it, and the job description"
    },
    {
@@ -3764,7 +3764,7 @@
    },
    {
     "addedAt": "2026-12-10T10:52:33Z",
-    "done": false,
+    "done": true,
     "text": "GA Winter Showcase overrun and MLS Next Fest estimates"
    }
   ],
@@ -3844,9 +3844,9 @@
   "recurringEventId": "70lljkejnn3us5i0v89naed5q0",
   "seriesKey": "board-checkins",
   "start": "2026-12-11T14:00:00-05:00",
-  "status": "upcoming",
+  "status": "past",
   "title": "Weekly Finance Call Andy+Paul",
-  "updatedAt": "2026-12-11T16:50:09Z",
+  "updatedAt": "2026-12-11T20:33:06Z",
   "userEdited": false
  },
  "70lljkejnn3us5i0v89naed5q0_20261218T190000Z": {
@@ -3862,7 +3862,7 @@
     "name": "Paul Sowell"
    }
   ],
-  "end": "2026-12-18T15:00:00-05:00",
+  "end": "2026-12-18T10:45:00-05:00",
   "eventId": "70lljkejnn3us5i0v89naed5q0_20261218T190000Z",
   "htmlLink": "https://www.google.com/calendar/event?eid=NzBsbGprZWpubjN1czVpMHY4OW5hZWQ1cTBfMjAyNjEyMThUMTkwMDAwWiBrdXNoYWwucGF0ZWxAZHVzYy5uZXQ&ctz=America/New_York",
   "meetUrl": "https://meet.google.com/fvb-sqeu-czd",
@@ -3919,10 +3919,10 @@
   },
   "recurringEventId": "70lljkejnn3us5i0v89naed5q0",
   "seriesKey": "board-checkins",
-  "start": "2026-12-18T14:00:00-05:00",
+  "start": "2026-12-18T10:00:00-05:00",
   "status": "upcoming",
   "title": "Weekly Finance Call Andy+Paul",
-  "updatedAt": "2026-12-11T16:50:09Z",
+  "updatedAt": "2026-12-11T20:33:06Z",
   "userEdited": false
  },
  "714f1ou8ft0mirjipdqn9ijlhg": {

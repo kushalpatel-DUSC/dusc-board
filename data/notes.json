@@ -810,8 +810,8 @@
     "text": "Paul to reconcile the financials from July to the final numbers and move the October comparison to the appendix"
    },
    {
-    "done": false,
-    "doneAt": null,
+    "done": true,
+    "doneAt": "2026-12-11T20:33:06Z",
     "due": null,
     "id": "paul-bofa-online-login",
     "note": null,
@@ -3548,6 +3548,91 @@
   "summary": "Friday call with Andy and Paul. Academy and D-League income is $250,000–$300,000 behind budget, so the board needs a simple forecast on Dec 8 and KP owes several written analyses.",
   "title": "Weekly Finance Call Andy+Paul — Nov 20 (Gemini notes)",
   "url": "https://docs.google.com/document/d/1RKWNOsV9DTHMCvXY2pgoVWp8VBQi8r--2_E_cIp1PJk/edit?usp=drivesdk&ouid=114282482648379906347"
+ },
+ "weekly-finance-call-2026-12-11": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "andy-2728-vision-plan",
+    "note": "Aim is board approval by late February or March.",
+    "owner": "Andy",
+    "raised": "2026-12-11",
+    "text": "Andy to start planning the 27-28 season and the 5-year vision with Kyle and set a timetable"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "paul-debit-card-zelle-test",
+    "note": null,
+    "owner": "Paul",
+    "raised": "2026-12-11",
+    "text": "Paul to confirm with Kristen that she can make Zelle payments once the new debit card arrives"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "andy-review-990",
+    "note": "Paul emailed the 2024 990 to you and Andy on Dec 11.",
+    "owner": "Andy",
+    "raised": "2026-12-11",
+    "text": "Andy to review the Form 990 and send the team his comments"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "kristen-paychex-status-update",
+    "note": null,
+    "owner": "Kristen",
+    "raised": "2026-12-11",
+    "text": "Kristen and Nirmala to update the employee statuses in Paychex so the health plan enrollment count is final"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "group-review-finance-jd",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-12-11",
+    "text": "The group to review the draft finance role job description and send feedback"
+   }
+  ],
+  "cats": [
+   "finance"
+  ],
+  "date": "2026-12-11",
+  "decisions": [
+   "Handle Bank of America in three steps: short-term access now, a medium-term access plan, then a move to a new bank.",
+   "Target early January for the audit closeout meeting, after the loose ends are tidied and the auditors have drafted the 990.",
+   "Raise GA tournament player fees (from $1,750 to about $2,100 to $2,200) so they cover coach travel and lodging.",
+   "Require a deposit for tournament travel from now on.",
+   "Nirmala to prepare a high-level cash projection for the coming months.",
+   "Next week's call moves to Friday Dec 18 at 10:00."
+  ],
+  "fileId": "1vKEJfcIs1JFmBARw0z64fl8pvA14NHt3WduqNhtCXfo",
+  "keyPoints": [
+   "The summer GA showcase ran about $34,000 over budget: unbudgeted hotels, coach travel and per diems, and late player dropouts.",
+   "Bank of America: short term, Kristen pays Zelle reimbursements with Paul's login and the new debit card; vendor bill payments wait until the card is authorised.",
+   "Audit loose ends: how to record the Northwell Health trainer, and verifying about $182,000 of non-cash contributions including the Adidas and Soccer Post credits.",
+   "About $43,000 has gone on coach replenishment so far this year; there is a line for it in the budget file.",
+   "Health plan enrollment is close to the six sign-ups the underwriter needs.",
+   "Andy wants a 5-year vision and a 27-28 season plan drafted with staff and approved by the board by late February or March."
+  ],
+  "kind": "Gemini meeting notes",
+  "modified": "2026-12-11T20:26:07.763Z",
+  "openQuestions": [
+   "Who takes on HR, including health plan administration, now that it stays out of the finance role?",
+   "Will the health plan reach the six enrollments the underwriter needs?",
+   "Is an independent travel coordinator worth it for tournament trips?"
+  ],
+  "summary": "Friday's call with Andy and Paul. They agreed a three-step Bank of America plan, an early-January audit closeout once the auditors have drafted the 990, and higher GA player fees with deposits to stop showcase overruns; you came away with twelve to-dos.",
+  "title": "Weekly Finance Call Andy+Paul — Dec 11 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/1vKEJfcIs1JFmBARw0z64fl8pvA14NHt3WduqNhtCXfo/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "winter-futsal": {
   "actions": [

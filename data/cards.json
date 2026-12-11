@@ -238,6 +238,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "ar-collection-before-january": {
+  "cats": [
+   "finance",
+   "academy"
+  ],
+  "createdAt": "2026-12-11T20:33:06Z",
+  "doneAt": null,
+  "due": "2026-12-31",
+  "id": "ar-collection-before-january",
+  "note": "Andy's near-term cash priority; you counted about seven non-paying SFA players.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Budget gap and costs",
+  "raised": "2026-12-11",
+  "source": "Weekly Finance Call Andy+Paul — Dec 11 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1vKEJfcIs1JFmBARw0z64fl8pvA14NHt3WduqNhtCXfo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Collect the outstanding receivables before January: Academy and D-League balances, other programs, and the SFA players who have not paid",
+  "updatedAt": "2026-12-11T20:33:06Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "ar-reporting-930": {
   "area": "Finance",
   "cats": [
@@ -286,6 +311,30 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "audit-loose-ends-closeout": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-12-11T20:33:06Z",
+  "doneAt": null,
+  "due": null,
+  "id": "audit-loose-ends-closeout",
+  "note": "Your notes say to sort this with Nirmala on Monday; the Northwell trainer may be a non-cash sponsorship contribution.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Audit and year-end",
+  "raised": "2026-12-11",
+  "source": "Weekly Finance Call Andy+Paul — Dec 11 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1vKEJfcIs1JFmBARw0z64fl8pvA14NHt3WduqNhtCXfo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Tidy the audit loose ends with Nirmala so the audit can close: the Northwell Health trainer, the $182,000 of non-cash contributions, and the Adidas and Soccer Post credits",
+  "updatedAt": "2026-12-11T20:33:06Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "audit-status-nirmala-nov23": {
   "area": "Finance",
   "cats": [
@@ -331,6 +380,31 @@
   "title": "Audit: get the updated timetable from the auditors and check what is missing/incomplete and why",
   "updatedAt": "2026-11-18T04:30:28.009Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "auditors-990-draft-closeout-meeting": {
+  "cats": [
+   "finance",
+   "board"
+  ],
+  "createdAt": "2026-12-11T20:33:06Z",
+  "doneAt": null,
+  "due": null,
+  "id": "auditors-990-draft-closeout-meeting",
+  "note": "Andy wants the 990 drafted first so the closeout is one meeting; prior 990s lacked non-cash donation and top-pay disclosures.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Audit and year-end",
+  "raised": "2026-12-11",
+  "source": "Weekly Finance Call Andy+Paul — Dec 11 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1vKEJfcIs1JFmBARw0z64fl8pvA14NHt3WduqNhtCXfo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Ask the auditors to draft the Form 990 and tell us what they need, then schedule the early-January closeout meeting with Paul Fox and the audit committee",
+  "updatedAt": "2026-12-11T20:33:06Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
@@ -627,6 +701,30 @@
   "triage": null,
   "updatedAt": "2026-11-30T19:04:16.401Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "bofa-medium-term-access-plan": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-12-11T20:33:06Z",
+  "doneAt": null,
+  "due": null,
+  "id": "bofa-medium-term-access-plan",
+  "note": "Agreed three steps: short-term workaround (Kristen via Paul's login and the new debit card), then a medium-term access plan, then a new bank.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Policies and controls",
+  "raised": "2026-12-11",
+  "source": "Weekly Finance Call Andy+Paul — Dec 11 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1vKEJfcIs1JFmBARw0z64fl8pvA14NHt3WduqNhtCXfo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Work out with Paul the medium-term plan for Bank of America: who keeps which access until the club moves banks",
+  "updatedAt": "2026-12-11T20:33:06Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
@@ -1045,6 +1143,7 @@
   "doneAt": null,
   "due": "2026-12-11",
   "id": "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window",
+  "later": false,
   "note": "The new-field request window opens Dec 30. Raised so far: the West 50s field under the highway and the new Lower Riverside Park field.",
   "owner": "KP",
   "pinned": false,
@@ -1060,8 +1159,7 @@
   "updatedAt": "2026-12-11T00:45:55.155Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "later": false
+  "waitingSince": null
  },
  "cal-general-nyc-parks-spring-summer-2027-permit-renewal-window": {
   "area": "Facilities",
@@ -1138,6 +1236,30 @@
   "triage": null,
   "updatedAt": "2026-11-25T03:49:19.576Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "cash-projection-nirmala": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-12-11T20:33:06Z",
+  "doneAt": null,
+  "due": "2026-12-14",
+  "id": "cash-projection-nirmala",
+  "note": "No cash projection exists yet; agreed on the Dec 11 call, to ask after the weekend.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Reporting to Andy, Paul and the Board",
+  "raised": "2026-12-11",
+  "source": "Weekly Finance Call Andy+Paul — Dec 11 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1vKEJfcIs1JFmBARw0z64fl8pvA14NHt3WduqNhtCXfo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Ask Nirmala for a high-level cash projection for the coming months",
+  "updatedAt": "2026-12-11T20:33:06Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
@@ -1290,6 +1412,30 @@
   "title": "Email Mal back about the coach hat order: all coaches or only classes/Rec, and pom or plain beanie",
   "updatedAt": "2026-11-25T04:11:31.269Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "coach-replenishment-budget-check": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-12-11T20:33:06Z",
+  "doneAt": null,
+  "due": null,
+  "id": "coach-replenishment-budget-check",
+  "note": "About $43,000 spent so far this year and it could reach six figures; Paul confirmed there is a line for it in the budget file.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Budget gap and costs",
+  "raised": "2026-12-11",
+  "source": "Weekly Finance Call Andy+Paul — Dec 11 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1vKEJfcIs1JFmBARw0z64fl8pvA14NHt3WduqNhtCXfo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Check the coach replenishment budget line in the master budget file, and the leagues and tournaments budget, against what has been spent",
+  "updatedAt": "2026-12-11T20:33:06Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
@@ -1565,6 +1711,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "finance-jd-finalize-dec18": {
+  "cats": [
+   "staff",
+   "finance"
+  ],
+  "createdAt": "2026-12-11T20:33:06Z",
+  "doneAt": null,
+  "due": "2026-12-18",
+  "id": "finance-jd-finalize-dec18",
+  "note": "Andy reviewed the draft on the call: HR work, including health plan administration, stays out of the finance role.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Finance hire and coverage",
+  "raised": "2026-12-11",
+  "source": "Weekly Finance Call Andy+Paul — Dec 11 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1vKEJfcIs1JFmBARw0z64fl8pvA14NHt3WduqNhtCXfo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Finalize the finance role job description by Friday Dec 18 so interviews can start the first week of January",
+  "updatedAt": "2026-12-11T20:33:06Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "finance-meeting-structure": {
   "area": "Finance",
   "cats": [
@@ -1819,6 +1990,30 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "fitzgerald-admin-fee-contract": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-12-11T20:33:06Z",
+  "doneAt": null,
+  "due": null,
+  "id": "fitzgerald-admin-fee-contract",
+  "note": "The invoices add a monthly admin fee that may not be in the contract; Andy wants invoices checked against contracts before payment, with Jason as point person.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Budget gap and costs",
+  "raised": "2026-12-11",
+  "source": "Weekly Finance Call Andy+Paul — Dec 11 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1vKEJfcIs1JFmBARw0z64fl8pvA14NHt3WduqNhtCXfo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Check Fitzgerald's contract for the monthly admin fee on his invoices and go over the findings with Jason",
+  "updatedAt": "2026-12-11T20:33:06Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "forecast-fields-ga-showcase-paul": {
   "cats": [
    "finance"
@@ -1841,6 +2036,31 @@
   "title": "Get Paul the updated GA Winter Showcase numbers from Leanne and, with Andy, the fields forecast for his forecast worksheet",
   "updatedAt": "2026-12-10T19:20:52.349Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "format-brochure-agreement-review": {
+  "cats": [
+   "ops"
+  ],
+  "createdAt": "2026-12-11T20:33:06Z",
+  "doneAt": null,
+  "due": null,
+  "id": "format-brochure-agreement-review",
+  "note": "Sydney forwarded Will Gilgrass's Terms of Use link; no cost to the club, needed because private info goes into the system. Sent to you and Kyle.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": null,
+  "raised": "2026-12-11",
+  "source": "Email: Format Brochure Connect",
+  "sourceKind": "email",
+  "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1884303577756283744",
+  "status": "todo",
+  "title": "Review Format's agreement for the coach brochure system and tell Sydney whether she can sign it",
+  "updatedAt": "2026-12-11T20:33:06Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
@@ -2221,6 +2441,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "january-season-review-andy-paul": {
+  "cats": [
+   "finance",
+   "board"
+  ],
+  "createdAt": "2026-12-11T20:33:06Z",
+  "doneAt": null,
+  "due": null,
+  "id": "january-season-review-andy-paul",
+  "note": "Andy is also starting the 27-28 season plan and a 5-year vision with Kyle, aiming for board approval by late February or March.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Reporting to Andy, Paul and the Board",
+  "raised": "2026-12-11",
+  "source": "Weekly Finance Call Andy+Paul — Dec 11 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1vKEJfcIs1JFmBARw0z64fl8pvA14NHt3WduqNhtCXfo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Set up a meeting with Andy and Paul in the first week of January to look back on the season and discuss long-term goals",
+  "updatedAt": "2026-12-11T20:33:06Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "jesse-friday-space-call-invite": {
   "area": "Scheduling",
   "cats": [
@@ -2388,6 +2633,31 @@
   "title": "Text Kyle for the data needed to verify weekly hours for employees on the current census list",
   "updatedAt": "2026-11-10T03:43:05.477Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "kristen-hours-tracking-nirmala": {
+  "cats": [
+   "staff",
+   "finance"
+  ],
+  "createdAt": "2026-12-11T20:33:06Z",
+  "doneAt": null,
+  "due": null,
+  "id": "kristen-hours-tracking-nirmala",
+  "note": "From the Dec 11 call: you take this over with Nirmala and Paul steps out of that loop.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Finance hire and coverage",
+  "raised": "2026-12-11",
+  "source": "Weekly Finance Call Andy+Paul — Dec 11 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1vKEJfcIs1JFmBARw0z64fl8pvA14NHt3WduqNhtCXfo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Agree with Nirmala how Kristen's hours are tracked and approved",
+  "updatedAt": "2026-12-11T20:33:06Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
@@ -2736,6 +3006,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "mls-next-ga-refunds-check": {
+  "cats": [
+   "finance",
+   "academy"
+  ],
+  "createdAt": "2026-12-11T20:33:06Z",
+  "doneAt": null,
+  "due": null,
+  "id": "mls-next-ga-refunds-check",
+  "note": "Near-term cash item from your agenda; flight credits count too.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Budget gap and costs",
+  "raised": "2026-12-11",
+  "source": "Weekly Finance Call Andy+Paul — Dec 11 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1vKEJfcIs1JFmBARw0z64fl8pvA14NHt3WduqNhtCXfo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Check for hotel refunds and credits still owed from MLS Next Fest and the GA showcases",
+  "updatedAt": "2026-12-11T20:33:06Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "mock-winter-schedule-lrei": {
   "area": "Scheduling",
   "cats": [
@@ -2990,6 +3285,31 @@
   "title": "Connect with Oumou Toure and plan out a full Saturday of Rec",
   "updatedAt": "2026-11-14T05:02:43.647Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "past-tournament-financials-review": {
+  "cats": [
+   "finance",
+   "academy"
+  ],
+  "createdAt": "2026-12-11T20:33:06Z",
+  "doneAt": null,
+  "due": null,
+  "id": "past-tournament-financials-review",
+  "note": "The summer GA showcase ran about $34,000 over (hotels, coach travel and per diems, late dropouts); earlier events used to be steadily profitable.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Budget gap and costs",
+  "raised": "2026-12-11",
+  "source": "Weekly Finance Call Andy+Paul — Dec 11 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1vKEJfcIs1JFmBARw0z64fl8pvA14NHt3WduqNhtCXfo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Review the financial results of past GA showcases and tournaments to see where they stopped breaking even and why",
+  "updatedAt": "2026-12-11T20:33:06Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
