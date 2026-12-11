@@ -466,20 +466,19 @@
   "decisions": [],
   "fileId": "1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw",
   "keyPoints": [
-   "Cristian and Malorie have entered their top three spring priorities; yours and five others are blank.",
-   "Fall registrations are in: Rec 343 against a budget of 275, Classes 156 against 140.",
-   "Spring Rec: Saturdays 3–7 PM at Chelsea Waterside, Sundays 12–3 PM at Pier 40 indoor.",
-   "Spring Classes run Saturdays at St. Luke's rooftop and Sundays at Pier 40, April 3 to June 6.",
-   "Yours, all still blank: top three priorities, school facilities, new space options and the Community-to-Academy ideas."
+   "Summer camp at Pier 40, June 7 to Sep 3: full day $790 a week, half day $490.",
+   "Advanced Player Pathway camp: June 7 to Aug 27, ages 8 to 10, $730 a week.",
+   "Summer registration opens January 4, 2027; add-ons are the BMCC pool and the Pier 40 Wetlab.",
+   "Spring classes: Saturdays at St. Luke's rooftop, Sundays at Pier 40, April to June, $475.",
+   "Yours, still blank: top three priorities, school facilities, Community-to-Academy ideas and new space options."
   ],
   "kind": "Planning notes",
-  "modified": "2026-12-10T22:17:28.903Z",
+  "modified": "2026-12-11T19:53:38.247Z",
   "openQuestions": [
-   "When should Summer registration open?",
    "How do we improve the Advanced Player Pathway camp?",
    "Who from the Academy needs to agree to the Community-to-Academy ideas?"
   ],
-  "summary": "The fill-in sheet for the Dec 15 community programs meeting, due Monday Dec 14. Fall registrations, the spring Rec schedule and Sunday classes are now in; your own tables are still blank.",
+  "summary": "The fill-in sheet for Tuesday's Dec 15 community programs meeting, due Monday. Summer camps now have dates and prices and summer registration opens Jan 4; your own tables are still blank.",
   "title": "Community Programs Prep Sheet — Dec 15 meeting",
   "url": "https://docs.google.com/document/d/1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw/edit?usp=drivesdk&ouid=114282482648379906347"
  },
@@ -1149,24 +1148,39 @@
   "url": "https://docs.google.com/document/d/18macx6WmCSJCIIBKFN2K4k35XZ_0eYsI_WifSOBUUec/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "finance-catchup-andy-paul-weekly": {
-  "actions": [],
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "vendors-smoothing-bofa",
+    "note": "Typed under Bank of America access in the Dec 11 section.",
+    "owner": "TBD",
+    "raised": "2026-12-11",
+    "text": "Someone to check whether any vendors need smoothing over while Bank of America payments are held up"
+   }
+  ],
   "cats": [
    "finance"
   ],
   "date": "2026-12-11",
-  "decisions": [],
+  "decisions": [
+   "Bank of America in three steps: short-term access, a medium-term plan, then a new bank."
+  ],
   "fileId": "14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc",
   "keyPoints": [
-   "Friday's agenda: Bank of America access, audit, healthcare, showcase overruns, the finance hire's job description, coach replenishment.",
-   "New under 'Add your items': near-term income from Academy, D-League and program receivables and showcase contributions.",
-   "Also new: near-term savings from showcase expense avoidance, other expense commitments and the general expense culture.",
-   "Also new: short-term cash flow forecasting, managing operating cash against reserves.",
-   "Andy was the last to edit the doc, at 11:01 AM on Thu Dec 10."
+   "Bank of America: Kristen uses Paul's login for now, Noemi gets signer access; you and Paul sort medium term.",
+   "Audit: you take the Northwell trainer and $182,000 of non-cash contributions to Nirmala on Monday.",
+   "Andy reviews the 990; you schedule the January closeout with the auditors and the audit committee.",
+   "Near-term cash: SFA players not paying, hotel refunds from MLS Next Fest and GA, a cash projection.",
+   "Expense commitments: invoices should be checked against contract terms before they are paid."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-10T16:01:34.581Z",
-  "openQuestions": [],
-  "summary": "The shared notes doc for the calls with Andy and Paul. Friday's agenda now has six topics, and three near-term cash items were added under 'Add your items': receivables, savings and cash flow forecasting.",
+  "modified": "2026-12-11T20:16:35.361Z",
+  "openQuestions": [
+   "How will invoices be checked against contract terms in future?"
+  ],
+  "summary": "The shared notes doc for the Andy and Paul calls. Friday's Dec 11 section now holds the call notes: a three-step Bank of America access plan, audit loose ends for Monday with Nirmala, and a cash projection request.",
   "title": "Finance Catch Up - Andy + Paul Weekly (running notes)",
   "url": "https://docs.google.com/document/d/14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc/edit"
  },
