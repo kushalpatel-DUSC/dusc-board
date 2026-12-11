@@ -60,47 +60,45 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-11T10:53:23Z",
+  "at": "2026-12-11T16:50:09Z",
   "date": "2026-12-11",
   "items": [
    {
     "cardId": "finance-streamlining-plan",
     "mins": 90,
-    "start": "09:00",
-    "why": "Due today; Andy and Paul expect it at 2:00"
-   },
-   {
-    "cardId": "community-prep-sheet-fill-in-dec11",
-    "mins": 60,
-    "start": "10:45",
-    "why": "Due today; the group's deadline is Monday"
+    "start": "12:30",
+    "why": "Andy and Paul expect it at the 2:00 call"
    },
    {
     "cardId": "c-mxhyfuzw-ix9ut",
     "mins": 30,
-    "start": "12:45",
-    "why": "Due today; right after the noon Adidas call"
-   },
-   {
-    "cardId": "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window",
-    "mins": 45,
     "start": "15:15",
-    "why": "You moved it to today; window opens Dec 30"
+    "why": "Due today; families were told dates would follow"
    }
   ],
   "later": [
+   {
+    "cardId": "community-prep-sheet-fill-in-dec11",
+    "date": "2026-12-14",
+    "why": "Group deadline Monday, before Tuesday's planning meeting"
+   },
    {
     "cardId": "reimbursement-policies-system",
     "date": "2026-12-14",
     "why": "Before Monday's 1:1 with Kyle on coach receipts"
    },
    {
-    "cardId": "c-mwzttgza-qh281",
+    "cardId": "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window",
     "date": "2026-12-16",
-    "why": "Room after Tuesday's in-person ops meeting"
+    "why": "Before Wednesday's Ops call; window opens Dec 30"
+   },
+   {
+    "cardId": "c-mwzttgza-qh281",
+    "date": "2026-12-17",
+    "why": "Ahead of the indoor season starting Jan 11"
    }
   ],
-  "summary": "Friday turns on the 2:00 call with Andy and Paul: finish and send the streamlining plan in the morning. The prep sheet tables, Media Day dates and Parks permit prep fit around the noon Adidas call."
+  "summary": "The 2:00 call with Andy and Paul is what the afternoon turns on: finish the streamlining plan right after the noon Adidas call. Media Day dates fit after 3:00; the prep sheet moves to Monday."
  },
  "inbox": {
   "added": 0,
@@ -376,8 +374,8 @@
    }
   ],
   "headline": "Friday's 2:00 call with Andy and Paul is the pinch point: the streamlining plan is still due, and Monday's agenda drafts for Nirmala and Kyle are waiting for you to send.",
-  "lastRun": "2026-12-11T10:53:23Z",
-  "lastRunStatus": "ok — 2 docs changed: the Ops Meeting notes (Mal's Immaculate Conception Thursday item is now struck through, so it is ticked done on the Dec 2 note) and the Community Programs prep sheet (fall registrations, the spring Rec schedule and Sunday classes added; your tables are still blank). No new to-dos of yours, so no new cards. Monday's agendas went into the Nirmala Finance Weekly and Kyle/Kushal notes docs, with an email draft for each (not sent). No Gemini notes from Dec 7–8 yet, so no recaps. Club calendar sheet unchanged. Day plan written for Friday Dec 11.",
+  "lastRun": "2026-12-11T16:50:09Z",
+  "lastRunStatus": "ok — 2 docs changed, both only by this task's Monday agenda sections (Kyle/Kushal Weekly and Nirmala Finance Weekly): no new to-dos, so no new cards or other-people to-dos. No new Gemini notes, so no recaps. No meeting's day-before agenda was due this run (Tuesday's are made on Monday). Club calendar sheet unchanged. Day plan for Fri Dec 11 rebuilt from 12:30 on.",
   "meetingsRefreshed": 16,
   "notesScanned": 59,
   "themes": [
