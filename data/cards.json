@@ -1746,7 +1746,7 @@
    "staff"
   ],
   "createdAt": "2026-12-07T20:58:00Z",
-  "doneAt": null,
+  "doneAt": "2026-12-11T00:45:00.941Z",
   "due": "2026-12-11",
   "id": "finance-team-meeting-noemi-kristen",
   "later": false,
@@ -1759,10 +1759,10 @@
   "raised": "2026-12-07",
   "source": "Nirmala Finance Weekly (running notes)",
   "sourceUrl": "https://docs.google.com/document/d/11vtYiwpOpm4eid8Z6-LUL0NpH_jIqk3uyd0Kg4qVkhc/edit",
-  "status": "todo",
+  "status": "done",
   "title": "Set up a finance team meeting with Noemi and Kristen and join it",
   "triage": null,
-  "updatedAt": "2026-12-09T05:21:41.045Z",
+  "updatedAt": "2026-12-11T00:45:00.941Z",
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
