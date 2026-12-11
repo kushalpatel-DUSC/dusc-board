@@ -115,9 +115,9 @@
   "connectChecked": 0,
   "connected": 0,
   "flagged": 0,
-  "lastRun": "2026-12-11T00:30:40Z",
+  "lastRun": "2026-12-11T04:30:52Z",
   "lastRunStatus": "ok",
-  "meetingsChanged": 0,
+  "meetingsChanged": 1,
   "meetingsProcessed": 0,
   "scanned": 37
  },
