@@ -2870,7 +2870,7 @@
    "staff"
   ],
   "createdAt": "2026-12-07T16:51:01Z",
-  "doneAt": "2026-12-11T00:45:08.721Z",
+  "doneAt": "2026-12-11T01:08:59.874Z",
   "due": "2026-12-11",
   "id": "noemi-workflow-mapping",
   "later": false,
@@ -2888,7 +2888,7 @@
   "time": null,
   "title": "Meet Noemi to map her current workflows and manual tasks and find what can be automated",
   "triage": null,
-  "updatedAt": "2026-12-11T00:45:08.721Z",
+  "updatedAt": "2026-12-11T01:08:59.874Z",
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
