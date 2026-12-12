@@ -21,8 +21,8 @@ token (Contents: read and write on this repo) to make changes; it is pasted once
 
 ## Finance dashboard (password protected)
 
-`program-dashboard/` is a snapshot of the DUSC Finance Dashboard (Overview, Academy / D League, Rec and Classes
-registrations). It holds counts and totals only, no player or family names.
+`program-dashboard/` is a snapshot of the DUSC Finance Dashboard (Overview, Academy / D League, Rosters, New players,
+Rec and Classes registrations). It holds counts and totals only, no player or family names.
 
 - `index.html` is the page shell: the sign-in, the admin panel and the d3 charting library. It holds no dashboard content.
 - `vault.json` holds the dashboard as one AES-256-GCM blob. Each password has a slot: an RSA-2048 key pair whose private
@@ -39,5 +39,10 @@ registrations). It holds counts and totals only, no player or family names.
 - The page takes the newest copy of `vault.json` it can reach: the raw file, the Pages copy and GitHub's API, which every
   browser asks directly (with the token where the browser holds one). A saved password then works within moments. After a
   save the Admin panel checks the new board password and says when other browsers are getting the new version.
+
+- `daily_refresh.py` is the daily finance task's script (no data in it). Each morning the task refreshes the dashboard's
+  payout, deposit and registration datasets from the PlayMetrics exports, including the one-day files in the dated
+  subfolders, then republishes `vault.json` here with `build.py publish`. The task checks both scripts' checksums before
+  running them, so a change to either one needs the task's prompt updated too.
 
 The scheduled board and inbox tasks do not touch this folder.
