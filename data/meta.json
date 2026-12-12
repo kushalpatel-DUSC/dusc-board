@@ -60,19 +60,19 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-12T10:50:51Z",
+  "at": "2026-12-12T16:48:53Z",
   "date": "2026-12-12",
   "items": [
    {
     "cardId": "community-prep-sheet-fill-in-dec11",
     "mins": 60,
-    "start": "10:00",
+    "start": "12:00",
     "why": "Sheet due Monday; planning meeting Tuesday at 1:00"
    },
    {
     "cardId": "finance-streamlining-plan",
     "mins": 90,
-    "start": "11:30",
+    "start": "13:30",
     "why": "Overdue to Andy and Paul; feeds Thursday's session"
    }
   ],
@@ -98,7 +98,7 @@
     "why": "Before Thursday's workflow session on receipts"
    }
   ],
-  "summary": "Nothing is on the calendar today. If you work, the prep sheet tables (due Monday, meeting Tuesday) and the overdue streamlining plan for Andy and Paul are the two to get done."
+  "summary": "Nothing is on the calendar today. If you work this afternoon, finish your prep sheet tables before Monday's deadline, then the overdue streamlining plan for Andy and Paul."
  },
  "inbox": {
   "added": 0,
@@ -374,8 +374,8 @@
    }
   ],
   "headline": "Monday is the crunch: the prep sheet is due, Nirmala needs the cash projection ask and audit loose ends, and two agenda emails wait to be sent; the finance job description is due Friday.",
-  "lastRun": "2026-12-12T10:50:51Z",
-  "lastRunStatus": "ok — 2 docs changed: the Community Programs prep sheet (Cristian's and Malorie's priorities, camp discounts and the spring class schedule added; no new to-dos) and the Andy + Paul notes doc (only Friday's recap, added by the last run). No new Gemini notes, so no recap due; no day-before agenda due this run (Tuesday's are made Monday). Club calendar sheet unchanged. Day plan written for Sat Dec 12.",
+  "lastRun": "2026-12-12T16:48:53Z",
+  "lastRunStatus": "ok — no Drive doc changed since the 5:46am run (60 docs checked, no new Gemini notes) and the club calendar sheet is unchanged, so no new to-dos and no recap due. No day-before agenda due (Tuesday's are made Monday). Meeting prep refreshed for 15 meetings; day plan for Sat Dec 12 moved to start at noon.",
   "meetingsRefreshed": 15,
   "notesScanned": 60,
   "themes": [
