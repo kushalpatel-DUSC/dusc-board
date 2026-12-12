@@ -60,53 +60,45 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-11T20:52:00Z",
-  "date": "2026-12-14",
+  "at": "2026-12-12T10:50:51Z",
+  "date": "2026-12-12",
   "items": [
    {
     "cardId": "community-prep-sheet-fill-in-dec11",
     "mins": 60,
-    "start": "09:00",
-    "why": "Group deadline today; planning meeting is Tuesday"
-   },
-   {
-    "cardId": "cash-projection-nirmala",
-    "mins": 15,
-    "start": "10:15",
-    "why": "Ask before the 1:30 Finance Weekly with Nirmala"
+    "start": "10:00",
+    "why": "Sheet due Monday; planning meeting Tuesday at 1:00"
    },
    {
     "cardId": "finance-streamlining-plan",
     "mins": 90,
-    "start": "10:30",
-    "why": "Promised to Andy and Paul; overdue since Friday"
-   },
-   {
-    "cardId": "c-mxhyfuzw-ix9ut",
-    "mins": 30,
-    "start": "12:45",
-    "why": "Media Day is on Kyle's 2:00 agenda"
-   },
-   {
-    "cardId": "reimbursement-policies-system",
-    "mins": 45,
-    "start": "15:00",
-    "why": "Use what Kyle says on coach receipts"
+    "start": "11:30",
+    "why": "Overdue to Andy and Paul; feeds Thursday's session"
    }
   ],
   "later": [
+   {
+    "cardId": "c-mxhyfuzw-ix9ut",
+    "date": "2026-12-14",
+    "why": "Media Day is on Kyle's 2:00 agenda"
+   },
+   {
+    "cardId": "c-mwzttgza-qh281",
+    "date": "2026-12-15",
+    "why": "Indoor season starts Jan 11; Tuesday morning is free"
+   },
    {
     "cardId": "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window",
     "date": "2026-12-16",
     "why": "Before Wednesday's Ops call; window opens Dec 30"
    },
    {
-    "cardId": "c-mwzttgza-qh281",
+    "cardId": "reimbursement-policies-system",
     "date": "2026-12-17",
-    "why": "Ahead of the indoor season starting Jan 11"
+    "why": "Before Thursday's workflow session on receipts"
    }
   ],
-  "summary": "Monday turns on the 1:30 Finance Weekly with Nirmala, which clashes with Playbook AI, and the 2:00 1:1 with Kyle. Finish the prep sheet and streamlining plan in the morning; ask for the cash projection before 1:30."
+  "summary": "Nothing is on the calendar today. If you work, the prep sheet tables (due Monday, meeting Tuesday) and the overdue streamlining plan for Andy and Paul are the two to get done."
  },
  "inbox": {
   "added": 0,
@@ -209,11 +201,11 @@
   "updatedAt": "2026-11-25T02:00:00Z"
  },
  "sync": {
-  "actionsAdded": 1,
+  "actionsAdded": 0,
   "brief": [
    {
     "label": "Mon 12/14",
-    "text": "Finish your prep sheet tables before Monday's group deadline; the community planning meeting is Tuesday at 1:00."
+    "text": "Finish your prep sheet tables before Monday's deadline; Cristian and Malorie have filled theirs and the planning meeting is Tuesday at 1:00."
    },
    {
     "label": "Mon 12/14",
@@ -235,21 +227,6 @@
   "cardsAdded": 0,
   "cardsCompleted": 0,
   "deadlines": [
-   {
-    "date": "2026-12-11",
-    "label": "Winter message to parents goes out",
-    "who": "Kyle"
-   },
-   {
-    "date": "2026-12-11",
-    "label": "Thomas Giovatto sets a meeting date with Will at Capelli",
-    "who": "Thomas"
-   },
-   {
-    "date": "2026-12-11",
-    "label": "Your cards due: finance streamlining plan to Andy and Paul, prep sheet tables, Media Day dates, Parks new permit applications",
-    "who": "KP"
-   },
    {
     "date": "2026-12-13",
     "label": "MLS Next Fest in Mesa ends",
@@ -397,8 +374,8 @@
    }
   ],
   "headline": "Monday is the crunch: the prep sheet is due, Nirmala needs the cash projection ask and audit loose ends, and two agenda emails wait to be sent; the finance job description is due Friday.",
-  "lastRun": "2026-12-11T20:52:00Z",
-  "lastRunStatus": "ok — 2 docs changed: the Andy + Paul notes doc (notes typed under Friday's agenda; every KP item there is already a card from the Dec 11 Gemini notes, 1 vendor to-do added for TBD) and the Community Programs prep sheet (summer camps, Jan 4 summer registration). Recap of the Dec 11 call added to the Andy + Paul notes doc (3 placeholders filled; the open-items placeholder was not there). No day-before agenda due this run (Tuesday's are made Monday). Club calendar sheet unchanged. Day plan written for Mon Dec 14.",
+  "lastRun": "2026-12-12T10:50:51Z",
+  "lastRunStatus": "ok — 2 docs changed: the Community Programs prep sheet (Cristian's and Malorie's priorities, camp discounts and the spring class schedule added; no new to-dos) and the Andy + Paul notes doc (only Friday's recap, added by the last run). No new Gemini notes, so no recap due; no day-before agenda due this run (Tuesday's are made Monday). Club calendar sheet unchanged. Day plan written for Sat Dec 12.",
   "meetingsRefreshed": 15,
   "notesScanned": 60,
   "themes": [
@@ -420,7 +397,7 @@
    },
    {
     "name": "Community programs",
-    "text": "The Dec 15 prep sheet now has summer camp dates and prices and a Jan 4 summer registration date. Your tables are still blank; the planning meeting is Tuesday at 1:00, in person."
+    "text": "The Dec 15 prep sheet now has summer camp prices, discounts and the spring class schedule; Cristian and Malorie added priorities. Your tables are still blank; the meeting is Tuesday at 1:00."
    },
    {
     "name": "Fields and permits",
