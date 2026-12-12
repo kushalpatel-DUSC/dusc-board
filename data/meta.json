@@ -60,28 +60,35 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-12T16:48:53Z",
-  "date": "2026-12-12",
+  "at": "2026-12-12T20:52:00Z",
+  "date": "2026-12-14",
   "items": [
    {
     "cardId": "community-prep-sheet-fill-in-dec11",
     "mins": 60,
-    "start": "12:00",
-    "why": "Sheet due Monday; planning meeting Tuesday at 1:00"
+    "start": "09:00",
+    "why": "Sheet due today; planning meeting Tuesday at 1:00"
    },
    {
     "cardId": "finance-streamlining-plan",
     "mins": 90,
-    "start": "13:30",
+    "start": "10:15",
     "why": "Overdue to Andy and Paul; feeds Thursday's session"
+   },
+   {
+    "cardId": "c-mxhyfuzw-ix9ut",
+    "mins": 30,
+    "start": "12:00",
+    "why": "Media Day is on Kyle's 2:00 agenda"
+   },
+   {
+    "cardId": "cash-projection-nirmala",
+    "mins": 15,
+    "start": "13:00",
+    "why": "Raise it at the 1:30 Finance Weekly"
    }
   ],
   "later": [
-   {
-    "cardId": "c-mxhyfuzw-ix9ut",
-    "date": "2026-12-14",
-    "why": "Media Day is on Kyle's 2:00 agenda"
-   },
    {
     "cardId": "c-mwzttgza-qh281",
     "date": "2026-12-15",
@@ -98,7 +105,7 @@
     "why": "Before Thursday's workflow session on receipts"
    }
   ],
-  "summary": "Nothing is on the calendar today. If you work this afternoon, finish your prep sheet tables before Monday's deadline, then the overdue streamlining plan for Andy and Paul."
+  "summary": "Monday turns on the 1:30–2:40 block: Finance Weekly clashes with the Playbook AI call, then Kyle at 2:00. Finish your prep sheet tables in the morning, and have the cash projection ask and Media Day dates ready before 1:30."
  },
  "inbox": {
   "added": 0,
@@ -374,10 +381,10 @@
    }
   ],
   "headline": "Monday is the crunch: the prep sheet is due, Nirmala needs the cash projection ask and audit loose ends, and two agenda emails wait to be sent; the finance job description is due Friday.",
-  "lastRun": "2026-12-12T16:48:53Z",
-  "lastRunStatus": "ok — no Drive doc changed since the 5:46am run (60 docs checked, no new Gemini notes) and the club calendar sheet is unchanged, so no new to-dos and no recap due. No day-before agenda due (Tuesday's are made Monday). Meeting prep refreshed for 15 meetings; day plan for Sat Dec 12 moved to start at noon.",
+  "lastRun": "2026-12-12T20:52:00Z",
+  "lastRunStatus": "ok — no Drive doc changed since the 11:46am run (24 docs modified since Dec 1 checked, no new Gemini notes) and the club calendar sheet is unchanged, so no new to-dos and no recap due. Calendar unchanged; no day-before agenda due (Tuesday's are made Monday). Prep refreshed for 15 meetings, the Dec 11 adidas call marked past, and the day plan written for Mon Dec 14.",
   "meetingsRefreshed": 15,
-  "notesScanned": 60,
+  "notesScanned": 24,
   "themes": [
    {
     "name": "Deficit and cash",
