@@ -60,35 +60,28 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-12T20:52:00Z",
-  "date": "2026-12-14",
+  "at": "2026-12-13T10:50:14Z",
+  "date": "2026-12-13",
   "items": [
    {
     "cardId": "community-prep-sheet-fill-in-dec11",
     "mins": 60,
-    "start": "09:00",
-    "why": "Sheet due today; planning meeting Tuesday at 1:00"
+    "start": "11:00",
+    "why": "Sheet due Monday; planning meeting Tuesday at 1:00"
    },
    {
     "cardId": "finance-streamlining-plan",
     "mins": 90,
-    "start": "10:15",
-    "why": "Overdue to Andy and Paul; feeds Thursday's session"
-   },
-   {
-    "cardId": "c-mxhyfuzw-ix9ut",
-    "mins": 30,
-    "start": "12:00",
-    "why": "Media Day is on Kyle's 2:00 agenda"
-   },
-   {
-    "cardId": "cash-projection-nirmala",
-    "mins": 15,
     "start": "13:00",
-    "why": "Raise it at the 1:30 Finance Weekly"
+    "why": "Overdue to Andy and Paul; feeds Thursday's session"
    }
   ],
   "later": [
+   {
+    "cardId": "c-mxhyfuzw-ix9ut",
+    "date": "2026-12-14",
+    "why": "Media Day is on Kyle's 2:00 agenda"
+   },
    {
     "cardId": "c-mwzttgza-qh281",
     "date": "2026-12-15",
@@ -105,7 +98,7 @@
     "why": "Before Thursday's workflow session on receipts"
    }
   ],
-  "summary": "Monday turns on the 1:30–2:40 block: Finance Weekly clashes with the Playbook AI call, then Kyle at 2:00. Finish your prep sheet tables in the morning, and have the cash projection ask and Media Day dates ready before 1:30."
+  "summary": "Nothing is on the calendar today. If you work, finish your prep sheet tables for Tuesday's 1:00 planning meeting, then the overdue streamlining plan for Andy and Paul."
  },
  "inbox": {
   "added": 0,
@@ -212,7 +205,7 @@
   "brief": [
    {
     "label": "Mon 12/14",
-    "text": "Finish your prep sheet tables before Monday's deadline; Cristian and Malorie have filled theirs and the planning meeting is Tuesday at 1:00."
+    "text": "Finish your prep sheet tables before Monday's deadline; Gustavo, Cristian and Malorie have added their priorities, and the meeting is Tuesday at 1:00."
    },
    {
     "label": "Mon 12/14",
@@ -381,10 +374,10 @@
    }
   ],
   "headline": "Monday is the crunch: the prep sheet is due, Nirmala needs the cash projection ask and audit loose ends, and two agenda emails wait to be sent; the finance job description is due Friday.",
-  "lastRun": "2026-12-12T20:52:00Z",
-  "lastRunStatus": "ok — no Drive doc changed since the 11:46am run (24 docs modified since Dec 1 checked, no new Gemini notes) and the club calendar sheet is unchanged, so no new to-dos and no recap due. Calendar unchanged; no day-before agenda due (Tuesday's are made Monday). Prep refreshed for 15 meetings, the Dec 11 adidas call marked past, and the day plan written for Mon Dec 14.",
+  "lastRun": "2026-12-13T10:50:14Z",
+  "lastRunStatus": "ok — only the Community Programs prep sheet changed in Drive (Gustavo added his priorities and a draft school offer; no new to-dos). No new Gemini notes, the club calendar sheet and Calendar are unchanged; no day-before agenda due (Tuesday's are made Monday) and no recap due. Prep refreshed for 15 meetings; day plan written for Sun Dec 13.",
   "meetingsRefreshed": 15,
-  "notesScanned": 24,
+  "notesScanned": 58,
   "themes": [
    {
     "name": "Deficit and cash",
@@ -404,7 +397,7 @@
    },
    {
     "name": "Community programs",
-    "text": "The Dec 15 prep sheet now has summer camp prices, discounts and the spring class schedule; Cristian and Malorie added priorities. Your tables are still blank; the meeting is Tuesday at 1:00."
+    "text": "The Dec 15 prep sheet now has summer camp prices, spring classes and Gustavo's draft school offer; Cristian, Malorie and Gustavo added priorities. Your tables are still blank; the meeting is Tuesday at 1:00."
    },
    {
     "name": "Fields and permits",
