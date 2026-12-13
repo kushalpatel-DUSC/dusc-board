@@ -60,19 +60,19 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-13T10:50:14Z",
+  "at": "2026-12-13T16:50:00Z",
   "date": "2026-12-13",
   "items": [
    {
     "cardId": "community-prep-sheet-fill-in-dec11",
     "mins": 60,
-    "start": "11:00",
+    "start": "12:30",
     "why": "Sheet due Monday; planning meeting Tuesday at 1:00"
    },
    {
     "cardId": "finance-streamlining-plan",
     "mins": 90,
-    "start": "13:00",
+    "start": "14:00",
     "why": "Overdue to Andy and Paul; feeds Thursday's session"
    }
   ],
@@ -98,7 +98,7 @@
     "why": "Before Thursday's workflow session on receipts"
    }
   ],
-  "summary": "Nothing is on the calendar today. If you work, finish your prep sheet tables for Tuesday's 1:00 planning meeting, then the overdue streamlining plan for Andy and Paul."
+  "summary": "Nothing is on the calendar today. If you work, finish your prep sheet tables for Tuesday's 1:00 planning meeting first, then the overdue streamlining plan for Andy and Paul."
  },
  "inbox": {
   "added": 0,
@@ -374,8 +374,8 @@
    }
   ],
   "headline": "Monday is the crunch: the prep sheet is due, Nirmala needs the cash projection ask and audit loose ends, and two agenda emails wait to be sent; the finance job description is due Friday.",
-  "lastRun": "2026-12-13T10:50:14Z",
-  "lastRunStatus": "ok — only the Community Programs prep sheet changed in Drive (Gustavo added his priorities and a draft school offer; no new to-dos). No new Gemini notes, the club calendar sheet and Calendar are unchanged; no day-before agenda due (Tuesday's are made Monday) and no recap due. Prep refreshed for 15 meetings; day plan written for Sun Dec 13.",
+  "lastRun": "2026-12-13T16:50:00Z",
+  "lastRunStatus": "ok — no Drive doc changed since the 5:46am run and there are no new Gemini notes; the club calendar sheet and Calendar are unchanged. No day-before agenda due (Tuesday's are made Monday) and no recap due. Prep refreshed for 15 meetings; today's day plan moved to the afternoon.",
   "meetingsRefreshed": 15,
   "notesScanned": 58,
   "themes": [
