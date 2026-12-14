@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DM/geK/3VgvP3FeZOn0/yHtOH/znzIKybGa0Zql96ak='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>DUSC Staff Calendar</title>
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+/* Same look as the public calendar pages: a navy masthead, then one calm column. This page holds no calendar data:
+   it is the sign-in, the admin panel and the code that draws what staff-vault.json holds once a password opens it. */
+:root{
+  --bg:#F6F1E7; --surface:#FBF8F1; --fg:#1B2440; --muted:#5F5A4E; --line:#E2D9C6; --line-2:#CFC4AC;
+  --navy:#102860; --on-navy:#F6F1E7; --on-navy-muted:#C3CCE4; --accent:#A83E08; --accent-ink:#FFFFFF; --today:#FCEFD9;
+  --bad:#B4312B; --ok:#177245;
+  --c-general:#6B6558; --c-academy:#1F4FB8; --c-rec:#1F7A4D; --c-classes:#7A3FB0; --c-camps:#8A6400; --c-events:#B3264E;
+  --display:'Fraunces',Georgia,'Times New Roman',serif; --body:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme: dark){ :root{
+  --bg:#0E2256; --surface:#152D6B; --fg:#F3F5FB; --muted:#BCC6E0; --line:#2B4283; --line-2:#3E56A0;
+  --navy:#1C3A7E; --on-navy:#FFFFFF; --on-navy-muted:#D2DAEE; --accent:#FF9A5C; --accent-ink:#1B1206; --today:#23408C;
+  --bad:#FF8F9A; --ok:#6FD39C;
+  --c-general:#B9B3A6; --c-academy:#8FB4FF; --c-rec:#6FD39C; --c-classes:#C9A2F5; --c-camps:#F2C14E; --c-events:#FF8FAE } }
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.45;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{max-width:980px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* sign-in */
+.gate{min-height:100vh;display:grid;place-items:center;padding:16px}
+.gate-card{width:min(100%,27rem);background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.gate-band{background:var(--navy);color:var(--on-navy);padding:20px 22px;display:flex;gap:14px;align-items:center}
+.gate-band img{width:48px;height:48px;border-radius:50%;background:var(--on-navy);flex:none}
+.gate-band p{margin:0 0 2px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--on-navy-muted);font-weight:600}
+.gate-band h1{margin:0;font-family:var(--display);font-weight:600;font-size:26px;line-height:1.15}
+.gate-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:14px}
+.gate-body p,.admin p{margin:0;color:var(--muted)}
+.gate label.l,.admin label.l{display:block;font-size:14px;font-weight:600;margin-bottom:6px;color:var(--fg)}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+input[type=password],input[type=text]{flex:1;min-width:12rem;min-height:44px;font:inherit;font-size:16px;padding:0 12px;border-radius:10px;border:1px solid var(--line-2);background:var(--bg);color:var(--fg)}
+.go{min-height:44px;font-weight:600;padding:0 18px;border-radius:10px;background:var(--accent);color:var(--accent-ink)}
+.go:disabled,.quiet:disabled{opacity:.55;cursor:default}
+.quiet{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line-2);background:var(--bg)}
+.tog{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);min-height:36px;cursor:pointer}
+.tog input{width:18px;height:18px;accent-color:var(--accent)}
+.fine{font-size:13px}
+.bad{color:var(--bad)!important} .good{color:var(--ok)!important}
+/* masthead */
+.mast{background:var(--navy);color:var(--on-navy)}
+.mast .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-block:18px}
+.mast img{width:48px;height:48px;border-radius:50%;flex:none;background:var(--on-navy)}
+.mast .t{flex:1;min-width:200px}
+.mast h1{margin:0;font-family:var(--display);font-weight:600;font-size:clamp(22px,4.6vw,30px);line-height:1.15;text-wrap:balance}
+.mast p{margin:3px 0 0;font-size:14px;color:var(--on-navy-muted)}
+.mast .acts{display:flex;gap:8px;flex-wrap:wrap}
+.mbtn{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:99px;border:1px solid var(--on-navy-muted);color:var(--on-navy);font-size:14px;font-weight:500;text-decoration:none}
+.mbtn:hover{border-color:var(--on-navy)}
+/* toolbars */
+.tabs .wrap{padding-block:16px 0;display:flex;gap:10px 16px;flex-wrap:wrap;align-items:center}
+.tabs p{margin:0;font-size:14px;color:var(--muted);flex:1 1 280px}
+.bar .wrap{padding-block:14px 6px;display:grid;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 12px;border-radius:99px;border:1px solid var(--line-2);font-size:14px;font-weight:500;color:var(--muted)}
+.chip .n{font-weight:400;font-variant-numeric:tabular-nums}
+.chip[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.row2{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.search,.sel{min-height:42px;border:1px solid var(--line-2);border-radius:10px;background:var(--surface);color:var(--fg);font:inherit;font-size:16px;padding:0 12px}
+.search{flex:1 1 220px;min-width:0}
+.sel{flex:0 1 190px;min-width:140px}
+.seg{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px}
+.seg button{min-height:36px;padding:0 14px;border-radius:7px;font-size:14px;font-weight:500;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--fg);color:var(--bg);font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.tile{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 12px;border:1px solid var(--line-2);border-radius:12px;background:var(--surface);text-align:left;min-width:0}
+.tile b{font-family:var(--display);font-weight:600;font-size:26px;line-height:1.1;font-variant-numeric:tabular-nums}
+.tile span{font-size:13px;color:var(--muted)}
+.tile.t-bad b{color:var(--bad)} .tile.t-warn b{color:var(--accent)} .tile.t-ok b{color:var(--ok)}
+.tile[aria-pressed="true"]{border-color:var(--fg);box-shadow:inset 0 0 0 1px var(--fg)}
+/* list */
+main .wrap{padding-block:8px 40px}
+.month{margin-top:26px}
+.month h2{margin:0 0 4px;font-family:var(--display);font-weight:600;font-size:22px;display:flex;align-items:baseline;gap:10px}
+.month h2 .n{font-family:var(--body);font-size:13px;font-weight:500;color:var(--muted)}
+.month.m-bad h2{color:var(--bad)} .month.m-warn h2{color:var(--accent)}
+.ev{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 16px;padding:13px 0;border-top:1px solid var(--line)}
+.ev .d{font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--fg);padding-top:1px}
+.ev .d small{display:block;font-size:12px;font-weight:500;color:var(--muted)}
+.ev.now .d{color:var(--accent)}
+.ev.late .d small{color:var(--bad);font-weight:600}
+.ev .b{min-width:0}
+.ev .tt{font-size:16px;font-weight:500;line-height:1.35;overflow-wrap:anywhere}
+.ev.off .tt{text-decoration:line-through;color:var(--muted)}
+.ev .me{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-top:4px;font-size:13px;color:var(--muted)}
+.ev .me .sec{display:inline-flex;align-items:center;gap:6px}
+.dot{width:9px;height:9px;border-radius:50%;flex:none;background:var(--c-general)}
+.dot.s-academy{background:var(--c-academy)} .dot.s-rec{background:var(--c-rec)} .dot.s-classes{background:var(--c-classes)}
+.dot.s-camps{background:var(--c-camps)} .dot.s-events{background:var(--c-events)}
+.badge{display:inline-flex;align-items:center;min-height:20px;padding:0 8px;border-radius:99px;border:1px solid var(--line-2);font-size:12px;font-weight:500;color:var(--muted);white-space:nowrap}
+.badge.warn{border-color:var(--accent);color:var(--accent)} .badge.bad{border-color:var(--bad);color:var(--bad)} .badge.ok{border-color:var(--ok);color:var(--ok)}
+.aud{display:inline-flex;flex-wrap:wrap;gap:4px}
+.aud span{font-size:11px;font-weight:600;letter-spacing:.02em;padding:1px 6px;border-radius:5px;background:var(--line);color:var(--fg)}
+.ev .nt{margin-top:5px;font-size:14px;color:var(--muted);max-width:70ch;overflow-wrap:anywhere}
+.ev .nt b{font-weight:600;color:var(--fg)}
+.ev.past .tt,.ev.past .d{color:var(--muted)}
+.empty{padding:22px 0;color:var(--muted);border-top:1px solid var(--line)}
+details.fold{margin-top:30px;border-top:2px solid var(--fg)}
+details.fold > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:14px 0;font-family:var(--display);font-weight:600;font-size:20px}
+details.fold > summary::-webkit-details-marker{display:none}
+details.fold > summary .n{font-family:var(--body);font-size:13px;font-weight:500;color:var(--muted)}
+details.fold > summary::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);align-self:center}
+details.fold[open] > summary::after{transform:rotate(-135deg)}
+details.fold .lead{margin:0 0 6px;font-size:14px;color:var(--muted);max-width:66ch}
+footer .wrap{padding-block:18px 36px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+/* admin panel */
+.admin{border-top:2px solid var(--fg);background:var(--surface)}
+.admin .wrap{padding-block:22px 40px;display:grid;gap:22px;max-width:720px}
+.admin h2{margin:0;font-family:var(--display);font-weight:600;font-size:24px}
+.admin section{display:grid;gap:10px;padding-top:18px;border-top:1px solid var(--line)}
+.admin h3{margin:0;font-size:16px;font-weight:600}
+@media (max-width:640px){
+  .ev{grid-template-columns:minmax(0,1fr)} .ev .d small{display:inline;margin-left:6px}
+  .tiles{grid-template-columns:repeat(2,minmax(0,1fr))} .sel{flex:1 1 140px}
+}
+@media print{ .mast .acts,.bar,.tabs,.admin,footer{display:none!important} .mast{background:none;color:#000} details.fold{break-before:page} }
+</style>
+</head>
+<body>
+<main class="gate" id="gate">
+  <div class="gate-card">
+    <div class="gate-band"><img src="icon-192.png" alt="" width="48" height="48"><div><p>Downtown United Soccer Club</p><h1>DUSC Staff Calendar</h1></div></div>
+    <div class="gate-body">
+      <p>This page is for DUSC staff. Enter the password to open it.</p>
+      <form id="gateForm">
+        <input class="vh" type="text" name="username" autocomplete="username" value="DUSC staff calendar" tabindex="-1" aria-hidden="true" readonly>
+        <label class="l" for="pw">Password</label>
+        <div class="row"><input id="pw" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" required><button type="submit" class="go" id="go" disabled>Open</button></div>
+        <label class="tog"><input type="checkbox" id="remember"> Keep this device signed in</label>
+      </form>
+      <p id="gateMsg" class="bad" role="alert" hidden></p>
+      <p class="fine" id="gateDate" hidden></p>
+      <p class="fine">Looking for the family calendar? <a href="./">It is here</a>.</p>
+    </div>
+  </div>
+</main>
+
+<div id="app" hidden>
+<header class="mast"><div class="wrap">
+  <img src="icon-192.png" alt="" width="48" height="48">
+  <div class="t"><h1>DUSC Staff Calendar</h1><p id="subline"></p></div>
+  <div class="acts"><a class="mbtn" id="wbLink" target="_blank" rel="noopener noreferrer" hidden>Open the workbook</a><button class="mbtn" id="adminOpen" type="button" hidden>Admin</button><button class="mbtn" id="lock" type="button">Lock</button></div>
+</div></header>
+<nav class="tabs" aria-label="View"><div class="wrap">
+  <div class="seg" role="group" aria-label="View"><button type="button" id="tabDates" aria-pressed="true">Key dates</button><button type="button" id="tabPlan" aria-pressed="false">Planning</button></div>
+  <p id="tabNote"></p>
+</div></nav>
+<section class="bar" id="barDates"><div class="wrap">
+  <div class="chips" id="teamChips" role="group" aria-label="Team"></div>
+  <div class="row2"><input class="search" id="qDates" type="search" placeholder="Search key dates" aria-label="Search key dates" autocomplete="off"><select class="sel" id="fProgram" aria-label="Program"></select><select class="sel" id="fStatus" aria-label="Status"></select></div>
+  <div class="row2"><div class="seg" role="group" aria-label="When" id="whenSeg"><button type="button" data-w="up" aria-pressed="true">Upcoming</button><button type="button" data-w="past" aria-pressed="false">Past</button><button type="button" data-w="all" aria-pressed="false">All</button></div><label class="tog"><input type="checkbox" id="showNotes"> Show notes</label></div>
+</div></section>
+<section class="bar" id="barPlan" hidden><div class="wrap">
+  <div class="tiles" id="tiles" role="group" aria-label="Status"></div>
+  <div class="chips" id="planTeams" role="group" aria-label="Team"></div>
+  <div class="row2"><input class="search" id="qPlan" type="search" placeholder="Search checkpoints" aria-label="Search checkpoints" autocomplete="off"></div>
+</div></section>
+<main><div class="wrap" id="list"></div></main>
+<footer><div class="wrap" id="foot"></div></footer>
+</div>
+
+<div class="admin" id="admin" hidden><div class="wrap">
+  <h2>Admin</h2>
+  <section>
+    <h3>Password for staff</h3>
+    <p id="staffStatus"></p>
+    <p>Staff open this page with this password. They see every team's dates and the planning checkpoints, and nothing on this panel. Saving a new one stops the old one working, and devices that were kept signed in are asked for the new one.</p>
+    <div><label class="l" for="staffPw">New password for staff</label>
+      <div class="row"><input id="staffPw" type="text" name="staff-code" autocomplete="off" data-1p-ignore data-lpignore="true" data-form-type="other" autocapitalize="none" autocorrect="off" spellcheck="false"><button type="button" class="quiet" id="staffSuggest">Suggest one</button></div></div>
+    <p class="fine">At least 12 characters. A short sentence or a few unrelated words works well. It shows as you type so you can copy it for staff. The locked file is public, so a short password could be guessed by a computer.</p>
+    <div class="row"><button type="button" class="go" id="staffSave">Save staff password</button><button type="button" class="quiet" id="staffOff" hidden>Turn off staff access</button></div>
+    <p id="staffMsg" role="status" hidden></p>
+    <p id="liveMsg" role="status" hidden></p>
+  </section>
+  <section>
+    <h3>Your admin password</h3>
+    <p>This page opens with the same admin password as the Finance Dashboard. To change it, change it on the Finance Dashboard's Admin panel. This page follows at its next daily update; until then the old one still opens it.</p>
+  </section>
+  <section>
+    <h3>Saving to GitHub</h3>
+    <p id="tokenStatus"></p>
+    <div id="tokenBox" hidden><label class="l" for="token">GitHub token</label>
+      <div class="row"><input id="token" type="password" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false"><button type="button" class="quiet" id="tokenSave">Use this token</button></div>
+      <p class="fine">The same kind of token the Action Board uses: fine-grained, this repository only, Contents read and write. It stays in this browser.</p></div>
+  </section>
+</div></div>
+<script>
+(() => {
+  'use strict';
+  const CFG = {owner: 'kushalpatel-DUSC', repo: 'dusc-board', branch: 'main', path: 'calendar/staff-vault.json', file: 'staff-vault.json', tokenKey: 'dusc-board-gh-token', repoKey: 'dusc-board-gh-repo'};
+  const KEPT = 'dusc-staff-session', RSA = {name: 'RSA-OAEP', hash: 'SHA-256'}, ROLES = ['admin', 'staff'];
+  const el = (id) => document.getElementById(id);
+  const enc = new TextEncoder(), dec = new TextDecoder();
+  const bytes = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+  const b64 = (buf) => { const u8 = new Uint8Array(buf); let s = ''; for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000)); return btoa(s); };
+  const rand = (n) => crypto.getRandomValues(new Uint8Array(n));
+  const say = (id, words, cls) => { const p = el(id); p.textContent = words; p.className = cls || ''; p.hidden = !words; };
+  let VAULT = null, SESSION = null, DATA = null;      // SESSION: {role, key, plain, priv?, pk?} once the page is open
+
+  const repo = () => { let r = {owner: CFG.owner, repo: CFG.repo, branch: CFG.branch}; try { const s = JSON.parse(localStorage.getItem(CFG.repoKey) || 'null'); if (s && s.owner && s.repo) r = {...r, ...s}; } catch (e) { /* defaults */ } return r; };
+  const token = () => { try { return localStorage.getItem(CFG.tokenKey) || null; } catch (e) { return null; } };
+
+  // ---- reading: the vault is public and unreadable without a password.
+  // GitHub serves this file from three places. Two of them can lag a few minutes behind a save, so every browser also asks
+  // GitHub directly and takes the newest of what answers. A password saved on the Admin panel then works within moments.
+  const stamp = (v) => Date.parse((v && v.updated) || '') || 0;
+  const usable = (v) => (v && v.kind === 'dusc-staff-calendar' && v.content && v.slots && v.slots.admin ? v : null);
+  const ask = async (url, init, read) => {
+    const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 15000);
+    try { const res = await fetch(url, {cache: 'no-store', signal: stop.signal, ...init}); return res.ok ? usable(await read(res)) : null; } catch (e) { return null; } finally { clearTimeout(timer); }
+  };
+  const copies = (asAdmin) => {
+    const r = repo(), t = Date.now(), json = (res) => res.json(), head = {'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28'};
+    if (asAdmin && token()) head['Authorization'] = 'Bearer ' + token();
+    return [ask('https://raw.githubusercontent.com/' + [r.owner, r.repo, r.branch].map(encodeURIComponent).join('/') + '/' + CFG.path + '?t=' + t, {}, json), ask(CFG.file + '?t=' + t, {}, json),
+      ask('https://api.github.com/repos/' + encodeURIComponent(r.owner) + '/' + encodeURIComponent(r.repo) + '/contents/' + CFG.path + '?ref=' + encodeURIComponent(r.branch) + '&t=' + t, {headers: head},
+        async (res) => JSON.parse(dec.decode(bytes(String((await res.json()).content || '').replace(/\s/g, '')))))];
+  };
+  const loadVault = async () => {
+    let newest = null;
+    for (const v of await Promise.all(copies(true))) if (v && (!newest || stamp(v) > stamp(newest))) newest = v;
+    if (!newest) throw new Error('vault');
+    return newest;
+  };
+  // A password as plain keys would type it: phones and password managers swap in curly quotes, long dashes and odd spaces.
+  const plain = (s) => String(s).normalize('NFKC').replace(/[\u2018\u2019\u201A\u201B\u2032]/g, "'").replace(/[\u201C\u201D\u201E\u201F\u2033]/g, '"').replace(/[\u2010-\u2015\u2212]/g, '-').replace(/[\u00A0\u2000-\u200A\u202F\u205F\u3000]/g, ' ').replace(/[\u200B-\u200D\uFEFF]/g, '').trim();
+  const aes = (raw, use) => crypto.subtle.importKey('raw', raw, 'AES-GCM', false, use);
+  const fromPassword = async (password, salt, iter) => {
+    const base = await crypto.subtle.importKey('raw', enc.encode(password), 'PBKDF2', false, ['deriveBits']);
+    return new Uint8Array(await crypto.subtle.deriveBits({name: 'PBKDF2', salt, iterations: iter, hash: 'SHA-256'}, base, 256));
+  };
+  const unwrap = async (priv, wk) => new Uint8Array(await crypto.subtle.decrypt({name: 'RSA-OAEP'}, priv, bytes(wk)));
+  const openSlot = async (password, slot, vault) => {
+    const pkcs8 = await crypto.subtle.decrypt({name: 'AES-GCM', iv: bytes(slot.iv)}, await aes(await fromPassword(password, bytes(slot.salt), vault.kdf.iter), ['decrypt']), bytes(slot.sk));   // fails on a wrong password
+    const priv = await crypto.subtle.importKey('pkcs8', pkcs8, RSA, false, ['decrypt']);      // not extractable: it can be kept on a device without the password
+    return {priv, key: await unwrap(priv, slot.wk)};
+  };
+  const openContent = async (vault, key) => new Uint8Array(await crypto.subtle.decrypt({name: 'AES-GCM', iv: bytes(vault.content.iv)}, await aes(key, ['decrypt']), bytes(vault.content.ct)));
+  const unlock = async (typed) => {
+    const tries = [String(typed).trim()]; if (plain(typed) !== tries[0]) tries.push(plain(typed));      // as typed first, then as plain keys
+    for (const password of tries) for (const role of ROLES) {
+      const slot = VAULT.slots[role]; if (!slot || !password) continue;
+      let got; try { got = await openSlot(password, slot, VAULT); } catch (e) { continue; }
+      return {role, key: got.key, priv: got.priv, pk: slot.pk, plain: await openContent(VAULT, got.key)};
+    }
+    throw new Error('password');
+  };
+
+  // ---- a device kept signed in holds the slot's private key, not extractable, in this browser's own storage.
+  // A new password makes a new key pair, so a kept device is asked for the new password.
+  const idb = (mode, fn) => new Promise((done, fail) => {
+    let open; try { open = indexedDB.open('dusc-staff-calendar', 1); } catch (e) { fail(e); return; }
+    open.onupgradeneeded = () => { open.result.createObjectStore('keys'); };
+    open.onerror = () => fail(open.error);
+    open.onsuccess = () => {
+      const db = open.result; let out;
+      try { const tx = db.transaction('keys', mode), rq = fn(tx.objectStore('keys')); rq.onsuccess = () => { out = rq.result; }; tx.oncomplete = () => { db.close(); done(out); }; tx.onerror = tx.onabort = () => { db.close(); fail(tx.error); }; }
+      catch (e) { db.close(); fail(e); }
+    };
+  });
+  const device = {
+    get: () => idb('readonly', (s) => s.get('device')).catch(() => null),
+    put: (rec) => idb('readwrite', (s) => s.put(rec, 'device')).then(() => true).catch(() => false),
+    drop: () => idb('readwrite', (s) => s.delete('device')).catch(() => null),
+  };
+
+  // ---- writing (admin only): a new content key every time, so a replaced password opens nothing that is saved from then on
+  const makeSlot = async (password, key) => {
+    const pair = await crypto.subtle.generateKey({name: 'RSA-OAEP', modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: 'SHA-256'}, true, ['encrypt', 'decrypt']);
+    const salt = rand(16), iv = rand(12);
+    const sk = await crypto.subtle.encrypt({name: 'AES-GCM', iv}, await aes(await fromPassword(password, salt, VAULT.kdf.iter), ['encrypt']), await crypto.subtle.exportKey('pkcs8', pair.privateKey));
+    return {salt: b64(salt), iv: b64(iv), sk: b64(sk), pk: b64(await crypto.subtle.exportKey('spki', pair.publicKey)), wk: b64(await crypto.subtle.encrypt({name: 'RSA-OAEP'}, pair.publicKey, key)), set: new Date().toISOString()};
+  };
+  const rewrap = async (slot, key) => ({...slot, wk: b64(await crypto.subtle.encrypt({name: 'RSA-OAEP'}, await crypto.subtle.importKey('spki', bytes(slot.pk), RSA, false, ['encrypt']), key))});
+  const rebuild = async (change) => {
+    const key = rand(32), iv = rand(12), slots = {};
+    const ct = await crypto.subtle.encrypt({name: 'AES-GCM', iv}, await aes(key, ['encrypt']), SESSION.plain);
+    for (const [role, slot] of Object.entries(VAULT.slots)) if (role !== 'staff') slots[role] = await rewrap(slot, key);
+    if (change.staff) slots.staff = await makeSlot(change.staff, key);
+    else if (change.staff === undefined && VAULT.slots.staff) slots.staff = await rewrap(VAULT.slots.staff, key);
+    return {key, vault: {...VAULT, content: {iv: b64(iv), ct: b64(ct)}, slots, updated: new Date().toISOString()}};
+  };
+  const github = async (method, body) => {
+    const r = repo();
+    const url = 'https://api.github.com/repos/' + encodeURIComponent(r.owner) + '/' + encodeURIComponent(r.repo) + '/contents/' + CFG.path + (method === 'GET' ? '?ref=' + encodeURIComponent(r.branch) : '');
+    let res;
+    try { res = await fetch(url, {method, cache: 'no-store', headers: {'Authorization': 'Bearer ' + token(), 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'Content-Type': 'application/json'}, body: body ? JSON.stringify({...body, branch: r.branch}) : undefined}); }
+    catch (e) { const n = new Error('offline'); n.code = 'offline'; throw n; }
+    if (!res.ok) { const n = new Error('github ' + res.status); n.code = res.status; throw n; }
+    return res.json();
+  };
+  const save = async (change, message) => {
+    if (!token()) { const n = new Error('token'); n.code = 'token'; throw n; }
+    const live = await github('GET');
+    const current = JSON.parse(dec.decode(bytes(String(live.content || '').replace(/\s/g, ''))));
+    if (!current.content || current.content.iv !== VAULT.content.iv) { const n = new Error('stale'); n.code = 'stale'; throw n; }
+    const next = await rebuild(change);
+    await github('PUT', {message, sha: live.sha, content: b64(enc.encode(JSON.stringify(next.vault)))});
+    VAULT = next.vault; SESSION.key = next.key; keep();
+    if (change.staff) { try { await openSlot(change.staff, VAULT.slots.staff, VAULT); } catch (e) { const n = new Error('check'); n.code = 'check'; throw n; } }
+  };
+  let watching = 0;
+  const watch = async () => {
+    const mine = ++watching, iv = VAULT.content.iv, began = Date.now();
+    say('liveMsg', 'Saved on GitHub. Other browsers get it once GitHub hands out the new version, usually within a minute. This line will say when.');
+    while (mine === watching && Date.now() - began < 15 * 60 * 1000) {
+      const seen = await Promise.all(copies(false));
+      if (mine !== watching) return;
+      if (seen.some((v) => v && v.content.iv === iv)) { say('liveMsg', 'Live for other browsers since ' + new Date().toLocaleTimeString(undefined, {hour: 'numeric', minute: '2-digit'}) + '.', 'good'); return; }
+      await new Promise((done) => setTimeout(done, 20000));
+    }
+    if (mine === watching) say('liveMsg', 'It is saved, but GitHub has not handed out the new version after 15 minutes. Try the password again later.', 'bad');
+  };
+  const why = (e) => {
+    const c = e && e.code;
+    if (c === 'token') return 'This browser has no GitHub token yet. Add one under Saving to GitHub, below.';
+    if (c === 'stale') return 'The calendar was updated after you opened this page. Reload, sign in again, then save.';
+    if (c === 'offline') return 'Could not reach GitHub. Check the connection and try again.';
+    if (c === 401) return 'GitHub did not accept this browser\'s token. Paste a working one under Saving to GitHub, below.';
+    if (c === 403 || c === 404) return 'GitHub refused the save. The token needs Contents read and write on the dusc-board repository.';
+    if (c === 409 || c === 422) return 'The page changed while you were saving. Reload and try again.';
+    if (c === 'check') return 'It was saved, but the new password did not pass the check that it opens the page. Save it again.';
+    return 'The save did not go through. Nothing was changed.';
+  };
+
+  // ---- drawing. Every word from the workbook is set as text, never as markup.
+  const h = (tag, props, ...kids) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(props || {})) {
+      if (v == null || v === false) continue;
+      if (k === 'class') n.className = v; else if (k.slice(0, 2) === 'on') n.addEventListener(k.slice(2), v); else n.setAttribute(k, v === true ? '' : String(v));
+    }
+    for (const c of kids.flat(Infinity)) if (c != null && c !== false && c !== '') n.append(c instanceof Node ? c : document.createTextNode(String(c)));
+    return n;
+  };
+  const D = (iso) => new Date(iso + 'T12:00:00Z');
+  const fmt = (iso, o) => new Intl.DateTimeFormat('en-US', {timeZone: 'UTC', ...o}).format(D(iso));
+  const addDays = (iso, n) => new Date(D(iso).getTime() + n * 864e5).toISOString().slice(0, 10);
+  const between = (a, b) => Math.round((D(a) - D(b)) / 864e5);
+  const todayNY = () => { try { return new Intl.DateTimeFormat('en-CA', {timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date()); } catch (e) { return new Date().toISOString().slice(0, 10); } };
+  let TODAY = todayNY();
+  const md = (iso, year) => fmt(iso, year ? {month: 'short', day: 'numeric', year: 'numeric'} : {month: 'short', day: 'numeric'});
+  const wd = (iso) => fmt(iso, {weekday: 'short'});
+  const monthName = (iso) => fmt(iso, {month: 'long', year: 'numeric'});
+  const span = (s, e, year) => {
+    if (s === e) return wd(s) + ', ' + md(s, year);
+    if (s.slice(0, 7) === e.slice(0, 7)) return md(s) + ' – ' + fmt(e, {day: 'numeric'}) + (year ? ', ' + s.slice(0, 4) : '');
+    return md(s, year && between(e, s) > 45) + ' – ' + md(e, year);      // a short span over New Year needs the year once
+  };
+  const PROG = {'Academy': 's-academy', 'Rec League': 's-rec', 'Classes': 's-classes', 'Camps': 's-camps', 'Events': 's-events'};
+  const SOFT = {'review': 1, 'estimate': 1, 'to schedule': 1, 'draft': 1, 'tentative': 1};
+  const S = {tab: 'dates', team: '', program: '', status: '', when: 'up', q: '', notes: false, pTeam: '', pStatus: '', pq: ''};
+  const words = (q) => q.toLowerCase().split(/\s+/).filter(Boolean);
+  const hit = (hay, ws) => ws.every((w) => hay.includes(w));
+  const chip = (label, n, on, click) => h('button', {type: 'button', class: 'chip', 'aria-pressed': on ? 'true' : 'false', onclick: click}, label, h('span', {class: 'n'}, n));
+  const group = (title, rows, cls) => h('section', {class: 'month' + (cls ? ' ' + cls : '')}, h('h2', null, title, h('span', {class: 'n'}, rows.length)), rows);
+  const fold = (title, rows, lead) => h('details', {class: 'fold'}, h('summary', null, title, h('span', {class: 'n'}, rows.length)), lead ? h('p', {class: 'lead'}, lead) : null, rows);
+  const byMonth = (items, key, draw) => { const out = []; let cur = '', box = []; for (const it of items) { const m = it[key].slice(0, 7); if (m !== cur) { if (box.length) out.push(group(monthName(cur + '-01'), box)); cur = m; box = []; } box.push(draw(it)); } if (box.length) out.push(group(monthName(cur + '-01'), box)); return out; };
+
+  const dateRow = (d) => {
+    const off = d.st.toLowerCase() === 'cancelled', past = d.s && d.e < TODAY, now = d.s && d.s <= TODAY && d.e >= TODAY;
+    const farYear = d.s && d.s.slice(0, 4) !== d.e.slice(0, 4);
+    const when = d.s ? [span(d.s, d.e, farYear), d.s !== d.e ? h('small', null, wd(d.s) + ' to ' + wd(d.e)) : null] : [d.tg || 'No date yet'];
+    const notes = S.notes ? [d.fam ? h('div', {class: 'nt'}, h('b', null, 'Families see: '), d.fam) : null, d.no ? h('div', {class: 'nt'}, d.no) : null,
+      d.pe ? h('div', {class: 'nt'}, h('b', null, 'People: '), d.pe) : null, d.s && d.tg ? h('div', {class: 'nt'}, h('b', null, 'Target: '), d.tg) : null, d.so ? h('div', {class: 'nt'}, h('b', null, 'Source: '), d.so) : null] : null;
+    return h('article', {class: 'ev' + (off ? ' off' : '') + (past ? ' past' : '') + (now ? ' now' : '')},
+      h('div', {class: 'd'}, when),
+      h('div', {class: 'b'}, h('div', {class: 'tt'}, d.ev),
+        h('div', {class: 'me'}, h('span', {class: 'sec'}, h('span', {class: 'dot ' + (PROG[d.pr] || '')}), [d.pr, d.gr].filter(Boolean).join(' · ')), d.ty ? h('span', null, d.ty) : null,
+          d.st ? h('span', {class: 'badge' + (SOFT[d.st.toLowerCase()] ? ' warn' : '')}, d.st) : null, d.ow ? h('span', null, 'Owner: ' + d.ow) : null,
+          d.au.length ? h('span', {class: 'aud'}, d.au.map((a) => h('span', null, a))) : null), notes));
+  };
+  const drawDates = () => {
+    const ws = words(S.q);
+    const base = DATA.dates.filter((d) => (!S.program || d.pr === S.program) && (!S.status || d.st === S.status) && (!ws.length || hit(d._h, ws)) &&
+      (S.when === 'all' || (S.when === 'up' ? (!d.s || d.e >= TODAY) : (d.s && d.e < TODAY))));
+    el('teamChips').replaceChildren(chip('All teams', base.length, !S.team, () => { S.team = ''; draw(); }), ...DATA.teams.map((t) => chip(t, base.filter((d) => d.au.includes(t)).length, S.team === t, () => { S.team = S.team === t ? '' : t; draw(); })));
+    const rows = base.filter((d) => !S.team || d.au.includes(S.team)), dated = rows.filter((d) => d.s), undated = rows.filter((d) => !d.s), out = [];
+    if (S.when === 'past') dated.reverse();
+    const under = S.when === 'up' ? dated.filter((d) => d.s < TODAY) : [], rest = S.when === 'up' ? dated.filter((d) => d.s >= TODAY) : dated;
+    if (under.length) out.push(group('Under way', under.map(dateRow)));
+    out.push(...byMonth(rest, 's', dateRow));
+    if (!dated.length) out.push(h('p', {class: 'empty'}, undated.length ? 'No dated rows match. The ones without a date are below.' : 'Nothing matches these filters.'));
+    if (undated.length) { const f = fold('No date yet', undated.map(dateRow), 'Rows the workbook holds without a date. The left column shows the target, where one is set.'); if (!dated.length) f.open = true; out.push(f); }
+    el('list').replaceChildren(...out);
+  };
+
+  const PSTAT = ['Overdue', 'Due in 2 weeks', 'Upcoming', 'No date yet', 'Done'];
+  const pstatus = (p) => p.done ? 'Done' : !p.due ? 'No date yet' : p.due < addDays(TODAY, -30) ? 'Past' : p.due < TODAY ? 'Overdue' : p.due <= addDays(TODAY, 14) ? 'Due in 2 weeks' : 'Upcoming';
+  const planRow = (p, year) => {
+    const st = pstatus(p), k = p.kid ? DATA._byId[p.kid] : null, n = p.due ? between(p.due, TODAY) : null;
+    const rel = n == null ? '' : n === 0 ? 'today' : n > 0 ? 'in ' + n + (n === 1 ? ' day' : ' days') : -n + (n === -1 ? ' day' : ' days') + (p.done ? ' ago' : ' late');
+    const lead = p.lead == null ? '' : (p.lead === 0 ? 'On the day' : Math.abs(p.lead) + (Math.abs(p.lead) === 1 ? ' day ' : ' days ') + (p.lead > 0 ? 'before' : 'after')) + (p.basis === 'End' ? ' it ends' : '');
+    const forWhat = k ? [k.ev, k.gr && !k.ev.toLowerCase().includes(k.gr.toLowerCase()) ? ' · ' + k.gr : '', k.s ? ' (' + md(p.basis === 'End' ? k.e : k.s, true) + ')' : ' (no date yet)'].join('') : '';
+    return h('article', {class: 'ev' + (st === 'Overdue' ? ' late' : '') + (st === 'Done' || st === 'Past' ? ' past' : '') + (n === 0 && !p.done ? ' now' : '')},
+      h('div', {class: 'd'}, p.due ? [wd(p.due) + ', ' + md(p.due, year === true && p.due.slice(0, 4) !== TODAY.slice(0, 4)), h('small', null, rel)] : 'No date yet'),
+      h('div', {class: 'b'}, h('div', {class: 'tt'}, p.cp),
+        h('div', {class: 'me'}, p.team ? h('span', {class: 'aud'}, h('span', null, p.team)) : null,
+          h('span', {class: 'badge' + (st === 'Overdue' ? ' bad' : st === 'Due in 2 weeks' ? ' warn' : st === 'Done' ? ' ok' : '')}, st === 'Past' ? 'More than 30 days past' : st),
+          p.ow ? h('span', null, 'Owner: ' + p.ow) : null, lead ? h('span', null, lead) : null),
+        forWhat ? h('div', {class: 'nt'}, h('b', null, 'For: '), forWhat) : null, p.no ? h('div', {class: 'nt'}, p.no) : null));
+  };
+  const drawPlan = () => {
+    const ws = words(S.pq), searched = DATA.plan.filter((p) => !ws.length || hit(p._h, ws));
+    const seen = new Set(DATA.plan.map((p) => p.team).filter(Boolean)), teams = DATA.teams.filter((t) => seen.has(t)).concat([...seen].filter((t) => !DATA.teams.includes(t)));
+    el('planTeams').replaceChildren(chip('All teams', searched.length, !S.pTeam, () => { S.pTeam = ''; draw(); }), ...teams.map((t) => chip(t, searched.filter((p) => p.team === t).length, S.pTeam === t, () => { S.pTeam = S.pTeam === t ? '' : t; draw(); })));
+    const mine = searched.filter((p) => !S.pTeam || p.team === S.pTeam), by = {};
+    for (const p of mine) (by[pstatus(p)] = by[pstatus(p)] || []).push(p);
+    const tone = {'Overdue': 't-bad', 'Due in 2 weeks': 't-warn', 'Done': 't-ok'};
+    el('tiles').replaceChildren(...PSTAT.map((s) => h('button', {type: 'button', class: 'tile ' + (tone[s] || ''), 'aria-pressed': S.pStatus === s ? 'true' : 'false', onclick: () => { S.pStatus = S.pStatus === s ? '' : s; draw(); }}, h('b', null, (by[s] || []).length), h('span', null, s))));
+    const out = [], get = (s) => by[s] || [];
+    if (S.pStatus) {
+      const rows = get(S.pStatus);
+      if (!rows.length) out.push(h('p', {class: 'empty'}, 'Nothing here.'));
+      else if (S.pStatus === 'No date yet') out.push(group('No date yet', rows.map((p) => planRow(p))));
+      else if (S.pStatus === 'Overdue') out.push(group('Overdue', rows.map((p) => planRow(p, true)), 'm-bad'));
+      else out.push(...byMonth(rows, 'due', planRow));
+    } else {
+      if (get('Overdue').length) out.push(group('Overdue', get('Overdue').map((p) => planRow(p, true)), 'm-bad'));
+      if (get('Due in 2 weeks').length) out.push(group('Due in the next 2 weeks', get('Due in 2 weeks').map((p) => planRow(p, true)), 'm-warn'));
+      out.push(...byMonth(get('Upcoming'), 'due', planRow));
+      if (!get('Overdue').length && !get('Due in 2 weeks').length && !get('Upcoming').length) out.push(h('p', {class: 'empty'}, 'No open checkpoints with a date match.'));
+      if (get('No date yet').length) out.push(fold('No date yet', get('No date yet').map((p) => planRow(p)), 'These wait on a key date that has no date in the workbook. They get a due date as soon as it does.'));
+      if (get('Done').length) out.push(fold('Done', get('Done').map((p) => planRow(p, true))));
+      if (get('Past').length) out.push(fold('More than 30 days past', get('Past').map((p) => planRow(p, true)), 'Not marked done, and due more than 30 days ago.'));
+    }
+    el('list').replaceChildren(...out);
+  };
+  const draw = () => {
+    const plan = S.tab === 'plan';
+    el('tabDates').setAttribute('aria-pressed', plan ? 'false' : 'true'); el('tabPlan').setAttribute('aria-pressed', plan ? 'true' : 'false');
+    el('barDates').hidden = plan; el('barPlan').hidden = !plan;
+    el('tabNote').textContent = plan ? 'Prep steps counted back from each key date. To mark one done, put Y in the Done column of the workbook\'s Planning tab.' : 'Every team\'s key dates. To change one, edit the workbook; this page follows by the next morning.';
+    document.querySelectorAll('#whenSeg button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.w === S.when ? 'true' : 'false'));
+    if (plan) drawPlan(); else drawDates();
+  };
+  const fill = (sel, first, values, picked) => { sel.replaceChildren(h('option', {value: ''}, first), ...values.map((v) => h('option', {value: v, selected: v === picked}, v))); };
+  const load = (plainBytes) => {
+    const p = JSON.parse(dec.decode(plainBytes));
+    if (!p || !Array.isArray(p.dates) || !Array.isArray(p.plan)) throw new Error('data');
+    const s = (v) => (v == null ? '' : String(v));
+    p.teams = Array.isArray(p.teams) ? p.teams.map(s) : [];
+    p.dates = p.dates.map((d) => ({id: s(d.id), s: s(d.s), e: s(d.e) || s(d.s), ev: s(d.ev), pr: s(d.pr), gr: s(d.gr), ty: s(d.ty), st: s(d.st), ow: s(d.ow), fam: s(d.fam), tg: s(d.tg), pe: s(d.pe), no: s(d.no), so: s(d.so), au: Array.isArray(d.au) ? d.au.map(s) : []}));
+    p.plan = p.plan.map((c) => ({due: s(c.due), cp: s(c.cp), team: s(c.team), kid: s(c.kid), lead: typeof c.lead === 'number' ? c.lead : null, basis: c.basis === 'End' ? 'End' : 'Start', done: c.done === true, ow: s(c.ow), no: s(c.no)}));
+    p._byId = {}; for (const d of p.dates) { p._byId[d.id] = d; d._h = [d.ev, d.pr, d.gr, d.ty, d.st, d.ow, d.fam, d.tg, d.pe, d.no, d.au.join(' ')].join(' \n').toLowerCase(); }
+    for (const c of p.plan) { const k = p._byId[c.kid]; c._h = [c.cp, c.team, c.ow, c.no, k ? k.ev + ' ' + k.gr + ' ' + k.pr : ''].join(' \n').toLowerCase(); }
+    DATA = p;
+    fill(el('fProgram'), 'All programs', [...new Set(p.dates.map((d) => d.pr).filter(Boolean))].sort(), S.program);
+    fill(el('fStatus'), 'Any status', [...new Set(p.dates.map((d) => d.st).filter(Boolean))].sort(), S.status);
+    const link = el('wbLink'); if (typeof p.workbook === 'string' && /^https:\/\/(drive|docs)\.google\.com\//.test(p.workbook)) { link.href = p.workbook; link.hidden = false; } else link.hidden = true;
+  };
+  const when = (iso) => { try { return new Date(iso).toLocaleString(undefined, {year: 'numeric', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'}); } catch (e) { return ''; } };
+  const header = () => {
+    el('subline').textContent = 'Private. ' + DATA.dates.length + ' key dates, ' + DATA.plan.length + ' checkpoints.' + (VAULT.dataUpdated ? ' Updated ' + when(VAULT.dataUpdated) + '.' : '');
+    el('foot').textContent = 'For DUSC staff only: please do not forward this page\'s password. Dates come from the master calendar workbook and are checked every morning. ' + (SESSION.role === 'admin' ? 'Admin access.' : 'Staff access.');
+  };
+
+  // ---- the page
+  const keep = () => { try { sessionStorage.setItem(KEPT, JSON.stringify({role: SESSION.role, key: b64(SESSION.key), iv: VAULT.content.iv})); } catch (e) { /* private window: ask again next time */ } };
+  const forget = () => { try { sessionStorage.removeItem(KEPT); } catch (e) { /* nothing kept */ } };
+  const status = () => {
+    const s = VAULT.slots.staff;
+    el('staffStatus').textContent = s ? 'A staff password is set. Last changed ' + when(s.set) + '.' : 'No staff password yet. Only your admin password opens this page.';
+    el('staffOff').hidden = !s; el('staffOff').textContent = 'Turn off staff access'; el('staffOff').dataset.sure = '';
+    const t = token();
+    el('tokenStatus').textContent = t ? 'This browser is connected to GitHub with the Action Board\'s token, so saving works here.' : 'This browser has no GitHub token, so it cannot save. Paste one here, or use the browser where the Action Board is connected.';
+    el('tokenBox').hidden = !!t;
+  };
+  const show = (session) => {
+    load(session.plain);
+    SESSION = session;
+    el('gate').hidden = true; el('app').hidden = false;
+    el('adminOpen').hidden = session.role !== 'admin';
+    if (location.hash === '#planning') S.tab = 'plan';
+    header(); draw();
+  };
+  let checked = Date.now();
+  const refresh = async () => {      // a tab left open picks up the morning's update without asking for the password again
+    if (!SESSION || !SESSION.priv) return;
+    try {
+      const v = await loadVault();
+      if (v.content.iv === VAULT.content.iv) return;
+      const slot = v.slots[SESSION.role]; if (!slot || slot.pk !== SESSION.pk) return;
+      const key = await unwrap(SESSION.priv, slot.wk), bytesNow = await openContent(v, key);
+      load(bytesNow); VAULT = v; SESSION.key = key; SESSION.plain = bytesNow; keep(); header(); draw();
+    } catch (e) { /* keep what is on screen */ }
+  };
+  const busy = (btn, on, label) => { btn.disabled = on; if (label) btn.textContent = label; };
+  const act = async (btn, idle, working, change, message, done) => {
+    busy(btn, true, working); say('staffMsg', '');
+    try { await save(change, message); say('staffMsg', done, 'good'); el('staffPw').value = ''; status(); watch(); }
+    catch (e) { say('staffMsg', why(e), 'bad'); if (e && (e.code === 'token' || e.code === 401)) { el('tokenBox').hidden = false; } }
+    busy(btn, false, idle);
+  };
+
+  if (!(window.crypto && crypto.subtle)) { say('gateMsg', 'This browser cannot open the page. Try a current version of Chrome, Safari, Edge or Firefox.', 'bad'); return; }
+  el('lock').addEventListener('click', async () => { forget(); await device.drop(); location.reload(); });
+  el('adminOpen').addEventListener('click', () => { const a = el('admin'); a.hidden = !a.hidden; if (!a.hidden) { status(); a.scrollIntoView({behavior: 'smooth', block: 'start'}); } });
+  el('tabDates').addEventListener('click', () => { S.tab = 'dates'; try { history.replaceState(null, '', '#dates'); } catch (e) { /* no history here */ } draw(); });
+  el('tabPlan').addEventListener('click', () => { S.tab = 'plan'; try { history.replaceState(null, '', '#planning'); } catch (e) { /* no history here */ } draw(); });
+  el('qDates').addEventListener('input', (ev) => { S.q = ev.target.value; drawDates(); });
+  el('qPlan').addEventListener('input', (ev) => { S.pq = ev.target.value; drawPlan(); });
+  el('fProgram').addEventListener('change', (ev) => { S.program = ev.target.value; drawDates(); });
+  el('fStatus').addEventListener('change', (ev) => { S.status = ev.target.value; drawDates(); });
+  el('showNotes').addEventListener('change', (ev) => { S.notes = ev.target.checked; drawDates(); });
+  document.querySelectorAll('#whenSeg button').forEach((b) => b.addEventListener('click', () => { S.when = b.dataset.w; draw(); }));
+  document.addEventListener('visibilitychange', () => { if (document.hidden || !SESSION) return; const t = todayNY(); if (t !== TODAY) { TODAY = t; draw(); } if (Date.now() - checked > 30 * 60 * 1000) { checked = Date.now(); refresh(); } });
+  el('staffSuggest').addEventListener('click', () => { const a = 'abcdefghjkmnpqrstuvwxyz23456789', r = rand(15); let s = ''; for (let i = 0; i < 15; i++) { s += a[r[i] % a.length]; if (i % 5 === 4 && i < 14) s += '-'; } el('staffPw').value = s; });
+  el('staffSave').addEventListener('click', () => {
+    const pw = plain(el('staffPw').value);
+    if (pw.length < 12) { say('staffMsg', 'Use at least 12 characters.', 'bad'); return; }
+    act(el('staffSave'), 'Save staff password', 'Saving', {staff: pw}, 'Staff calendar: set the staff password', 'Saved and checked: this password opens the page. Give it to staff. The old staff password stops, and your admin password has not changed.');
+  });
+  el('staffOff').addEventListener('click', () => {
+    const b = el('staffOff');
+    if (!b.dataset.sure) { b.dataset.sure = '1'; b.textContent = 'Press again to turn it off'; return; }
+    act(b, 'Turn off staff access', 'Saving', {staff: null}, 'Staff calendar: turn off staff access', 'Staff access is off. Only your admin password opens this page now.');
+  });
+  el('tokenSave').addEventListener('click', () => { const t = el('token').value.trim(); if (!t) return; try { localStorage.setItem(CFG.tokenKey, t); } catch (e) { /* cannot keep it */ } el('token').value = ''; status(); });
+  el('gateForm').addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    if (!VAULT) return;
+    busy(el('go'), true, 'Opening'); say('gateMsg', '');
+    let s;
+    try { s = await unlock(el('pw').value); }
+    catch (e) { say('gateMsg', 'That password did not open it. Check for a typo and try again. A password saved in the last minute or two may not be live yet: reload and try once more.', 'bad'); busy(el('go'), false, 'Open'); el('pw').select(); return; }
+    try { el('pw').value = ''; show(s); keep(); if (el('remember').checked) await device.put({role: s.role, pk: s.pk, priv: s.priv}); }
+    catch (e) { say('gateMsg', 'The page opened but could not be drawn. Reload and try again.', 'bad'); busy(el('go'), false, 'Open'); }
+  });
+  (async () => {
+    try { VAULT = await loadVault(); } catch (e) { say('gateMsg', 'The page could not load. Check the connection and reload.', 'bad'); return; }
+    if (VAULT.dataUpdated) { el('gateDate').textContent = 'Calendar last updated ' + when(VAULT.dataUpdated) + '.'; el('gateDate').hidden = false; }
+    let kept = null;
+    try { kept = JSON.parse(sessionStorage.getItem(KEPT) || 'null'); } catch (e) { kept = null; }
+    const rec = await device.get();
+    const mine = rec && rec.priv && VAULT.slots[rec.role] && VAULT.slots[rec.role].pk === rec.pk ? rec : null;
+    if (rec && !mine) await device.drop();
+    if (kept && kept.iv === VAULT.content.iv && ROLES.includes(kept.role)) {
+      try { const key = bytes(kept.key); show({role: kept.role, key, plain: await openContent(VAULT, key), priv: mine && mine.role === kept.role ? mine.priv : null, pk: mine ? mine.pk : null}); return; } catch (e) { forget(); }
+    }
+    if (mine) {
+      try { const key = await unwrap(mine.priv, VAULT.slots[mine.role].wk); show({role: mine.role, key, priv: mine.priv, pk: mine.pk, plain: await openContent(VAULT, key)}); keep(); return; } catch (e) { await device.drop(); }
+    }
+    busy(el('go'), false); el('pw').focus();
+  })();
+})();
+</script>
+</body>
+</html>
