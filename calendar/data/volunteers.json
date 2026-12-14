@@ -1,0 +1,228 @@
+{
+ "events": [
+  {
+   "id": "1003",
+   "section": "General",
+   "group": "",
+   "title": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07",
+   "tentative": false,
+   "order": 0
+  },
+  {
+   "id": "1005",
+   "section": "General",
+   "group": "",
+   "title": "Rosh Hashanah (begins at sundown Sep 11)",
+   "start": "2026-09-11",
+   "end": "2026-09-13",
+   "tentative": false,
+   "order": 1
+  },
+  {
+   "id": "1008",
+   "section": "Rec League",
+   "group": "Fall 2026",
+   "title": "Rec League: fall opening day",
+   "start": "2026-09-12",
+   "end": "2026-09-13",
+   "tentative": false,
+   "order": 2
+  },
+  {
+   "id": "1014",
+   "section": "General",
+   "group": "",
+   "title": "Halloween",
+   "start": "2026-10-31",
+   "end": "2026-10-31",
+   "tentative": false,
+   "order": 3
+  },
+  {
+   "id": "1016",
+   "section": "General",
+   "group": "",
+   "title": "NYC Marathon; daylight saving time ends",
+   "start": "2026-11-01",
+   "end": "2026-11-01",
+   "tentative": false,
+   "order": 4
+  },
+  {
+   "id": "1017",
+   "section": "Rec League",
+   "group": "Fall 2026",
+   "title": "NYC Marathon: check road closures and field access for Sunday games",
+   "start": "2026-11-01",
+   "end": "2026-11-01",
+   "tentative": false,
+   "order": 5
+  },
+  {
+   "id": "1020",
+   "section": "General",
+   "group": "",
+   "title": "Diwali",
+   "start": "2026-11-08",
+   "end": "2026-11-08",
+   "tentative": false,
+   "order": 6
+  },
+  {
+   "id": "1027",
+   "section": "Rec League",
+   "group": "Fall 2026",
+   "title": "Rec League: rain-out make-up date",
+   "start": "2026-11-21",
+   "end": "2026-11-21",
+   "tentative": false,
+   "order": 7
+  },
+  {
+   "id": "1028",
+   "section": "Rec League",
+   "group": "Fall 2026",
+   "title": "Rec League: rain-out make-up date",
+   "start": "2026-11-22",
+   "end": "2026-11-22",
+   "tentative": false,
+   "order": 8
+  },
+  {
+   "id": "1036",
+   "section": "General",
+   "group": "",
+   "title": "Hanukkah (begins at sundown Dec 4)",
+   "start": "2026-12-04",
+   "end": "2026-12-12",
+   "tentative": false,
+   "order": 9
+  },
+  {
+   "id": "1037",
+   "section": "Rec League",
+   "group": "Fall 2026",
+   "title": "Rec League: rain-out make-up date",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "tentative": false,
+   "order": 10
+  },
+  {
+   "id": "1063",
+   "section": "General",
+   "group": "",
+   "title": "Lunar New Year",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "tentative": false,
+   "order": 11
+  },
+  {
+   "id": "1064",
+   "section": "General",
+   "group": "",
+   "title": "Ramadan (approx.; dates depend on moon sighting)",
+   "start": "2027-02-08",
+   "end": "2027-03-08",
+   "tentative": false,
+   "order": 12
+  },
+  {
+   "id": "1078",
+   "section": "General",
+   "group": "",
+   "title": "Daylight saving time begins",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "tentative": false,
+   "order": 13
+  },
+  {
+   "id": "1088",
+   "section": "General",
+   "group": "",
+   "title": "Easter",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "tentative": false,
+   "order": 14
+  },
+  {
+   "id": "1090",
+   "section": "General",
+   "group": "",
+   "title": "NYC Parks spring/summer permit season begins",
+   "start": "2027-04-01",
+   "end": "2027-04-01",
+   "tentative": false,
+   "order": 15
+  },
+  {
+   "id": "1096",
+   "section": "General",
+   "group": "",
+   "title": "Passover (begins at sundown Apr 21)",
+   "start": "2027-04-21",
+   "end": "2027-04-29",
+   "tentative": false,
+   "order": 16
+  },
+  {
+   "id": "1110",
+   "section": "General",
+   "group": "",
+   "title": "Mother’s Day",
+   "start": "2027-05-09",
+   "end": "2027-05-09",
+   "tentative": false,
+   "order": 17
+  },
+  {
+   "id": "1118",
+   "section": "General",
+   "group": "",
+   "title": "Memorial Day: schools closed",
+   "start": "2027-05-31",
+   "end": "2027-05-31",
+   "tentative": false,
+   "order": 18
+  },
+  {
+   "id": "1131",
+   "section": "General",
+   "group": "",
+   "title": "Juneteenth (federal holiday observed; Jun 19 is a Saturday)",
+   "start": "2027-06-18",
+   "end": "2027-06-18",
+   "tentative": false,
+   "order": 19
+  },
+  {
+   "id": "1132",
+   "section": "General",
+   "group": "",
+   "title": "Father’s Day",
+   "start": "2027-06-20",
+   "end": "2027-06-20",
+   "tentative": false,
+   "order": 20
+  },
+  {
+   "id": "1154",
+   "section": "General",
+   "group": "",
+   "title": "Labor Day",
+   "start": "2027-09-06",
+   "end": "2027-09-06",
+   "tentative": false,
+   "order": 21
+  }
+ ],
+ "meta": {
+  "total": 22,
+  "updatedAt": "2026-12-14T03:06:11Z"
+ }
+}

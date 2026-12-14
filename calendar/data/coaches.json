@@ -1,0 +1,1108 @@
+{
+ "events": [
+  {
+   "id": "1001",
+   "section": "General",
+   "group": "",
+   "title": "2026–27 seasonal year begins (age groups now by school year)",
+   "start": "2026-08-01",
+   "end": "2026-08-01",
+   "tentative": false,
+   "order": 0
+  },
+  {
+   "id": "1002",
+   "section": "Academy",
+   "group": "MLS NEXT (U13-U19 HG)",
+   "title": "MLS NEXT league season begins",
+   "start": "2026-09-05",
+   "end": "2026-09-05",
+   "tentative": false,
+   "order": 1
+  },
+  {
+   "id": "1003",
+   "section": "General",
+   "group": "",
+   "title": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07",
+   "tentative": false,
+   "order": 2
+  },
+  {
+   "id": "1004",
+   "section": "General",
+   "group": "",
+   "title": "NYC public schools: first day",
+   "start": "2026-09-10",
+   "end": "2026-09-10",
+   "tentative": false,
+   "order": 3
+  },
+  {
+   "id": "1005",
+   "section": "General",
+   "group": "",
+   "title": "Rosh Hashanah (begins at sundown Sep 11)",
+   "start": "2026-09-11",
+   "end": "2026-09-13",
+   "tentative": false,
+   "order": 4
+  },
+  {
+   "id": "1006",
+   "section": "Academy",
+   "group": "Girls Academy (U11/U12 Inspire & U13/U14 GA)",
+   "title": "Girls Academy league season begins",
+   "start": "2026-09-12",
+   "end": "2026-09-12",
+   "tentative": false,
+   "order": 5
+  },
+  {
+   "id": "1007",
+   "section": "Academy",
+   "group": "MLS NEXT Tier 2, EDP, CJSL, NY Club Soccer teams",
+   "title": "League season begins (MLS NEXT Tier 2, EDP, CJSL, NY Club Soccer)",
+   "start": "2026-09-12",
+   "end": "2026-09-12",
+   "tentative": false,
+   "order": 6
+  },
+  {
+   "id": "1008",
+   "section": "Rec League",
+   "group": "Fall 2026",
+   "title": "Rec League: fall opening day",
+   "start": "2026-09-12",
+   "end": "2026-09-13",
+   "tentative": false,
+   "order": 7
+  },
+  {
+   "id": "1009",
+   "section": "Classes",
+   "group": "Fall 2026",
+   "title": "Fall classes begin",
+   "start": "2026-09-12",
+   "end": "2026-09-13",
+   "tentative": false,
+   "order": 8
+  },
+  {
+   "id": "1010",
+   "section": "General",
+   "group": "",
+   "title": "Yom Kippur: NYC schools closed",
+   "start": "2026-09-21",
+   "end": "2026-09-21",
+   "tentative": false,
+   "order": 9
+  },
+  {
+   "id": "1011",
+   "section": "Academy",
+   "group": "All non MLS Next HG teams",
+   "title": "Fall tournaments (one row per team per event)",
+   "start": "2026-10-09",
+   "end": "2026-10-12",
+   "tentative": false,
+   "order": 10
+  },
+  {
+   "id": "1012",
+   "section": "Academy",
+   "group": "MLS NEXT",
+   "title": "Talent ID (New York market)",
+   "start": "2026-10-09",
+   "end": "2026-10-12",
+   "tentative": false,
+   "order": 11
+  },
+  {
+   "id": "1013",
+   "section": "General",
+   "group": "",
+   "title": "Italian Heritage / Indigenous Peoples’ Day: NYC schools closed",
+   "start": "2026-10-12",
+   "end": "2026-10-12",
+   "tentative": false,
+   "order": 12
+  },
+  {
+   "id": "1014",
+   "section": "General",
+   "group": "",
+   "title": "Halloween",
+   "start": "2026-10-31",
+   "end": "2026-10-31",
+   "tentative": false,
+   "order": 13
+  },
+  {
+   "id": "1016",
+   "section": "General",
+   "group": "",
+   "title": "NYC Marathon; daylight saving time ends",
+   "start": "2026-11-01",
+   "end": "2026-11-01",
+   "tentative": false,
+   "order": 14
+  },
+  {
+   "id": "1018",
+   "section": "General",
+   "group": "",
+   "title": "Election Day: NYC schools fully remote",
+   "start": "2026-11-03",
+   "end": "2026-11-03",
+   "tentative": false,
+   "order": 15
+  },
+  {
+   "id": "1019",
+   "section": "General",
+   "group": "",
+   "title": "Parent-teacher conferences, 3-hour early dismissal (elementary)",
+   "start": "2026-11-05",
+   "end": "2026-11-05",
+   "tentative": false,
+   "order": 16
+  },
+  {
+   "id": "1020",
+   "section": "General",
+   "group": "",
+   "title": "Diwali",
+   "start": "2026-11-08",
+   "end": "2026-11-08",
+   "tentative": false,
+   "order": 17
+  },
+  {
+   "id": "1021",
+   "section": "General",
+   "group": "",
+   "title": "Veterans Day: NYC schools closed",
+   "start": "2026-11-11",
+   "end": "2026-11-11",
+   "tentative": false,
+   "order": 18
+  },
+  {
+   "id": "1022",
+   "section": "Camps",
+   "group": "One-day",
+   "title": "Veterans Day camp (one-day)",
+   "start": "2026-11-11",
+   "end": "2026-11-11",
+   "tentative": true,
+   "order": 19
+  },
+  {
+   "id": "1023",
+   "section": "General",
+   "group": "",
+   "title": "Parent-teacher conferences, 3-hour early dismissal (middle school)",
+   "start": "2026-11-12",
+   "end": "2026-11-12",
+   "tentative": false,
+   "order": 20
+  },
+  {
+   "id": "1024",
+   "section": "Major Events",
+   "group": "Donors and families",
+   "title": "Annual fundraiser / gala",
+   "start": "2026-11-12",
+   "end": "2026-11-12",
+   "tentative": false,
+   "order": 21
+  },
+  {
+   "id": "1026",
+   "section": "General",
+   "group": "",
+   "title": "Parent-teacher conferences, 3-hour early dismissal (high school)",
+   "start": "2026-11-20",
+   "end": "2026-11-20",
+   "tentative": false,
+   "order": 22
+  },
+  {
+   "id": "1027",
+   "section": "Rec League",
+   "group": "Fall 2026",
+   "title": "Rec League: rain-out make-up date",
+   "start": "2026-11-21",
+   "end": "2026-11-21",
+   "tentative": false,
+   "order": 23
+  },
+  {
+   "id": "1028",
+   "section": "Rec League",
+   "group": "Fall 2026",
+   "title": "Rec League: rain-out make-up date",
+   "start": "2026-11-22",
+   "end": "2026-11-22",
+   "tentative": false,
+   "order": 24
+  },
+  {
+   "id": "1029",
+   "section": "General",
+   "group": "",
+   "title": "Thanksgiving recess: NYC schools closed",
+   "start": "2026-11-26",
+   "end": "2026-11-27",
+   "tentative": false,
+   "order": 25
+  },
+  {
+   "id": "1030",
+   "section": "Classes",
+   "group": "All classes",
+   "title": "No classes: Thanksgiving",
+   "start": "2026-11-26",
+   "end": "2026-11-27",
+   "tentative": false,
+   "order": 26
+  },
+  {
+   "id": "1031",
+   "section": "Camps",
+   "group": "One-day",
+   "title": "Thanksgiving Friday camp (one-day, optional)",
+   "start": "2026-11-27",
+   "end": "2026-11-27",
+   "tentative": true,
+   "order": 27
+  },
+  {
+   "id": "1033",
+   "section": "Major Events",
+   "group": "Donors and families",
+   "title": "Giving Tuesday and year-end giving campaign",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "tentative": true,
+   "order": 28
+  },
+  {
+   "id": "1034",
+   "section": "Academy",
+   "group": "Girls Academy (GA U16/U17/U19)",
+   "title": "Girls Academy Winter Showcase, San Diego (invited teams)",
+   "start": "2026-12-02",
+   "end": "2026-12-07",
+   "tentative": false,
+   "order": 29
+  },
+  {
+   "id": "1035",
+   "section": "Academy",
+   "group": "MLS NEXT (U13-U19 HG & U19-U17 AD)",
+   "title": "MLS NEXT Fest, Mesa, AZ (invited teams)",
+   "start": "2026-12-02",
+   "end": "2026-12-13",
+   "tentative": false,
+   "order": 30
+  },
+  {
+   "id": "1036",
+   "section": "General",
+   "group": "",
+   "title": "Hanukkah (begins at sundown Dec 4)",
+   "start": "2026-12-04",
+   "end": "2026-12-12",
+   "tentative": false,
+   "order": 31
+  },
+  {
+   "id": "1037",
+   "section": "Rec League",
+   "group": "Fall 2026",
+   "title": "Rec League: rain-out make-up date",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "tentative": false,
+   "order": 32
+  },
+  {
+   "id": "1039",
+   "section": "Major Events",
+   "group": "Staff/Coaches/Board",
+   "title": "Holiday Party",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "tentative": false,
+   "order": 33
+  },
+  {
+   "id": "1041",
+   "section": "Academy",
+   "group": "All teams",
+   "title": "Academy: fall season ends; winter break from outdoor training",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "tentative": false,
+   "order": 34
+  },
+  {
+   "id": "1042",
+   "section": "General",
+   "group": "",
+   "title": "Winter recess: NYC schools closed (Christmas Fri, Dec 25; New Year’s Day Fri, Jan 1)",
+   "start": "2026-12-24",
+   "end": "2027-01-01",
+   "tentative": false,
+   "order": 35
+  },
+  {
+   "id": "1043",
+   "section": "Classes",
+   "group": "All classes",
+   "title": "Winter recess: no classes or holiday schedule",
+   "start": "2026-12-24",
+   "end": "2027-01-01",
+   "tentative": false,
+   "order": 36
+  },
+  {
+   "id": "1044",
+   "section": "Camps",
+   "group": "Holiday",
+   "title": "Winter break camp",
+   "start": "2026-12-28",
+   "end": "2026-12-31",
+   "tentative": true,
+   "order": 37
+  },
+  {
+   "id": "1049",
+   "section": "General",
+   "group": "",
+   "title": "NYC schools reopen",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "tentative": false,
+   "order": 38
+  },
+  {
+   "id": "1051",
+   "section": "Classes",
+   "group": "Winter 2027",
+   "title": "Winter classes begin (indoor)",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "tentative": false,
+   "order": 39
+  },
+  {
+   "id": "1052",
+   "section": "Academy",
+   "group": "All teams",
+   "title": "Academy: winter season starts",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "tentative": false,
+   "order": 40
+  },
+  {
+   "id": "1054",
+   "section": "General",
+   "group": "",
+   "title": "Martin Luther King Jr. Day: schools closed",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "tentative": false,
+   "order": 41
+  },
+  {
+   "id": "1055",
+   "section": "Classes",
+   "group": "All classes",
+   "title": "MLK Day: no class or make-up",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "tentative": false,
+   "order": 42
+  },
+  {
+   "id": "1056",
+   "section": "Camps",
+   "group": "One-day",
+   "title": "MLK Day camp (one-day)",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "tentative": true,
+   "order": 43
+  },
+  {
+   "id": "1058",
+   "section": "General",
+   "group": "",
+   "title": "Regents exams",
+   "start": "2027-01-26",
+   "end": "2027-01-29",
+   "tentative": false,
+   "order": 44
+  },
+  {
+   "id": "1061",
+   "section": "General",
+   "group": "",
+   "title": "Professional development day: high school and 6–12 students off",
+   "start": "2027-02-01",
+   "end": "2027-02-01",
+   "tentative": false,
+   "order": 45
+  },
+  {
+   "id": "1063",
+   "section": "General",
+   "group": "",
+   "title": "Lunar New Year",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "tentative": false,
+   "order": 46
+  },
+  {
+   "id": "1064",
+   "section": "General",
+   "group": "",
+   "title": "Ramadan (approx.; dates depend on moon sighting)",
+   "start": "2027-02-08",
+   "end": "2027-03-08",
+   "tentative": false,
+   "order": 47
+  },
+  {
+   "id": "1066",
+   "section": "General",
+   "group": "",
+   "title": "Midwinter recess: schools closed (Presidents’ Day Mon, Feb 15)",
+   "start": "2027-02-15",
+   "end": "2027-02-19",
+   "tentative": false,
+   "order": 48
+  },
+  {
+   "id": "1067",
+   "section": "Classes",
+   "group": "All classes",
+   "title": "Midwinter recess: no classes, or camp in place of class",
+   "start": "2027-02-15",
+   "end": "2027-02-19",
+   "tentative": false,
+   "order": 49
+  },
+  {
+   "id": "1068",
+   "section": "Camps",
+   "group": "Holiday",
+   "title": "Midwinter break camp",
+   "start": "2027-02-15",
+   "end": "2027-02-19",
+   "tentative": true,
+   "order": 50
+  },
+  {
+   "id": "1072",
+   "section": "General",
+   "group": "",
+   "title": "Parent-teacher conferences, 3-hour early dismissal (elementary)",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "tentative": false,
+   "order": 51
+  },
+  {
+   "id": "1073",
+   "section": "General",
+   "group": "",
+   "title": "Parent-teacher conferences, 3-hour early dismissal (middle school)",
+   "start": "2027-03-04",
+   "end": "2027-03-04",
+   "tentative": false,
+   "order": 52
+  },
+  {
+   "id": "1074",
+   "section": "Academy",
+   "group": "Girls Academy",
+   "title": "Girls Academy: spring season",
+   "start": "2027-03-06",
+   "end": "2027-05-22",
+   "tentative": false,
+   "order": 53
+  },
+  {
+   "id": "1075",
+   "section": "Academy",
+   "group": "MLS Next HG",
+   "title": "MLS NEXT: spring season",
+   "start": "2027-03-07",
+   "end": "2027-05-09",
+   "tentative": false,
+   "order": 54
+  },
+  {
+   "id": "1076",
+   "section": "General",
+   "group": "",
+   "title": "Eid al-Fitr: schools closed",
+   "start": "2027-03-09",
+   "end": "2027-03-09",
+   "tentative": false,
+   "order": 55
+  },
+  {
+   "id": "1077",
+   "section": "Camps",
+   "group": "One-day",
+   "title": "Eid al-Fitr camp (one-day)",
+   "start": "2027-03-09",
+   "end": "2027-03-09",
+   "tentative": true,
+   "order": 56
+  },
+  {
+   "id": "1078",
+   "section": "General",
+   "group": "",
+   "title": "Daylight saving time begins",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "tentative": false,
+   "order": 57
+  },
+  {
+   "id": "1080",
+   "section": "Camps",
+   "group": "Holiday",
+   "title": "Spring break camp",
+   "start": "2027-03-15",
+   "end": "2027-03-19",
+   "tentative": false,
+   "order": 58
+  },
+  {
+   "id": "1081",
+   "section": "General",
+   "group": "",
+   "title": "Parent-teacher conferences, 3-hour early dismissal (high school)",
+   "start": "2027-03-19",
+   "end": "2027-03-19",
+   "tentative": false,
+   "order": 59
+  },
+  {
+   "id": "1083",
+   "section": "Camps",
+   "group": "APP camp",
+   "title": "APP camp at Gansevoort (proposed)",
+   "start": "2027-03-22",
+   "end": "2027-03-25",
+   "tentative": true,
+   "order": 60
+  },
+  {
+   "id": "1084",
+   "section": "Camps",
+   "group": "Holiday",
+   "title": "Spring break camp",
+   "start": "2027-03-22",
+   "end": "2027-03-26",
+   "tentative": false,
+   "order": 61
+  },
+  {
+   "id": "1085",
+   "section": "Academy",
+   "group": "MLS NEXT",
+   "title": "Generation adidas Cup, IMG Academy (qualified teams)",
+   "start": "2027-03-25",
+   "end": "2027-04-02",
+   "tentative": false,
+   "order": 62
+  },
+  {
+   "id": "1086",
+   "section": "General",
+   "group": "",
+   "title": "Good Friday: schools closed",
+   "start": "2027-03-26",
+   "end": "2027-03-26",
+   "tentative": false,
+   "order": 63
+  },
+  {
+   "id": "1087",
+   "section": "Camps",
+   "group": "One-day",
+   "title": "Good Friday camp (one-day)",
+   "start": "2027-03-26",
+   "end": "2027-03-26",
+   "tentative": true,
+   "order": 64
+  },
+  {
+   "id": "1088",
+   "section": "General",
+   "group": "",
+   "title": "Easter",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "tentative": false,
+   "order": 65
+  },
+  {
+   "id": "1090",
+   "section": "General",
+   "group": "",
+   "title": "NYC Parks spring/summer permit season begins",
+   "start": "2027-04-01",
+   "end": "2027-04-01",
+   "tentative": false,
+   "order": 66
+  },
+  {
+   "id": "1091",
+   "section": "Camps",
+   "group": "Summer",
+   "title": "Summer camp early-bird deadline",
+   "start": "2027-04-01",
+   "end": "2027-04-01",
+   "tentative": false,
+   "order": 67
+  },
+  {
+   "id": "1096",
+   "section": "General",
+   "group": "",
+   "title": "Passover (begins at sundown Apr 21)",
+   "start": "2027-04-21",
+   "end": "2027-04-29",
+   "tentative": false,
+   "order": 68
+  },
+  {
+   "id": "1097",
+   "section": "Camps",
+   "group": "Holiday",
+   "title": "Spring break camp",
+   "start": "2027-04-22",
+   "end": "2027-04-23",
+   "tentative": true,
+   "order": 69
+  },
+  {
+   "id": "1098",
+   "section": "General",
+   "group": "",
+   "title": "Spring recess: NYC schools closed",
+   "start": "2027-04-22",
+   "end": "2027-04-30",
+   "tentative": false,
+   "order": 70
+  },
+  {
+   "id": "1099",
+   "section": "Classes",
+   "group": "All classes",
+   "title": "No classes: spring recess",
+   "start": "2027-04-22",
+   "end": "2027-04-30",
+   "tentative": false,
+   "order": 71
+  },
+  {
+   "id": "1100",
+   "section": "Academy",
+   "group": "MLS NEXT Academy Division",
+   "title": "MLS NEXT Cup qualifiers, Hammonton, NJ (if applicable) (window 1)",
+   "start": "2027-04-23",
+   "end": "2027-04-26",
+   "tentative": false,
+   "order": 72
+  },
+  {
+   "id": "1102",
+   "section": "Camps",
+   "group": "APP camp",
+   "title": "APP camp at Gansevoort (proposed)",
+   "start": "2027-04-26",
+   "end": "2027-04-30",
+   "tentative": true,
+   "order": 73
+  },
+  {
+   "id": "1103",
+   "section": "Camps",
+   "group": "Holiday",
+   "title": "Spring break camp",
+   "start": "2027-04-26",
+   "end": "2027-04-30",
+   "tentative": true,
+   "order": 74
+  },
+  {
+   "id": "1104",
+   "section": "Academy",
+   "group": "MLS NEXT",
+   "title": "MLS NEXT Flex, Atlanta",
+   "start": "2027-04-29",
+   "end": "2027-05-04",
+   "tentative": false,
+   "order": 75
+  },
+  {
+   "id": "1105",
+   "section": "Academy",
+   "group": "MLS NEXT HG / Girls Academy",
+   "title": "Player invites sent for 2027–28",
+   "start": "2027-04-30",
+   "end": "2027-04-30",
+   "tentative": false,
+   "order": 76
+  },
+  {
+   "id": "1109",
+   "section": "Academy",
+   "group": "MLS NEXT Academy Division",
+   "title": "MLS NEXT Cup qualifiers, Hammonton, NJ (if applicable) (window 2)",
+   "start": "2027-04-30",
+   "end": "2027-05-03",
+   "tentative": false,
+   "order": 77
+  },
+  {
+   "id": "1110",
+   "section": "General",
+   "group": "",
+   "title": "Mother’s Day",
+   "start": "2027-05-09",
+   "end": "2027-05-09",
+   "tentative": false,
+   "order": 78
+  },
+  {
+   "id": "1113",
+   "section": "General",
+   "group": "",
+   "title": "Eid al-Adha: schools closed",
+   "start": "2027-05-17",
+   "end": "2027-05-17",
+   "tentative": false,
+   "order": 79
+  },
+  {
+   "id": "1114",
+   "section": "Camps",
+   "group": "One-day",
+   "title": "Eid al-Adha camp (one-day)",
+   "start": "2027-05-17",
+   "end": "2027-05-17",
+   "tentative": true,
+   "order": 80
+  },
+  {
+   "id": "1115",
+   "section": "Academy",
+   "group": "Seniors",
+   "title": "Senior Day celebration",
+   "start": "2027-05-22",
+   "end": "2027-05-23",
+   "tentative": false,
+   "order": 81
+  },
+  {
+   "id": "1118",
+   "section": "General",
+   "group": "",
+   "title": "Memorial Day: schools closed",
+   "start": "2027-05-31",
+   "end": "2027-05-31",
+   "tentative": false,
+   "order": 82
+  },
+  {
+   "id": "1119",
+   "section": "Classes",
+   "group": "All classes",
+   "title": "Memorial Day: no class",
+   "start": "2027-05-31",
+   "end": "2027-05-31",
+   "tentative": false,
+   "order": 83
+  },
+  {
+   "id": "1122",
+   "section": "Academy",
+   "group": "MLS NEXT",
+   "title": "MLS NEXT Cup, Cincinnati (qualified teams)",
+   "start": "2027-06-05",
+   "end": "2027-06-13",
+   "tentative": false,
+   "order": 84
+  },
+  {
+   "id": "1123",
+   "section": "Camps",
+   "group": "Summer week 0",
+   "title": "Summer camp: week 0",
+   "start": "2027-06-07",
+   "end": "2027-06-11",
+   "tentative": false,
+   "order": 85
+  },
+  {
+   "id": "1124",
+   "section": "General",
+   "group": "",
+   "title": "Clerical Day: no school for 3-K, Pre-K, elementary, middle and K–12",
+   "start": "2027-06-08",
+   "end": "2027-06-08",
+   "tentative": false,
+   "order": 86
+  },
+  {
+   "id": "1125",
+   "section": "Camps",
+   "group": "One-day",
+   "title": "Clerical Day camp (one-day)",
+   "start": "2027-06-08",
+   "end": "2027-06-08",
+   "tentative": true,
+   "order": 87
+  },
+  {
+   "id": "1126",
+   "section": "General",
+   "group": "",
+   "title": "Anniversary Day: no school for all students",
+   "start": "2027-06-10",
+   "end": "2027-06-10",
+   "tentative": false,
+   "order": 88
+  },
+  {
+   "id": "1127",
+   "section": "Camps",
+   "group": "One-day",
+   "title": "Anniversary Day camp (one-day)",
+   "start": "2027-06-10",
+   "end": "2027-06-10",
+   "tentative": true,
+   "order": 89
+  },
+  {
+   "id": "1128",
+   "section": "Camps",
+   "group": "Summer week 1",
+   "title": "Summer camp: week 1",
+   "start": "2027-06-14",
+   "end": "2027-06-18",
+   "tentative": false,
+   "order": 90
+  },
+  {
+   "id": "1130",
+   "section": "General",
+   "group": "",
+   "title": "Regents exams",
+   "start": "2027-06-15",
+   "end": "2027-06-25",
+   "tentative": false,
+   "order": 91
+  },
+  {
+   "id": "1131",
+   "section": "General",
+   "group": "",
+   "title": "Juneteenth (federal holiday observed; Jun 19 is a Saturday)",
+   "start": "2027-06-18",
+   "end": "2027-06-18",
+   "tentative": false,
+   "order": 92
+  },
+  {
+   "id": "1132",
+   "section": "General",
+   "group": "",
+   "title": "Father’s Day",
+   "start": "2027-06-20",
+   "end": "2027-06-20",
+   "tentative": false,
+   "order": 93
+  },
+  {
+   "id": "1133",
+   "section": "Camps",
+   "group": "Summer week 2",
+   "title": "Summer camp: week 2",
+   "start": "2027-06-21",
+   "end": "2027-06-25",
+   "tentative": false,
+   "order": 94
+  },
+  {
+   "id": "1134",
+   "section": "General",
+   "group": "",
+   "title": "NYC public schools: last day",
+   "start": "2027-06-28",
+   "end": "2027-06-28",
+   "tentative": false,
+   "order": 95
+  },
+  {
+   "id": "1135",
+   "section": "Camps",
+   "group": "Summer week 3",
+   "title": "Summer camp: week 3",
+   "start": "2027-06-28",
+   "end": "2027-07-02",
+   "tentative": true,
+   "order": 96
+  },
+  {
+   "id": "1137",
+   "section": "General",
+   "group": "",
+   "title": "Independence Day observed (Jul 4 is a Sunday)",
+   "start": "2027-07-05",
+   "end": "2027-07-05",
+   "tentative": false,
+   "order": 97
+  },
+  {
+   "id": "1138",
+   "section": "Camps",
+   "group": "Summer week 4",
+   "title": "Summer camp: week 4",
+   "start": "2027-07-06",
+   "end": "2027-07-09",
+   "tentative": true,
+   "order": 98
+  },
+  {
+   "id": "1139",
+   "section": "Camps",
+   "group": "Summer week 5",
+   "title": "Summer camp: week 5",
+   "start": "2027-07-12",
+   "end": "2027-07-16",
+   "tentative": true,
+   "order": 99
+  },
+  {
+   "id": "1141",
+   "section": "Camps",
+   "group": "Summer week 6",
+   "title": "Summer camp: week 6",
+   "start": "2027-07-19",
+   "end": "2027-07-23",
+   "tentative": true,
+   "order": 100
+  },
+  {
+   "id": "1142",
+   "section": "Camps",
+   "group": "Summer week 7",
+   "title": "Summer camp: week 7",
+   "start": "2027-07-26",
+   "end": "2027-07-30",
+   "tentative": true,
+   "order": 101
+  },
+  {
+   "id": "1143",
+   "section": "General",
+   "group": "",
+   "title": "2026–27 seasonal year ends",
+   "start": "2027-07-31",
+   "end": "2027-07-31",
+   "tentative": false,
+   "order": 102
+  },
+  {
+   "id": "1145",
+   "section": "Camps",
+   "group": "Summer week 8",
+   "title": "Summer camp: week 8",
+   "start": "2027-08-02",
+   "end": "2027-08-06",
+   "tentative": true,
+   "order": 103
+  },
+  {
+   "id": "1146",
+   "section": "Academy",
+   "group": "MLS NEXT HG U13–U19 and AD U13–U14",
+   "title": "Pre-season begins (2027–28)",
+   "start": "2027-08-09",
+   "end": "2027-08-09",
+   "tentative": false,
+   "order": 104
+  },
+  {
+   "id": "1147",
+   "section": "Camps",
+   "group": "Summer week 9",
+   "title": "Summer camp: week 9",
+   "start": "2027-08-09",
+   "end": "2027-08-13",
+   "tentative": true,
+   "order": 105
+  },
+  {
+   "id": "1149",
+   "section": "Camps",
+   "group": "Summer week 10",
+   "title": "Summer camp: week 10",
+   "start": "2027-08-16",
+   "end": "2027-08-20",
+   "tentative": true,
+   "order": 106
+  },
+  {
+   "id": "1150",
+   "section": "Camps",
+   "group": "Summer week 11",
+   "title": "Summer camp: week 11",
+   "start": "2027-08-23",
+   "end": "2027-08-27",
+   "tentative": true,
+   "order": 107
+  },
+  {
+   "id": "1151",
+   "section": "Camps",
+   "group": "Summer week 12",
+   "title": "Summer camp: week 12 (optional)",
+   "start": "2027-08-30",
+   "end": "2027-09-03",
+   "tentative": true,
+   "order": 108
+  },
+  {
+   "id": "1154",
+   "section": "General",
+   "group": "",
+   "title": "Labor Day",
+   "start": "2027-09-06",
+   "end": "2027-09-06",
+   "tentative": false,
+   "order": 109
+  }
+ ],
+ "meta": {
+  "total": 110,
+  "updatedAt": "2026-12-14T03:06:11Z"
+ }
+}

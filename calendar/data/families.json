@@ -1,0 +1,278 @@
+{
+ "events": [
+  {
+   "id": "1002",
+   "section": "Academy",
+   "group": "MLS NEXT (U13-U19 HG)",
+   "title": "MLS NEXT league season begins",
+   "start": "2026-09-05",
+   "end": "2026-09-05",
+   "tentative": false,
+   "order": 0
+  },
+  {
+   "id": "1006",
+   "section": "Academy",
+   "group": "Girls Academy (U11/U12 Inspire & U13/U14 GA)",
+   "title": "Girls Academy league season begins",
+   "start": "2026-09-12",
+   "end": "2026-09-12",
+   "tentative": false,
+   "order": 1
+  },
+  {
+   "id": "1007",
+   "section": "Academy",
+   "group": "MLS NEXT Tier 2, EDP, CJSL, NY Club Soccer teams",
+   "title": "League season begins (MLS NEXT Tier 2, EDP, CJSL, NY Club Soccer)",
+   "start": "2026-09-12",
+   "end": "2026-09-12",
+   "tentative": false,
+   "order": 2
+  },
+  {
+   "id": "1008",
+   "section": "Rec League",
+   "group": "Fall 2026",
+   "title": "Rec League: fall opening day",
+   "start": "2026-09-12",
+   "end": "2026-09-13",
+   "tentative": false,
+   "order": 3
+  },
+  {
+   "id": "1009",
+   "section": "Classes",
+   "group": "Fall 2026",
+   "title": "Fall classes begin",
+   "start": "2026-09-12",
+   "end": "2026-09-13",
+   "tentative": false,
+   "order": 4
+  },
+  {
+   "id": "1024",
+   "section": "Major Events",
+   "group": "Donors and families",
+   "title": "Annual fundraiser / gala",
+   "start": "2026-11-12",
+   "end": "2026-11-12",
+   "tentative": false,
+   "order": 5
+  },
+  {
+   "id": "1027",
+   "section": "Rec League",
+   "group": "Fall 2026",
+   "title": "Rec League: rain-out make-up date",
+   "start": "2026-11-21",
+   "end": "2026-11-21",
+   "tentative": false,
+   "order": 6
+  },
+  {
+   "id": "1028",
+   "section": "Rec League",
+   "group": "Fall 2026",
+   "title": "Rec League: rain-out make-up date",
+   "start": "2026-11-22",
+   "end": "2026-11-22",
+   "tentative": false,
+   "order": 7
+  },
+  {
+   "id": "1030",
+   "section": "Classes",
+   "group": "All classes",
+   "title": "No classes: Thanksgiving",
+   "start": "2026-11-26",
+   "end": "2026-11-27",
+   "tentative": false,
+   "order": 8
+  },
+  {
+   "id": "1034",
+   "section": "Academy",
+   "group": "Girls Academy (GA U16/U17/U19)",
+   "title": "Girls Academy Winter Showcase, San Diego (invited teams)",
+   "start": "2026-12-02",
+   "end": "2026-12-07",
+   "tentative": false,
+   "order": 9
+  },
+  {
+   "id": "1035",
+   "section": "Academy",
+   "group": "MLS NEXT (U13-U19 HG & U19-U17 AD)",
+   "title": "MLS NEXT Fest, Mesa, AZ (invited teams)",
+   "start": "2026-12-02",
+   "end": "2026-12-13",
+   "tentative": false,
+   "order": 10
+  },
+  {
+   "id": "1037",
+   "section": "Rec League",
+   "group": "Fall 2026",
+   "title": "Rec League: rain-out make-up date",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "tentative": false,
+   "order": 11
+  },
+  {
+   "id": "1041",
+   "section": "Academy",
+   "group": "All teams",
+   "title": "Academy: fall season ends; winter break from outdoor training",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "tentative": false,
+   "order": 12
+  },
+  {
+   "id": "1051",
+   "section": "Classes",
+   "group": "Winter 2027",
+   "title": "Winter classes begin (indoor)",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "tentative": false,
+   "order": 13
+  },
+  {
+   "id": "1052",
+   "section": "Academy",
+   "group": "All teams",
+   "title": "Academy: winter season starts",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "tentative": false,
+   "order": 14
+  },
+  {
+   "id": "1074",
+   "section": "Academy",
+   "group": "Girls Academy",
+   "title": "Girls Academy: spring season",
+   "start": "2027-03-06",
+   "end": "2027-05-22",
+   "tentative": false,
+   "order": 15
+  },
+  {
+   "id": "1075",
+   "section": "Academy",
+   "group": "MLS Next HG",
+   "title": "MLS NEXT: spring season",
+   "start": "2027-03-07",
+   "end": "2027-05-09",
+   "tentative": false,
+   "order": 16
+  },
+  {
+   "id": "1080",
+   "section": "Camps",
+   "group": "Holiday",
+   "title": "Spring break camp",
+   "start": "2027-03-15",
+   "end": "2027-03-19",
+   "tentative": false,
+   "order": 17
+  },
+  {
+   "id": "1084",
+   "section": "Camps",
+   "group": "Holiday",
+   "title": "Spring break camp",
+   "start": "2027-03-22",
+   "end": "2027-03-26",
+   "tentative": false,
+   "order": 18
+  },
+  {
+   "id": "1085",
+   "section": "Academy",
+   "group": "MLS NEXT",
+   "title": "Generation adidas Cup, IMG Academy (qualified teams)",
+   "start": "2027-03-25",
+   "end": "2027-04-02",
+   "tentative": false,
+   "order": 19
+  },
+  {
+   "id": "1091",
+   "section": "Camps",
+   "group": "Summer",
+   "title": "Summer camp early-bird deadline",
+   "start": "2027-04-01",
+   "end": "2027-04-01",
+   "tentative": false,
+   "order": 20
+  },
+  {
+   "id": "1099",
+   "section": "Classes",
+   "group": "All classes",
+   "title": "No classes: spring recess",
+   "start": "2027-04-22",
+   "end": "2027-04-30",
+   "tentative": false,
+   "order": 21
+  },
+  {
+   "id": "1104",
+   "section": "Academy",
+   "group": "MLS NEXT",
+   "title": "MLS NEXT Flex, Atlanta",
+   "start": "2027-04-29",
+   "end": "2027-05-04",
+   "tentative": false,
+   "order": 22
+  },
+  {
+   "id": "1122",
+   "section": "Academy",
+   "group": "MLS NEXT",
+   "title": "MLS NEXT Cup, Cincinnati (qualified teams)",
+   "start": "2027-06-05",
+   "end": "2027-06-13",
+   "tentative": false,
+   "order": 23
+  },
+  {
+   "id": "1123",
+   "section": "Camps",
+   "group": "Summer week 0",
+   "title": "Summer camp: week 0",
+   "start": "2027-06-07",
+   "end": "2027-06-11",
+   "tentative": false,
+   "order": 24
+  },
+  {
+   "id": "1128",
+   "section": "Camps",
+   "group": "Summer week 1",
+   "title": "Summer camp: week 1",
+   "start": "2027-06-14",
+   "end": "2027-06-18",
+   "tentative": false,
+   "order": 25
+  },
+  {
+   "id": "1133",
+   "section": "Camps",
+   "group": "Summer week 2",
+   "title": "Summer camp: week 2",
+   "start": "2027-06-21",
+   "end": "2027-06-25",
+   "tentative": false,
+   "order": 26
+  }
+ ],
+ "meta": {
+  "total": 27,
+  "updatedAt": "2026-12-14T03:06:11Z"
+ }
+}
