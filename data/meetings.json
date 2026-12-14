@@ -627,32 +627,24 @@
    },
    "draftAgenda": [
     {
-     "text": "Monday's 1:1: anything left to finish",
-     "why": "Carried from Mon Dec 14"
+     "text": "Media Day dates: waiting on Bryan Frames",
+     "why": "Your card · waiting"
     },
     {
-     "text": "27-28 season and 5-year vision: planning with Andy",
-     "why": "Andy+Paul call · Dec 11"
+     "text": "Per diem reimbursement procedures before spring",
+     "why": "Your card · due Jan 5"
     },
     {
-     "text": "GA player fees and travel deposits: telling coaches and families",
-     "why": "Decided Dec 11"
+     "text": "Byga ops demo Jan 6: what to cover",
+     "why": "Your card"
     },
     {
-     "text": "Finance role job description: draft for your input",
-     "why": "Your card · due Dec 18"
-    },
-    {
-     "text": "Indoor Academy season from Jan 11: anything still open",
-     "why": "Club calendar · Jan 11"
-    },
-    {
-     "text": "Staff Handbook 2027: parental leave policy",
+     "text": "Boys' winter tournament plans: Mauricio's update",
      "why": "Your card"
     }
    ],
    "highlights": [
-    "Monday's 2:00 1:1 comes first and has no notes yet — this is from 11/30.",
+    "No notes yet from Mon 12/14 — this is from 11/30.",
     "Finance hire: likely January; the job description was to go to Kyle shortly.",
     "Andy: start 27-28 season and 5-year vision planning with Kyle and set a timetable (from 12/11).",
     "Decided 12/11: GA player fees rise to cover coach travel; tournament travel needs a deposit.",
@@ -668,7 +660,7 @@
     "Staff Handbook 2027: parental leave policy"
    ],
    "summary": "An extra in-person hour with Kyle at the office, the day after Monday's 1:1. Its agenda is in the notes doc and the email is drafted, not sent: Andy's 27-28 vision planning and GA fees lead.",
-   "updatedAt": "2026-12-14T16:50:07Z"
+   "updatedAt": "2026-12-14T20:55:00Z"
   },
   "prework": {
    "at": "2026-12-14T10:56:58Z",
@@ -686,7 +678,7 @@
   "start": "2026-12-15T11:00:00-05:00",
   "status": "upcoming",
   "title": "Kyle/Kushal",
-  "updatedAt": "2026-12-14T16:50:07Z",
+  "updatedAt": "2026-12-14T20:55:00Z",
   "userEdited": false
  },
  "36vp5aufuvs8frhp21rfk3fujg": {
@@ -804,40 +796,28 @@
    },
    "draftAgenda": [
     {
-     "text": "Spring 2027: targets and each person's top three priorities",
-     "why": "Prep sheet · topic 1"
+     "text": "Coach hiring: spring and summer gaps",
+     "why": "Prep sheet · topic 4"
     },
     {
-     "text": "Spring Rec times: settle Chelsea Waterside and Pier 40 hours",
-     "why": "Prep sheet · tables disagree"
+     "text": "Summer camp permits: Pier 40 water, BMCC pool and gym",
+     "why": "Prep sheet · topic 3"
     },
     {
-     "text": "Weekday classes: bring them back, and where",
-     "why": "Open question"
+     "text": "Media requests: flyers due Jan 4, Jan 5 and Jan 15",
+     "why": "Prep sheet · topic 7"
     },
     {
-     "text": "Summer camp: prices and discounts before Jan 4 registration",
-     "why": "Club calendar · Jan 4"
-    },
-    {
-     "text": "School programs: where each school stands, the draft offer",
-     "why": "Prep sheet · topic 5"
-    },
-    {
-     "text": "Community to Academy: which ideas to pilot this spring",
-     "why": "Prep sheet · topic 6"
-    },
-    {
-     "text": "Advanced Player Pathway camp: how to improve it",
-     "why": "Open question"
+     "text": "New spaces: Immaculate Conception and St. Luke's terms",
+     "why": "Prep sheet · topic 8"
     }
    ],
    "highlights": [
     "No notes from the Rec calls since 11/5; this prep sheet is the latest.",
-    "Priorities: more girls in Rec and classes, school partnerships, better kit; yours: planning, marketing and growth.",
-    "Prices hold: Rec $295, classes $475; camp discounts $50 per summer week and 10% for siblings.",
-    "Spring Rec hours differ between Oumou's schedule and Mal's Facilities table for Chelsea Waterside and Pier 40.",
-    "Still blank: registration targets, camp pricing, school status, and your Community-to-Academy open points with Oumou."
+    "Spring 2027 targets: 180 in Rec and 180 in classes; spring registration opens Feb 8.",
+    "Summer camp per week: full day $790, half day $490, APP $730; registration opens Jan 4.",
+    "Spring Rec hours still differ between Oumou's schedule and Mal's Facilities table.",
+    "Still blank: winter and spring camp pricing and where each school stands."
    ],
    "oneLine": "Settle spring targets, Rec hours, summer camp prices before Jan 4 registration, and school partners.",
    "suggested": [
@@ -848,8 +828,8 @@
     "School programs: where each school stands and the draft offering",
     "Community to Academy: which ideas to pilot this spring"
    ],
-   "summary": "The two-hour in-person planning meeting, run from the prep sheet. Most tables are filled in now, yours partly; the agenda doc and email are drafted, not sent.",
-   "updatedAt": "2026-12-14T16:50:07Z"
+   "summary": "The two-hour in-person planning meeting, run from the prep sheet. Nearly every table is filled in now, including targets and summer camp prices; the agenda doc and email are drafted, not sent.",
+   "updatedAt": "2026-12-14T20:55:00Z"
   },
   "prework": {
    "at": "2026-12-14T10:56:58Z",
@@ -867,7 +847,7 @@
   "start": "2026-12-15T13:00:00-05:00",
   "status": "upcoming",
   "title": "Class/Rec/Camps In Person Meeting",
-  "updatedAt": "2026-12-14T16:50:07Z",
+  "updatedAt": "2026-12-14T20:55:00Z",
   "userEdited": false
  },
  "3lmv8ac6ne8fg7slprqv293vkr_20261110T183000Z": {
@@ -1331,11 +1311,15 @@
   "meetUrl": "https://meet.google.com/sqr-tpwj-uko",
   "prep": {
    "basedOn": {
-    "date": "2026-12-01",
-    "title": "Recurring Finance meeting — Dec 1 (Gemini notes)",
-    "url": "https://docs.google.com/document/d/1KTTulmmGitRFXOdVv0IungKhjSnHUYOO_fmSWTimm7o/edit?usp=drivesdk&ouid=114282482648379906347"
+    "date": "2026-12-14",
+    "title": "Finance Weekly — Dec 14 (Gemini notes)",
+    "url": "https://docs.google.com/document/d/10LdAu25RjmsPkT3Y7Ah7cn4AvH9R6_clcXz1Xm-xYFI/edit?usp=drivesdk&ouid=114282482648379906347"
    },
    "draftAgenda": [
+    {
+     "text": "Tuesday finance slot: keep it or drop it",
+     "why": "Decided Dec 14"
+    },
     {
      "text": "Before the break: what finance must close",
      "why": "Winter recess · Dec 24"
@@ -1358,29 +1342,29 @@
     }
    ],
    "highlights": [
-    "No notes yet from Tue 12/8, and you meet Nirmala three more times before this — this is from 12/1.",
-    "Decided 12/1: showcase and travel spending needs approval beforehand, not retroactive sign-off.",
-    "Nirmala: compile answers and evidence for Andy's audit questions; process the PDM paperwork.",
-    "From 12/1: PDM policies are to be addressed for the spring season."
+    "You meet Nirmala on 12/17 and 12/21 before this, with no notes yet — this is from 12/14.",
+    "Decided 12/14: the finance meetings move to one Monday hour, so this Tuesday slot may go.",
+    "Group: a cash estimate setting budget expenses against the bank, for the first week of January.",
+    "The Bill.com demo is the next day, Wed 12/23 at 2:00."
    ],
-   "oneLine": "Last finance hour before the break: agree what has to close before Dec 24.",
+   "oneLine": "Monday now holds the finance hour: decide whether this Tuesday slot is still needed.",
    "suggested": [
+    "Whether this Tuesday slot still runs",
     "What finance must finish before the holiday break",
     "Finance role cover from January",
-    "Bill.com: decision for a January start",
     "GA winter showcase and MLS Next Fest: actual costs",
     "PDM policy for spring",
     "W9s and the 1099 spreadsheet (due Jan 15)"
    ],
-   "summary": "Nirmala's Tuesday hour, the last before the holiday break. Settle what finance must close before Dec 24 and how the open role is covered in January.",
-   "updatedAt": "2026-12-14T16:50:07Z"
+   "summary": "Nirmala's Tuesday hour, the last before the holiday break. Dec 14 agreed to fold the two weekly finance meetings into one Monday hour, so confirm whether this slot still runs.",
+   "updatedAt": "2026-12-14T20:55:00Z"
   },
   "recurringEventId": "3lmv8ac6ne8fg7slprqv293vkr",
   "seriesKey": "finance-weekly",
   "start": "2026-12-22T13:30:00-05:00",
   "status": "upcoming",
   "title": "Recurring Finance meeting",
-  "updatedAt": "2026-12-14T16:50:07Z",
+  "updatedAt": "2026-12-14T20:55:00Z",
   "userEdited": false
  },
  "3ph8llmeuj20rsb66unmvemppj": {
@@ -1402,9 +1386,9 @@
   "meetUrl": "https://meet.google.com/kus-agjz-vrj",
   "prep": {
    "basedOn": {
-    "date": "2026-12-07",
-    "title": "Finance Weekly — Dec 7 (Gemini notes)",
-    "url": "https://docs.google.com/document/d/1D_SiNYkUniKvr_Wvi4sVQzx4lZdXEW3i2WYI-wNe7JU/edit?usp=drivesdk&ouid=114282482648379906347"
+    "date": "2026-12-14",
+    "title": "Finance Weekly — Dec 14 (Gemini notes)",
+    "url": "https://docs.google.com/document/d/10LdAu25RjmsPkT3Y7Ah7cn4AvH9R6_clcXz1Xm-xYFI/edit?usp=drivesdk&ouid=114282482648379906347"
    },
    "draftAgenda": [
     {
@@ -1413,54 +1397,54 @@
     },
     {
      "text": "Finance role gaps and tasks list: Nirmala's draft",
-     "why": "Nirmala · due Dec 14"
+     "why": "Nirmala · final by Dec 16"
+    },
+    {
+     "text": "Cash projection: what Nirmala needs to build it",
+     "why": "Carried from Dec 14"
+    },
+    {
+     "text": "Amazon Business account: receipts straight to finance",
+     "why": "Proposed Dec 14"
     },
     {
      "text": "Bill.com: what it would take over",
-     "why": "Carried from Dec 7"
+     "why": "Demo · Wed Dec 23"
     },
     {
      "text": "Coach reimbursements from receipts: the payout timeline",
      "why": "Decided at Ops · Dec 9"
     },
     {
-     "text": "Cash projection: what Nirmala needs to build it",
-     "why": "Andy+Paul call · Dec 11"
-    },
-    {
      "text": "W9s and the 1099 spreadsheet: on track?",
      "why": "Noemi · due Jan 15"
-    },
-    {
-     "text": "Who covers what from January",
-     "why": "Open question"
     }
    ],
    "highlights": [
-    "No notes yet from Tue 12/8's finance hour, and Monday's 12/14 call comes first — this is from Mon 12/7.",
-    "Decided 12/7: explore Bill.com for accounts payable, starting with a demo call.",
-    "Nirmala: list the gaps the finance role left and the time-consuming tasks that can be systemized, by Dec 14.",
-    "KP: the streamlining plan for Andy and Paul (due 12/11) is still open; this session feeds it.",
-    "From 12/7: there is no central ordering system, which makes allocating expenses to programs hard."
+    "Decided 12/14: one Monday finance hour, 1:30–2:30; Bill.com demo Wed 12/23 at 2:00; go ahead with Byga.",
+    "Nirmala: email the finance gaps and topics list (final by Wed 12/16).",
+    "KP: prototype an internal operations app for reimbursements, replenishments and card spending.",
+    "Group: a cash estimate setting budget expenses against the bank, for the first week of January.",
+    "Proposed 12/14: an Amazon Business account under the finance address so small-purchase receipts reach finance."
    ],
    "oneLine": "Map Noemi's manual tasks against Nirmala's gaps list and agree what gets automated first.",
    "suggested": [
     "Noemi's current workflows: the manual steps and where the time goes",
     "Nirmala's gaps list: what the open finance role left uncovered",
-    "Bill.com for payables: what it would take off the team",
-    "Receipt-based coach reimbursement: the steps and the payout timeline",
-    "Payments while bank access is limited: how they run",
-    "Who does what from January"
+    "Cash estimate against the bank balance: who builds what",
+    "Amazon Business account for small purchases",
+    "Bill.com demo on Dec 23: what to test",
+    "W9s and 1099s: who collects and files"
    ],
-   "summary": "A 45-minute working session you set up with Noemi and Nirmala on the finance workflows. Use it to map Noemi's manual tasks and agree what the streamlining plan changes first.",
-   "updatedAt": "2026-12-14T16:50:07Z"
+   "summary": "A 45-minute working session you set up with Noemi and Nirmala on the finance workflows. Map Noemi's manual tasks against Nirmala's gaps list and agree what the streamlining plan changes first.",
+   "updatedAt": "2026-12-14T20:55:00Z"
   },
   "recurringEventId": null,
   "seriesKey": "finance-weekly",
   "start": "2026-12-17T13:30:00-05:00",
   "status": "upcoming",
   "title": "Finance - Additional Workflow",
-  "updatedAt": "2026-12-14T16:50:07Z",
+  "updatedAt": "2026-12-14T20:55:00Z",
   "userEdited": false
  },
  "3spidcv3apv6c4nbe6v6ircb0n": {
@@ -2250,14 +2234,14 @@
     "Club calendar: dates still to settle"
    ],
    "summary": "The in-person Ops meeting planned for Tue Dec 15 is not on your calendar; its agenda is in the notes doc: permits, ref fees, scheduling, card reporting, showcase travel policies, spring/summer and the club calendar.",
-   "updatedAt": "2026-12-14T16:50:07Z"
+   "updatedAt": "2026-12-14T20:55:00Z"
   },
   "recurringEventId": "606at15gvqj7ouob03ih8mg854_R20261111T183000",
   "seriesKey": "ops-weekly",
   "start": "2026-12-16T13:30:00-05:00",
   "status": "upcoming",
   "title": "Ops Weekly Call",
-  "updatedAt": "2026-12-14T16:50:07Z",
+  "updatedAt": "2026-12-14T20:55:00Z",
   "userEdited": false
  },
  "606at15gvqj7ouob03ih8mg854_20261223T183000Z": {
@@ -2324,14 +2308,14 @@
     "New Parks permit applications: window opens Dec 30"
    ],
    "summary": "Last Ops call before the winter recess starts Dec 24, a week after the in-person meeting on processes. Check what has to be in place for the indoor season starting Jan 11.",
-   "updatedAt": "2026-12-14T16:50:07Z"
+   "updatedAt": "2026-12-14T20:55:00Z"
   },
   "recurringEventId": "606at15gvqj7ouob03ih8mg854_R20261111T183000",
   "seriesKey": "ops-weekly",
   "start": "2026-12-23T13:30:00-05:00",
   "status": "upcoming",
   "title": "Ops Weekly Call",
-  "updatedAt": "2026-12-14T16:50:07Z",
+  "updatedAt": "2026-12-14T20:55:00Z",
   "userEdited": false
  },
  "68tduhijb4iokfbtn99ujkhvku_20261117T150000Z": {
@@ -2961,7 +2945,7 @@
    ],
    "highlights": [
     "The Dec 15 planning meeting comes first and has no notes yet — this is from the Dec 15 prep sheet.",
-    "Summer registration opens Jan 4; the sheet proposes $50 off per week and 10% for siblings.",
+    "Summer registration opens Jan 4; full day $790 a week, half day $490, APP $730; discounts proposed.",
     "Spring Rec at Chelsea Waterside and Pier 40 indoor from April 3; spring classes at St. Luke's and Pier 40 rooftop.",
     "The winter break camp, Dec 28–31, is still marked Draft on the club calendar."
    ],
@@ -2974,14 +2958,14 @@
     "Spring 2027: when registration opens"
    ],
    "summary": "Last Rec/Class/Camp call before the holidays, a week after the Dec 15 planning meeting and six days before the winter break camp. Turn what was decided on Dec 15 into owners and dates.",
-   "updatedAt": "2026-12-14T16:50:07Z"
+   "updatedAt": "2026-12-14T20:55:00Z"
   },
   "recurringEventId": "68tduhijb4iokfbtn99ujkhvku_R20261208T150000",
   "seriesKey": "community-rec",
   "start": "2026-12-22T10:00:00-05:00",
   "status": "upcoming",
   "title": "Rec/Class/Camp Weekly Call",
-  "updatedAt": "2026-12-14T16:50:07Z",
+  "updatedAt": "2026-12-14T20:55:00Z",
   "userEdited": false
  },
  "6bilrcbmht23o43aqm033ongef": {
@@ -3460,6 +3444,11 @@
    "subject": "Agenda for Mon Dec 14, 1:30 PM: Finance Weekly",
    "to": 1
   },
+  "recap": {
+   "at": "2026-12-14T20:55:00Z",
+   "filled": 3,
+   "noteId": "finance-weekly-2026-12-14"
+  },
   "recurringEventId": "6nc6i1n4kcjaak7pfr2nv8f5r5",
   "seriesKey": "finance-weekly",
   "start": "2026-12-14T13:30:00-05:00",
@@ -3483,60 +3472,137 @@
   "meetUrl": "https://meet.google.com/mki-khav-mfs",
   "prep": {
    "basedOn": {
-    "date": "2026-12-07",
-    "title": "Finance Weekly — Dec 7 (Gemini notes)",
-    "url": "https://docs.google.com/document/d/1D_SiNYkUniKvr_Wvi4sVQzx4lZdXEW3i2WYI-wNe7JU/edit?usp=drivesdk&ouid=114282482648379906347"
+    "date": "2026-12-14",
+    "title": "Finance Weekly — Dec 14 (Gemini notes)",
+    "url": "https://docs.google.com/document/d/10LdAu25RjmsPkT3Y7Ah7cn4AvH9R6_clcXz1Xm-xYFI/edit?usp=drivesdk&ouid=114282482648379906347"
    },
    "draftAgenda": [
     {
-     "text": "Bill.com: decision for a January start",
-     "why": "Carried from Dec 7"
+     "text": "Cash projection for the coming months: first look",
+     "why": "Carried from Dec 14"
     },
     {
      "text": "Finance role cover from January: the plan",
-     "why": "Carried from Dec 7"
+     "why": "Nirmala · gaps list"
+    },
+    {
+     "text": "1099 filing plan: what Paul agreed",
+     "why": "Your card · from Dec 14"
+    },
+    {
+     "text": "Bill.com: decision for a January start",
+     "why": "Demo · Wed Dec 23"
     },
     {
      "text": "Finance workflow session Dec 17: next steps",
      "why": "Session · Dec 17"
     },
     {
-     "text": "Cash projection for the coming months: first look",
-     "why": "Andy+Paul call · Dec 11"
+     "text": "W9s and the 1099 spreadsheet: on track?",
+     "why": "Noemi · due Jan 15"
     },
     {
      "text": "Bank of America access: resolved?",
      "why": "Open since Dec 2"
-    },
-    {
-     "text": "W9s and the 1099 spreadsheet: on track?",
-     "why": "Noemi · due Jan 15"
     }
    ],
    "highlights": [
-    "No notes yet from Tue 12/8, and you meet Nirmala on 12/14 and 12/17 before this — these points are from 12/7.",
-    "Decided 12/7: explore Bill.com for accounts payable, starting with a demo call.",
-    "Nirmala: list the finance role gaps and the tasks that can be systemized, by Dec 14.",
-    "KP: the finance workflow session with Noemi and Nirmala is on Thu 12/17."
+    "You meet Nirmala again on Thu 12/17 before this, with no notes yet — this is from 12/14.",
+    "Decided 12/14: one Monday finance hour, 1:30–2:30; Bill.com demo Wed 12/23 at 2:00; go ahead with Byga.",
+    "Nirmala: email the finance gaps and topics list (final by Wed 12/16).",
+    "Group: a cash estimate setting budget expenses against the bank, for the first week of January.",
+    "KP: forward the Jan 5 finance demo invite, and agree the 1099 plan with Paul."
    ],
-   "oneLine": "Settle Bill.com and the finance role cover before the holiday break.",
+   "oneLine": "Check the cash estimate is under way and settle the 1099 plan before the break.",
    "suggested": [
-    "Bill.com: decision for a January start",
-    "Finance role cover from January",
-    "Cash projection for the coming months",
-    "Bank of America access: resolved?",
-    "What finance must finish before the break",
+    "Cash estimate: budget against the bank balance",
+    "Nirmala's gaps list: what gets systemized first",
+    "Bill.com demo Wed Dec 23: what to test",
+    "1099 filing plan with Paul",
+    "Amazon Business account for small purchases",
     "W9s and the 1099 spreadsheet (due Jan 15)"
    ],
-   "summary": "Monday half-hour with Nirmala in the last full week before the holidays. Settle what finance has to finish before the break and how the open role is covered in January.",
-   "updatedAt": "2026-12-14T16:50:07Z"
+   "summary": "The new one-hour Monday finance session with Nirmala, the last full week before the holidays. Check the cash estimate, the gaps list and the 1099 plan, and line up the Bill.com demo on Wed Dec 23.",
+   "updatedAt": "2026-12-14T20:55:00Z"
   },
   "recurringEventId": "6nc6i1n4kcjaak7pfr2nv8f5r5",
   "seriesKey": "finance-weekly",
   "start": "2026-12-21T13:30:00-05:00",
   "status": "upcoming",
   "title": "Finance Weekly",
-  "updatedAt": "2026-12-14T16:50:07Z",
+  "updatedAt": "2026-12-14T20:55:00Z",
+  "userEdited": false
+ },
+ "6nc6i1n4kcjaak7pfr2nv8f5r5_20261228T183000Z": {
+  "agenda": [],
+  "agendaUpdatedAt": null,
+  "attendees": [
+   {
+    "email": "nirmala.singh@dusc.net",
+    "name": "Nirmala Singh"
+   }
+  ],
+  "end": "2026-12-28T14:00:00-05:00",
+  "eventId": "6nc6i1n4kcjaak7pfr2nv8f5r5_20261228T183000Z",
+  "htmlLink": "https://www.google.com/calendar/event?eid=Nm5jNmkxbjRrY2phYWs3cGZyMm52OGY1cjVfMjAyNjEyMjhUMTgzMDAwWiBrdXNoYWwucGF0ZWxAZHVzYy5uZXQ&ctz=America/New_York",
+  "meetUrl": "https://meet.google.com/mki-khav-mfs",
+  "prep": {
+   "basedOn": {
+    "date": "2026-12-14",
+    "title": "Finance Weekly — Dec 14 (Gemini notes)",
+    "url": "https://docs.google.com/document/d/10LdAu25RjmsPkT3Y7Ah7cn4AvH9R6_clcXz1Xm-xYFI/edit?usp=drivesdk&ouid=114282482648379906347"
+   },
+   "draftAgenda": [
+    {
+     "text": "Cash estimate: on track for the first week of January?",
+     "why": "Carried from Dec 14"
+    },
+    {
+     "text": "Bill.com after the Dec 23 demo: go or no-go",
+     "why": "Demo · Wed Dec 23"
+    },
+    {
+     "text": "Byga finance demo Jan 5: topics and must-haves",
+     "why": "Your card"
+    },
+    {
+     "text": "1099 filing plan: what Paul agreed",
+     "why": "Your card · from Dec 14"
+    },
+    {
+     "text": "W9s and the 1099 spreadsheet: on track?",
+     "why": "Noemi · due Jan 15"
+    },
+    {
+     "text": "Finance role gaps list: what gets systemized first",
+     "why": "Nirmala · from Dec 14"
+    }
+   ],
+   "highlights": [
+    "Meetings on 12/17, 12/21 and 12/22 come first, with no notes yet — this is from 12/14.",
+    "Decided 12/14: one Monday finance hour, 1:30–2:30; Bill.com demo Wed 12/23; go ahead with Byga.",
+    "Group: a cash estimate setting budget expenses against the bank, for the first week of January.",
+    "KP: forward the Jan 5 finance demo invite and gather the demo topics from the team.",
+    "KP: agree the 1099 filing plan with Paul."
+   ],
+   "oneLine": "The cash estimate is due the first week of January: check it is on track.",
+   "suggested": [
+    "Cash estimate against the bank balance: first week of January",
+    "Bill.com after the Dec 23 demo: go or no-go",
+    "Byga finance demo Jan 5: topics and must-haves",
+    "1099 filing plan agreed with Paul",
+    "W9s and the 1099 spreadsheet (due Jan 15)",
+    "Audit closeout in early January"
+   ],
+   "summary": "The first finance hour after Christmas, a week before the Byga finance demo on Jan 5 and the cash estimate due in early January. Check the year-end items: 1099s, W-9s and the audit closeout.",
+   "updatedAt": "2026-12-14T20:55:00Z"
+  },
+  "recurringEventId": "6nc6i1n4kcjaak7pfr2nv8f5r5",
+  "seriesKey": "finance-weekly",
+  "start": "2026-12-28T13:30:00-05:00",
+  "status": "upcoming",
+  "title": "Finance Weekly",
+  "updatedAt": "2026-12-14T20:55:00Z",
   "userEdited": false
  },
  "6r62hg7622qnio2m620uci69or": {
@@ -4045,8 +4111,8 @@
      "why": "Your card · due Dec 11"
     },
     {
-     "text": "Receivables to collect before January: progress",
-     "why": "Your card · due Dec 31"
+     "text": "1099 filing: the plan, since Paychex can't file them",
+     "why": "Your card · from Dec 14"
     },
     {
      "text": "Finance workflow session Dec 17: what was agreed",
@@ -4056,7 +4122,7 @@
    "highlights": [
     "Decided 12/11: Bank of America in three steps — short-term access, a medium-term plan, then a new bank.",
     "Decided 12/11: early-January audit closeout once loose ends are fixed; GA fees rise and tournament travel needs a deposit.",
-    "KP: finalize the finance job description by Fri 12/18; ask Nirmala for a cash projection; contact the auditors on the 990.",
+    "KP: finalize the finance job description by Fri 12/18 and contact the auditors on the 990.",
     "Andy: review the Form 990, and start 27-28 season and 5-year vision planning with Kyle.",
     "Paul: confirm Kristen can make Zelle payments once the debit card arrives; work out the medium-term bank plan with KP."
    ],
@@ -4066,18 +4132,18 @@
     "Audit: loose ends, the 990 draft and the January closeout date",
     "Bank of America: the medium-term access plan",
     "Cash projection for the coming months from Nirmala",
-    "Receivables to collect before January",
+    "1099 filing plan with Paul, since Paychex can't file",
     "Thursday's finance workflow session: what was agreed"
    ],
    "summary": "Last Friday call with Andy and Paul before the holidays, moved to 10:00. Report back on Friday's asks: the audit loose ends, the auditors and the 990, the Bank of America plan and the finance job description.",
-   "updatedAt": "2026-12-14T16:50:07Z"
+   "updatedAt": "2026-12-14T20:55:00Z"
   },
   "recurringEventId": "70lljkejnn3us5i0v89naed5q0",
   "seriesKey": "board-checkins",
   "start": "2026-12-18T10:00:00-05:00",
   "status": "upcoming",
   "title": "Weekly Finance Call Andy+Paul",
-  "updatedAt": "2026-12-14T16:50:07Z",
+  "updatedAt": "2026-12-14T20:55:00Z",
   "userEdited": false
  },
  "70lljkejnn3us5i0v89naed5q0_20261225T190000Z": {
@@ -4115,34 +4181,30 @@
     {
      "text": "Cash projection for the coming months: first look",
      "why": "Carried from Dec 11"
-    },
-    {
-     "text": "Receivables to collect before January: progress",
-     "why": "Your card · due Dec 31"
     }
    ],
    "highlights": [
     "The group meets again on Fri 12/18 before this; no notes from that call yet — this is from 12/11.",
     "Andy, Paul and KP: meet in the first week of January to look back on the season and discuss long-term goals.",
     "Decided 12/11: target early January for the audit closeout meeting, after the auditors draft the 990s.",
-    "KP: collect the outstanding receivables before January; ask Nirmala for a cash projection."
+    "Andy: review the Form 990, and start 27-28 season planning with Kyle."
    ],
    "oneLine": "Christmas Day: confirm on Dec 18 whether this call is cancelled.",
    "suggested": [
     "Whether this Christmas Day call goes ahead",
     "January season review: the date",
     "Audit closeout meeting: the early-January date",
-    "Receivables collected before January"
+    "Cash estimate due the first week of January"
    ],
    "summary": "Falls on Christmas Day, Fri Dec 25, at 2:00, and is still on the calendar. Decide at the Dec 18 call whether to hold it or cancel it.",
-   "updatedAt": "2026-12-14T16:50:07Z"
+   "updatedAt": "2026-12-14T20:55:00Z"
   },
   "recurringEventId": "70lljkejnn3us5i0v89naed5q0",
   "seriesKey": "board-checkins",
   "start": "2026-12-25T14:00:00-05:00",
   "status": "upcoming",
   "title": "Weekly Finance Call Andy+Paul",
-  "updatedAt": "2026-12-14T16:50:07Z",
+  "updatedAt": "2026-12-14T20:55:00Z",
   "userEdited": false
  },
  "714f1ou8ft0mirjipdqn9ijlhg": {
@@ -4843,26 +4905,27 @@
     "No notes from an earlier Finance Committee meeting; this is from the 11/30 audit draft review.",
     "Decided 11/30: Adidas uniforms are booked as sponsorship income; the Randall's field cost moves to the Academy.",
     "Auditors: send a summary of all changes to the financials before the board meeting.",
-    "From the 12/7 call with Andy and Paul: forecast year-end deficit $596,000, taking reserves down to 64 days."
+    "From the 12/7 call with Andy and Paul: forecast year-end deficit $596,000, taking reserves down to 64 days.",
+    "From 12/14: Adidas non-cash contributions must follow actual spend, 206,000 dollars over two fiscal years."
    ],
    "oneLine": "Bring the audit closeout plan and the GA fee and deposit changes agreed Friday.",
    "suggested": [
     "Audit: closeout in early January, after the auditors draft the 990s",
     "Forecast: the $596,000 deficit and what closes it",
-    "Near-term cash: receivables before January and a cash projection",
+    "Near-term cash: the cash estimate due early January",
     "Showcase spending: higher GA fees and deposits for tournament travel",
     "Bank of America: the three-step plan to a new bank",
     "Finance coverage from January: the hire and its job description"
    ],
    "summary": "Finance Committee hour, a week after the Dec 8 board meeting. Expect the audit, the $596,000 forecast deficit and showcase overruns; Friday's call set an early-January audit closeout and higher GA fees with travel deposits.",
-   "updatedAt": "2026-12-14T16:50:07Z"
+   "updatedAt": "2026-12-14T20:55:00Z"
   },
   "recurringEventId": null,
   "seriesKey": null,
   "start": "2026-12-15T12:00:00-05:00",
   "status": "upcoming",
   "title": "Finance Committee",
-  "updatedAt": "2026-12-14T16:50:07Z",
+  "updatedAt": "2026-12-14T20:55:00Z",
   "userEdited": false
  },
  "_chqn6opd6coiqchg68r32c9h70oj4c1g81i7asr3": {
@@ -4982,14 +5045,14 @@
     "Fundraising targets against the forecast deficit"
    ],
    "summary": "Fundraising Committee hour on Dec 18, in the last two weeks of the year-end giving season. Your card on the year-end campaign's plan and owner is now ticked done.",
-   "updatedAt": "2026-12-14T16:50:07Z"
+   "updatedAt": "2026-12-14T20:55:00Z"
   },
   "recurringEventId": null,
   "seriesKey": null,
   "start": "2026-12-18T12:00:00-05:00",
   "status": "upcoming",
   "title": "Fundraising Committee",
-  "updatedAt": "2026-12-14T16:50:07Z",
+  "updatedAt": "2026-12-14T20:55:00Z",
   "userEdited": false
  },
  "dl8u6u3aa631dog9ncdpbfkrbk_20261109T190000Z": {
@@ -5462,10 +5525,14 @@
     {
      "text": "Fall showcase and Fest travel: final spending",
      "why": "Carried from Nov 30"
+    },
+    {
+     "text": "Byga ops demo Jan 6: what to cover",
+     "why": "Your card"
     }
    ],
    "highlights": [
-    "No notes yet from 12/7, and the 12/14 and 12/15 meetings come first — this is from 11/30.",
+    "No notes yet from 12/7 or 12/14, and the 12/15 meeting comes first — this is from 11/30.",
     "Finance hire: likely January; the job description is being finalized.",
     "KP: meet Kyle to write new per diem reimbursement procedures before spring (due Jan 5).",
     "Decided 12/9 at Ops: coach replenishments end; coaches are reimbursed from receipts on a set timeline."
@@ -5479,14 +5546,80 @@
     "Fall season wrap-up: showcase and Fest spending"
    ],
    "summary": "Last 1:1 with Kyle before the holidays, three days after the Academy fall season ends. Close out the fall and line up the indoor season that starts Jan 11.",
-   "updatedAt": "2026-12-14T16:50:07Z"
+   "updatedAt": "2026-12-14T20:55:00Z"
   },
   "recurringEventId": "dl8u6u3aa631dog9ncdpbfkrbk_R20261026T180000",
   "seriesKey": "kyle-1on1",
   "start": "2026-12-21T14:00:00-05:00",
   "status": "upcoming",
   "title": "Kyle/Kushal",
-  "updatedAt": "2026-12-14T16:50:07Z",
+  "updatedAt": "2026-12-14T20:55:00Z",
+  "userEdited": false
+ },
+ "dl8u6u3aa631dog9ncdpbfkrbk_20261228T190000Z": {
+  "agenda": [],
+  "agendaUpdatedAt": null,
+  "attendees": [
+   {
+    "email": "kyle.hagenburger@dusc.net",
+    "name": "Kyle Hagenburger"
+   }
+  ],
+  "end": "2026-12-28T14:40:00-05:00",
+  "eventId": "dl8u6u3aa631dog9ncdpbfkrbk_20261228T190000Z",
+  "htmlLink": "https://www.google.com/calendar/event?eid=ZGw4dTZ1M2FhNjMxZG9nOW5jZHBiZmtyYmtfMjAyNjEyMjhUMTkwMDAwWiBrdXNoYWwucGF0ZWxAZHVzYy5uZXQ&ctz=America/New_York",
+  "meetUrl": "https://meet.google.com/fhc-dsea-vye",
+  "prep": {
+   "basedOn": {
+    "date": "2026-11-30",
+    "title": "Kyle / Kushal 1:1",
+    "url": "https://docs.google.com/document/d/1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4/edit"
+   },
+   "draftAgenda": [
+    {
+     "text": "Per diem reimbursement procedures before spring",
+     "why": "Your card · due Jan 5"
+    },
+    {
+     "text": "Indoor Academy season from Jan 11: anything still open",
+     "why": "Club calendar · Jan 11"
+    },
+    {
+     "text": "Byga ops demo Jan 6: what to cover",
+     "why": "Your card"
+    },
+    {
+     "text": "Finance hire: interviews from the first week of January",
+     "why": "Andy+Paul call · Dec 11"
+    },
+    {
+     "text": "27-28 season and 5-year vision: planning with Andy",
+     "why": "Andy+Paul call · Dec 11"
+    }
+   ],
+   "highlights": [
+    "No notes yet from 12/7 or 12/14, and you meet Kyle on 12/15 and 12/21 first — this is from 11/30.",
+    "KP: meet Kyle to write new per diem reimbursement procedures before spring (due Jan 5).",
+    "Finance hire: interviews are to start the first week of January.",
+    "Decided 12/9 at Ops: coach replenishments end; coaches are reimbursed from receipts on a set timeline."
+   ],
+   "oneLine": "Per diem procedures are due Jan 5: finish them this week.",
+   "suggested": [
+    "Per diem reimbursement procedures (due Jan 5)",
+    "Indoor Academy season from Jan 11: anything open",
+    "Byga ops demo Jan 6: what to cover",
+    "Finance hire: January interviews",
+    "27-28 season and 5-year vision planning with Andy"
+   ],
+   "summary": "Holiday-week 1:1 with Kyle, a week before the per diem procedures are due and two weeks before the indoor Academy season starts on Jan 11.",
+   "updatedAt": "2026-12-14T20:55:00Z"
+  },
+  "recurringEventId": "dl8u6u3aa631dog9ncdpbfkrbk_R20261026T180000",
+  "seriesKey": "kyle-1on1",
+  "start": "2026-12-28T14:00:00-05:00",
+  "status": "upcoming",
+  "title": "Kyle/Kushal",
+  "updatedAt": "2026-12-14T20:55:00Z",
   "userEdited": false
  },
  "epg84nj4u27l9tm0r7ttj945nn_20261208T180000Z": {
@@ -5579,6 +5712,55 @@
   "status": "past",
   "title": "Ops Call",
   "updatedAt": "2026-12-10T03:36:22Z",
+  "userEdited": false
+ },
+ "kphur701m1ua6jdl58s4pjfhgs": {
+  "agenda": [],
+  "agendaUpdatedAt": null,
+  "attendees": [
+   {
+    "email": "nirmala.singh@dusc.net",
+    "name": "Nirmala Singh"
+   },
+   {
+    "email": "maegen.fletcher@hq.bill.com",
+    "name": "Maegen Fletcher (BILL)"
+   }
+  ],
+  "end": "2026-12-23T14:34:00-05:00",
+  "eventId": "kphur701m1ua6jdl58s4pjfhgs",
+  "htmlLink": "https://www.google.com/calendar/event?eid=a3BodXI3MDFtMXVhNmpkbDU4czRwamZoZ3Mga3VzaGFsLnBhdGVsQGR1c2MubmV0&ctz=America/New_York",
+  "meetUrl": "https://billcom.zoom.us/j/9503966824?pwd=Lqfywq5tuHiTbN6eaIZnEy7TwaPquX.1",
+  "prep": {
+   "basedOn": {
+    "date": "2026-12-14",
+    "title": "Finance Weekly — Dec 14 (Gemini notes)",
+    "url": "https://docs.google.com/document/d/10LdAu25RjmsPkT3Y7Ah7cn4AvH9R6_clcXz1Xm-xYFI/edit?usp=drivesdk&ouid=114282482648379906347"
+   },
+   "draftAgenda": [],
+   "highlights": [
+    "Decided 12/14: hold the Bill.com demo on Wednesday at 2 PM.",
+    "Bill.com Spend & Expense: staff debit cards with 500 dollar limits and immediate receipt uploads.",
+    "From 12/7: explore Bill.com for accounts payable, for a possible January start.",
+    "Proposed 11/24: Bill.com for accounts payable at $337 a month."
+   ],
+   "oneLine": "Test Bill.com for payables and staff cards before deciding on a January start.",
+   "suggested": [
+    "Accounts payable: approvals and bills into QuickBooks",
+    "Spend & Expense cards: limits, receipts, categories and classes",
+    "Cost: the $337 a month quote and any add-ons",
+    "Reimbursements and per diems through Bill.com",
+    "How it fits next to Byga and the planned ops app"
+   ],
+   "summary": "Bill.com's demo for DUSC with Nirmala. Test accounts payable and the spend-and-expense cards against what the finance team needs from January.",
+   "updatedAt": "2026-12-14T20:55:00Z"
+  },
+  "recurringEventId": null,
+  "seriesKey": null,
+  "start": "2026-12-23T14:00:00-05:00",
+  "status": "upcoming",
+  "title": "Downtown United Soccer Club + BILL Demo",
+  "updatedAt": "2026-12-14T20:55:00Z",
   "userEdited": false
  },
  "rpbhb8ms4t31m9grlqoiesqufk": {

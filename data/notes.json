@@ -449,8 +449,8 @@
     "text": "Gustavo to fill in the curriculum, coach roster, school programs and camp pricing tables on the Dec 15 prep sheet, with Paul Fox and David Criollo on schools"
    },
    {
-    "done": false,
-    "doneAt": null,
+    "done": true,
+    "doneAt": "2026-12-14T20:55:00Z",
     "due": "2026-12-11",
     "id": "oumou-cristian-prep-sheet-numbers",
     "note": null,
@@ -477,6 +477,16 @@
     "owner": "TBD",
     "raised": "2026-12-14",
     "text": "Media team to make the Summer Camp 2027 flyer with QR code and e-blast, as Oumou and Cristian asked"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": "2027-01-15",
+    "id": "media-classes-spring-flyers-jan15",
+    "note": "Prep sheet, media needs",
+    "owner": "TBD",
+    "raised": "2026-12-14",
+    "text": "Media team to make the Spring 2027 Classes flyer with QR code and e-blast by Jan 15, as Cristian asked"
    }
   ],
   "cats": [
@@ -486,22 +496,22 @@
   "decisions": [],
   "fileId": "1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw",
   "keyPoints": [
-   "Top-three priorities are in from you, Oumou, Cristian, Gustavo and Malorie; more girls playing comes up most.",
-   "Prices stay the same for spring 2027: Rec $295, classes and weekday classes $475.",
-   "Camp discounts recommended: $50 off per summer week, 10% for siblings, and an early-bird rate.",
-   "Spring Rec times differ between the schedule and Facilities tables for Chelsea Waterside and Pier 40.",
-   "Still blank: registration targets, camp pricing, where each school stands, and the Community-to-Academy open points."
+   "Spring 2027 targets: 180 in Rec and 180 in classes, with registration opening Feb 8.",
+   "Prices hold for spring: Rec $295, classes and weekday classes $475.",
+   "Summer camp per week: full day $790, half day $490, Advanced Player Pathway $730; registration opens Jan 4.",
+   "Spring Rec hours still differ between Oumou's schedule and Mal's Facilities table.",
+   "Still blank: winter and spring camp pricing, and where each school stands."
   ],
   "kind": "Planning notes",
-  "modified": "2026-12-14T04:47:22.752Z",
+  "modified": "2026-12-14T18:10:30.647Z",
   "openQuestions": [
    "How do we improve the Advanced Player Pathway camp?",
-   "Who from the Academy needs to agree to the Community-to-Academy ideas?",
    "Which five schools do we target first for the school program?",
    "Do we rent BMCC gym space for summer camp?",
-   "Which Spring Rec hours are right at Chelsea Waterside and Pier 40 indoor?"
+   "Which Spring Rec hours are right at Chelsea Waterside and Pier 40 indoor?",
+   "What do we tell families about the Community-to-Academy changes, and when?"
   ],
-  "summary": "The fill-in sheet for Tuesday's Dec 15 planning meeting. Most tables are now filled in, including your priorities and school facilities list; registration targets, camp pricing and school status are still blank.",
+  "summary": "The fill-in sheet for Tuesday's Dec 15 planning meeting. Nearly every table is filled in now, including spring targets and summer camp prices; winter and spring camp pricing and the school status table are still blank.",
   "title": "Community Programs Prep Sheet — Dec 15 meeting",
   "url": "https://docs.google.com/document/d/1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw/edit?usp=drivesdk&ouid=114282482648379906347"
  },
@@ -1336,8 +1346,8 @@
     "text": "Nirmala to send the expenditure and revenue figures to Paul for the board presentation"
    },
    {
-    "done": false,
-    "doneAt": null,
+    "done": true,
+    "doneAt": "2026-12-14T20:55:00Z",
     "due": null,
     "id": "nirmala-billcom-demo-call",
     "note": "Your notes say Nirmala sets up the call.",
@@ -1947,29 +1957,31 @@
   "cats": [
    "finance"
   ],
-  "date": "2026-12-08",
+  "date": "2026-12-14",
   "decisions": [
+   "Move to one weekly one-hour finance meeting on Mondays, 1:30–2:30.",
+   "Proceed with Byga, starting with a finance demo on Jan 5.",
    "Showcase and travel spending needs approval beforehand, not retroactive sign-off.",
-   "Showcase spending policy: KP drafts it over the break and Nirmala reviews it Monday morning.",
    "Use QuickBooks, not PlayMetrics, as the source for financial figures.",
-   "Explore Bill.com for accounts payable, starting with a demo call next week.",
    "Hold the credit card access for Kyle and KP until the Bank of America access is sorted."
   ],
   "fileId": "11vtYiwpOpm4eid8Z6-LUL0NpH_jIqk3uyd0Kg4qVkhc",
   "keyPoints": [
-   "Dec 14 agenda: Bill.com demo date, Nirmala's gaps list, and W9s and the 1099 spreadsheet.",
-   "Also Dec 14: verify the $182,000 of non-cash contributions for the audit.",
-   "Also Dec 14: a cash projection to fiscal year-end, and when reserves must top up accounts.",
-   "Bank of America is still unresolved; Andy needs to log in as account owner.",
-   "Soccer Post: a proper ordering system is needed, with more detail recorded when money is spent."
+   "Dec 14: the Bill.com demo invite is for Wednesday at 2 PM; Byga's finance demo is Jan 5 at 1:30.",
+   "Nirmala sends the final finance gaps list by Wednesday.",
+   "The $182,000 of non-cash contributions needs verifying; 25-26 was not counted in full.",
+   "A good cash flow estimate is targeted for the first week of January, from the October package and the bank.",
+   "Paychex can't do the 1099s; the accounting firm can, at extra cost and time."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-14T02:39:16.822Z",
+  "modified": "2026-12-14T19:16:08.333Z",
   "openQuestions": [
    "What ordering system should Soccer Post purchases go through?",
-   "When do accounts need topping up from reserves before the fiscal year ends?"
+   "When do accounts need topping up from reserves before the fiscal year ends?",
+   "Should the club open an Amazon Business account under the finance address for small purchases?",
+   "Can card and Zeffy transactions be detailed in an internal report that matches the bank?"
   ],
-  "summary": "The shared notes doc for the Monday and Tuesday calls with Nirmala. Monday's Dec 14 agenda now covers the Bill.com demo, the gaps list, the $182,000 of non-cash contributions and a cash projection.",
+  "summary": "The shared notes doc for the finance calls with Nirmala, now one Monday hour. Dec 14 set the Bill.com and Byga demos and a cash estimate for early January; its recap is filled in.",
   "title": "Nirmala Finance Weekly (running notes)",
   "url": "https://docs.google.com/document/d/11vtYiwpOpm4eid8Z6-LUL0NpH_jIqk3uyd0Kg4qVkhc/edit"
  },
