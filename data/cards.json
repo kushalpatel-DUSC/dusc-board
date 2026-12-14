@@ -1051,10 +1051,11 @@
   "status": "waiting",
   "time": null,
   "title": "Schedule Media Day for youngers and Media Day pt 2 for Olders",
-  "updatedAt": "2026-12-14T20:14:34.294Z",
+  "updatedAt": "2026-12-14T20:14:40.685Z",
   "userEdited": true,
-  "waitingOn": null,
-  "waitingSince": "2026-12-14T20:14:34.294Z"
+  "waitingOn": "Bryan Frames",
+  "waitingSince": "2026-12-14T20:14:34.294Z",
+  "project": null
  },
  "cafeteria-space-photo-jesse-gustavo": {
   "area": "Facilities",
