@@ -244,7 +244,7 @@
    "academy"
   ],
   "createdAt": "2026-12-11T20:33:06Z",
-  "doneAt": null,
+  "doneAt": "2026-12-14T03:03:28.365Z",
   "due": "2026-12-31",
   "id": "ar-collection-before-january",
   "note": "Andy's near-term cash priority; you counted about seven non-paying SFA players.",
@@ -256,10 +256,10 @@
   "raised": "2026-12-11",
   "source": "Weekly Finance Call Andy+Paul — Dec 11 (Gemini notes)",
   "sourceUrl": "https://docs.google.com/document/d/1vKEJfcIs1JFmBARw0z64fl8pvA14NHt3WduqNhtCXfo/edit?usp=drivesdk&ouid=114282482648379906347",
-  "status": "todo",
+  "status": "done",
   "title": "Collect the outstanding receivables before January: Academy and D-League balances, other programs, and the SFA players who have not paid",
-  "updatedAt": "2026-12-11T20:33:06Z",
-  "userEdited": false,
+  "updatedAt": "2026-12-14T03:03:28.365Z",
+  "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
  },
