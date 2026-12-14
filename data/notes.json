@@ -1381,6 +1381,56 @@
   "title": "Finance Weekly — Dec 7 (Gemini notes)",
   "url": "https://docs.google.com/document/d/1D_SiNYkUniKvr_Wvi4sVQzx4lZdXEW3i2WYI-wNe7JU/edit?usp=drivesdk&ouid=114282482648379906347"
  },
+ "finance-weekly-2026-12-14": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "group-cash-estimate-reserves",
+    "note": "Target: first week of January; KP to help synthesize the data and handle leadership's format asks.",
+    "owner": "TBD",
+    "raised": "2026-12-14",
+    "text": "The group to build a cash estimate that sets budgeted expenses against the bank balance to show when reserves run down"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "group-weekly-cashflow-review",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-12-14",
+    "text": "The group to set aside 10 minutes in each weekly finance meeting to refine the cash flow model"
+   }
+  ],
+  "cats": [
+   "finance"
+  ],
+  "date": "2026-12-14",
+  "decisions": [
+   "Move to one weekly one-hour finance meeting on Mondays, 1:30–2:30 PM, instead of back-to-back days.",
+   "Hold the Bill.com demo on Wednesday at 2 PM.",
+   "Proceed with adopting Byga, with a finance demo on Jan 5 and an ops demo on Jan 6."
+  ],
+  "fileId": "10LdAu25RjmsPkT3Y7Ah7cn4AvH9R6_clcXz1Xm-xYFI",
+  "keyPoints": [
+   "Bill.com Spend & Expense would give staff debit-style cards capped at $500, with receipt photos and QuickBooks categories and classes picked at the time of purchase.",
+   "Nirmala proposed a dedicated Amazon Business account under the finance address so receipts for small purchases go straight to her and Noemi.",
+   "Adidas non-cash contributions must follow actual spend (about $206,000 over two years), so about $182,000 is to be adjusted across FY24-25 and FY25-26.",
+   "Kristen's extra hours on the BFA project were confirmed as already approved for payroll.",
+   "Paychex can't file 1099s because vendors are paid through AP and QuickBooks; without someone collecting W-9s the filings will take time and add accounting costs.",
+   "KP shared a longer-term idea for an internal operations app that unifies reimbursements, replenishments and card spending and syncs with bank statements."
+  ],
+  "kind": "Gemini meeting notes",
+  "modified": "2026-12-14T19:21:48.393Z",
+  "openQuestions": [
+   "Who collects W-9s and runs the 1099 filings now that the part-time finance role is empty, and at what extra accounting cost?"
+  ],
+  "summary": "KP and Nirmala agreed to fold their two weekly finance meetings into one Monday hour and lined up two system reviews: the Bill.com demo on Wednesday Dec 23 at 2 PM and Byga finance and ops demos on Jan 5 and 6. They also covered the Adidas non-cash contribution adjustment, a cash-flow estimate due the first week of January, and how to handle year-end 1099s.",
+  "title": "Finance Weekly — Dec 14 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/10LdAu25RjmsPkT3Y7Ah7cn4AvH9R6_clcXz1Xm-xYFI/edit?usp=drivesdk&ouid=114282482648379906347"
+ },
  "finance-weekly-nov2": {
   "actions": [
    {

@@ -772,6 +772,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "byga-demo-topics-email": {
+  "cats": [
+   "ops",
+   "finance"
+  ],
+  "createdAt": "2026-12-14T20:33:00Z",
+  "doneAt": null,
+  "due": null,
+  "id": "byga-demo-topics-email",
+  "note": "Team agreed to go ahead with Byga; the demos are meant to surface non-negotiables before a midyear switch.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Systems and website",
+  "raised": "2026-12-14",
+  "source": "Finance Weekly — Dec 14 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/10LdAu25RjmsPkT3Y7Ah7cn4AvH9R6_clcXz1Xm-xYFI/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Email the team for the topics and must-have features to cover in the Byga demos (finance Jan 5, ops Jan 6)",
+  "updatedAt": "2026-12-14T20:33:00Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "c-mwlfv57j-uqblq": {
   "area": null,
   "cats": [
@@ -1044,6 +1069,7 @@
   "pinned": false,
   "pinnedAt": null,
   "priority": null,
+  "project": null,
   "raised": "2026-12-10",
   "source": "Quick list",
   "sourceKind": "quick",
@@ -1054,8 +1080,7 @@
   "updatedAt": "2026-12-14T20:14:40.685Z",
   "userEdited": true,
   "waitingOn": "Bryan Frames",
-  "waitingSince": "2026-12-14T20:14:34.294Z",
-  "project": null
+  "waitingSince": "2026-12-14T20:14:34.294Z"
  },
  "cafeteria-space-photo-jesse-gustavo": {
   "area": "Facilities",
@@ -1781,6 +1806,30 @@
   "title": "Set up the monthly finance meeting structure: budget vs actuals by program, forecast, receivables, registrant data, cash flow, open items",
   "updatedAt": "2026-11-10T04:24:26.609Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "finance-meetings-monday-combine": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-12-14T20:33:00Z",
+  "doneAt": null,
+  "due": null,
+  "id": "finance-meetings-monday-combine",
+  "note": "Agreed with Nirmala on Dec 14; the Dec 21 Finance Weekly is still set for 1:30–2:00.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": null,
+  "raised": "2026-12-14",
+  "source": "Finance Weekly — Dec 14 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/10LdAu25RjmsPkT3Y7Ah7cn4AvH9R6_clcXz1Xm-xYFI/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Combine the finance meetings with Nirmala into one weekly Monday session, 1:30–2:30 PM, in place of the back-to-back Monday and Tuesday meetings",
+  "updatedAt": "2026-12-14T20:33:00Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
@@ -3268,6 +3317,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "ops-app-expense-prototype": {
+  "cats": [
+   "finance",
+   "ops"
+  ],
+  "createdAt": "2026-12-14T20:33:00Z",
+  "doneAt": null,
+  "due": null,
+  "id": "ops-app-expense-prototype",
+  "note": "Zeffy breakdowns lack class and program categories, so Nirmala still enters and reconciles them by hand.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Policies and controls",
+  "raised": "2026-12-14",
+  "source": "Finance Weekly — Dec 14 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/10LdAu25RjmsPkT3Y7Ah7cn4AvH9R6_clcXz1Xm-xYFI/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Build a prototype of the internal operations app that brings reimbursements, replenishments and card spending together and syncs with bank statements",
+  "updatedAt": "2026-12-14T20:33:00Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "ops-meeting-dec15-agenda-invite": {
   "cats": [
    "ops"
@@ -3335,6 +3409,30 @@
   "status": "todo",
   "title": "Review the financial results of past GA showcases and tournaments to see where they stopped breaking even and why",
   "updatedAt": "2026-12-11T20:33:06Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "paul-1099-filing-plan": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-12-14T20:33:00Z",
+  "doneAt": null,
+  "due": null,
+  "id": "paul-1099-filing-plan",
+  "note": "Vendors are paid through AP and QuickBooks; with no one collecting W-9s, Nirmala flagged the time and cost.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Audit and year-end",
+  "raised": "2026-12-14",
+  "source": "Finance Weekly — Dec 14 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/10LdAu25RjmsPkT3Y7Ah7cn4AvH9R6_clcXz1Xm-xYFI/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Agree with Paul how the year-end 1099s will be filed, since Paychex can't file them and doing them by hand will add accounting costs",
+  "updatedAt": "2026-12-14T20:33:00Z",
   "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
@@ -3888,6 +3986,31 @@
   "title": "Send Andy your input on the Project Roster Rightsize plan: edits or additions, ideas for next steps, and how and when to involve Alex and Jason",
   "updatedAt": "2026-12-09T05:21:16.317Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "schneps-eblast-content": {
+  "cats": [
+   "ops"
+  ],
+  "createdAt": "2026-12-14T20:33:00Z",
+  "doneAt": null,
+  "due": "2026-12-16",
+  "id": "schneps-eblast-content",
+  "note": "Alex needs the artwork asap; you want the eblast to 35,278 downtown parents of kids 4–12 out Wednesday.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": "urgent",
+  "project": null,
+  "raised": "2026-12-14",
+  "source": "Email: eblast info",
+  "sourceKind": "email",
+  "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1884204586165714234",
+  "status": "todo",
+  "title": "Send Schneps Media DUSC's billing details and the eblast content (subject line, headline, 600px image, 100–300 word blurb, link)",
+  "updatedAt": "2026-12-14T20:33:00Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
