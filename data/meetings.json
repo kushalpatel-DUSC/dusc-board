@@ -575,6 +575,37 @@
   "updatedAt": "2026-11-09T19:20:00Z",
   "userEdited": false
  },
+ "2vh0pdbcl54kejd1cqa2fm8o49": {
+  "agenda": [],
+  "agendaUpdatedAt": null,
+  "attendees": [
+   {
+    "email": "kyle.hagenburger@dusc.net",
+    "name": "Kyle Hagenburger"
+   }
+  ],
+  "end": "2026-12-15T12:00:00-05:00",
+  "eventId": "2vh0pdbcl54kejd1cqa2fm8o49",
+  "htmlLink": "https://www.google.com/calendar/event?eid=MnZoMHBkYmNsNTRrZWpkMWNxYTJmbThvNDkga3VzaGFsLnBhdGVsQGR1c2MubmV0&ctz=America/New_York",
+  "meetUrl": null,
+  "prep": {
+   "highlights": [],
+   "suggested": [
+    "Per diem reimbursement procedures: draft before Jan 5",
+    "MLS Next Coordinator role: decide",
+    "27-28 season and 5-year vision: plan with Andy in January",
+    "Soccer.com slide deck: Kyle to share"
+   ],
+   "summary": "An extra in-person hour with Kyle at the office, the day after Monday's 1:1, so anything Monday doesn't finish (MLS NEXT Fest travel spending, tryouts, Media Day) can carry over. Your per diem procedures with Kyle are due Jan 5."
+  },
+  "recurringEventId": null,
+  "seriesKey": "kyle-1on1",
+  "start": "2026-12-15T11:00:00-05:00",
+  "status": "upcoming",
+  "title": "Kyle/Kushal",
+  "updatedAt": "2026-12-14T00:31:00Z",
+  "userEdited": false
+ },
  "36vp5aufuvs8frhp21rfk3fujg": {
   "agenda": [],
   "agendaUpdatedAt": null,

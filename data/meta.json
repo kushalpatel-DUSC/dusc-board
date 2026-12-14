@@ -115,11 +115,11 @@
   "connectChecked": 0,
   "connected": 0,
   "flagged": 0,
-  "lastRun": "2026-12-13T20:30:07Z",
+  "lastRun": "2026-12-14T00:31:00Z",
   "lastRunStatus": "ok",
-  "meetingsChanged": 0,
+  "meetingsChanged": 1,
   "meetingsProcessed": 0,
-  "scanned": 18
+  "scanned": 8
  },
  "prework": {
   "createdAt": "2026-11-25T03:20:14Z",
