@@ -31,9 +31,10 @@ prompt updated too.
 
 ## The staff page (locked)
 
-`staff.html` is the staff calendar: every team's key dates (Ops, Finance, Coaches, Vol. coaches, Parents, Board,
-Marketing) with owner and notes, and the Planning tab's checkpoints shown as overdue, due in 2 weeks, upcoming, no
-date yet or done. It is not linked from the public pages and asks search engines not to list it.
+`staff.html` is the staff calendar. It has three tabs: Key dates (every team's dates as a list, with filters for
+Ops, Finance, Coaches, Vol. coaches, Parents, Board and Marketing, and owner and notes), Calendar (the same dates on
+a month grid, with the planning checkpoints as an optional overlay) and Planning (the Planning tab's checkpoints
+shown as overdue, due in 2 weeks, upcoming, no date yet or done). It is not linked from the public pages and asks search engines not to list it.
 
 The page itself holds no calendar data. The data is in `staff-vault.json`, encrypted the same way as
 `program-dashboard/vault.json` (see `program-dashboard/build.py`): one AES-256-GCM blob, with a slot per password

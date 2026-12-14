@@ -118,6 +118,32 @@ details.fold > summary .n{font-family:var(--body);font-size:13px;font-weight:500
 details.fold > summary::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);align-self:center}
 details.fold[open] > summary::after{transform:rotate(-135deg)}
 details.fold .lead{margin:0 0 6px;font-size:14px;color:var(--muted);max-width:66ch}
+/* month grid (the Calendar tab) */
+.gnav{display:flex;align-items:center;gap:10px;margin-top:22px}
+.gnav h2{margin:0;font-family:var(--display);font-weight:600;font-size:22px;flex:1}
+.gnav .rnd{width:42px;height:42px;border:1px solid var(--line-2);border-radius:50%;display:grid;place-items:center;font-size:18px;flex:none}
+.gnav button:disabled{opacity:.35;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin-top:12px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.grid .wd{font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);padding:8px 6px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cell{min-height:104px;padding:6px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:3px;text-align:left;align-items:stretch;min-width:0}
+.cell.out{background:var(--surface);opacity:.55}
+.cell.today{background:var(--today)}
+.cell[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--fg)}
+.cell .num{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
+.cell.today .num{color:var(--accent)}
+.cell .pill{display:flex;align-items:center;gap:5px;font-size:12px;line-height:1.25;color:var(--fg);min-width:0}
+.cell .pill span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.cell .more{font-size:12px;color:var(--muted)}
+.cell .dots{display:none;gap:3px;flex-wrap:wrap}
+.dot.cp{border-radius:2px;background:none;box-shadow:inset 0 0 0 2px var(--muted)}
+.dot.cp.late{box-shadow:inset 0 0 0 2px var(--bad)}
+.dot.cp.done{background:var(--ok);box-shadow:none}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;margin:12px 0 0;font-size:13px;color:var(--muted)}
+.legend span.k{display:inline-flex;align-items:center;gap:6px}
+.calnote{margin:10px 0 0;font-size:13px;color:var(--muted)}
+.day{margin-top:8px}
+.day h3{margin:22px 0 2px;font-size:17px;font-weight:600;display:flex;gap:6px 14px;align-items:baseline;flex-wrap:wrap}
+.link{color:var(--accent);text-decoration:underline;font-size:14px;font-weight:500}
 footer .wrap{padding-block:18px 36px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 /* admin panel */
 .admin{border-top:2px solid var(--fg);background:var(--surface)}
@@ -128,8 +154,10 @@ footer .wrap{padding-block:18px 36px;border-top:1px solid var(--line);font-size:
 @media (max-width:640px){
   .ev{grid-template-columns:minmax(0,1fr)} .ev .d small{display:inline;margin-left:6px}
   .tiles{grid-template-columns:repeat(2,minmax(0,1fr))} .sel{flex:1 1 140px}
+  .cell{min-height:58px;padding:5px 4px;align-items:center} .cell .pill,.cell .more{display:none} .cell .dots{display:flex;justify-content:center}
+  .grid .wd{text-align:center;padding:8px 2px}
 }
-@media print{ .mast .acts,.bar,.tabs,.admin,footer{display:none!important} .mast{background:none;color:#000} details.fold{break-before:page} }
+@media print{ .mast .acts,.bar,.tabs,.admin,footer,.gnav button,.day .link{display:none!important} .mast{background:none;color:#000} details.fold{break-before:page} }
 </style>
 </head>
 <body>
@@ -158,13 +186,13 @@ footer .wrap{padding-block:18px 36px;border-top:1px solid var(--line);font-size:
   <div class="acts"><a class="mbtn" id="wbLink" target="_blank" rel="noopener noreferrer" hidden>Open the workbook</a><button class="mbtn" id="adminOpen" type="button" hidden>Admin</button><button class="mbtn" id="lock" type="button">Lock</button></div>
 </div></header>
 <nav class="tabs" aria-label="View"><div class="wrap">
-  <div class="seg" role="group" aria-label="View"><button type="button" id="tabDates" aria-pressed="true">Key dates</button><button type="button" id="tabPlan" aria-pressed="false">Planning</button></div>
+  <div class="seg" role="group" aria-label="View"><button type="button" id="tabDates" aria-pressed="true">Key dates</button><button type="button" id="tabCal" aria-pressed="false">Calendar</button><button type="button" id="tabPlan" aria-pressed="false">Planning</button></div>
   <p id="tabNote"></p>
 </div></nav>
 <section class="bar" id="barDates"><div class="wrap">
   <div class="chips" id="teamChips" role="group" aria-label="Team"></div>
   <div class="row2"><input class="search" id="qDates" type="search" placeholder="Search key dates" aria-label="Search key dates" autocomplete="off"><select class="sel" id="fProgram" aria-label="Program"></select><select class="sel" id="fStatus" aria-label="Status"></select></div>
-  <div class="row2"><div class="seg" role="group" aria-label="When" id="whenSeg"><button type="button" data-w="up" aria-pressed="true">Upcoming</button><button type="button" data-w="past" aria-pressed="false">Past</button><button type="button" data-w="all" aria-pressed="false">All</button></div><label class="tog"><input type="checkbox" id="showNotes"> Show notes</label></div>
+  <div class="row2"><div class="seg" role="group" aria-label="When" id="whenSeg"><button type="button" data-w="up" aria-pressed="true">Upcoming</button><button type="button" data-w="past" aria-pressed="false">Past</button><button type="button" data-w="all" aria-pressed="false">All</button></div><label class="tog" id="calPlanWrap" hidden><input type="checkbox" id="calPlan"> Show planning checkpoints</label><label class="tog"><input type="checkbox" id="showNotes"> Show notes</label></div>
 </div></section>
 <section class="bar" id="barPlan" hidden><div class="wrap">
   <div class="tiles" id="tiles" role="group" aria-label="Status"></div>
@@ -365,7 +393,7 @@ footer .wrap{padding-block:18px 36px;border-top:1px solid var(--line);font-size:
   };
   const PROG = {'Academy': 's-academy', 'Rec League': 's-rec', 'Classes': 's-classes', 'Camps': 's-camps', 'Events': 's-events'};
   const SOFT = {'review': 1, 'estimate': 1, 'to schedule': 1, 'draft': 1, 'tentative': 1};
-  const S = {tab: 'dates', team: '', program: '', status: '', when: 'up', q: '', notes: false, pTeam: '', pStatus: '', pq: ''};
+  const S = {tab: 'dates', team: '', program: '', status: '', when: 'up', q: '', notes: false, pTeam: '', pStatus: '', pq: '', month: '', day: '', calPlan: false};
   const words = (q) => q.toLowerCase().split(/\s+/).filter(Boolean);
   const hit = (hay, ws) => ws.every((w) => hay.includes(w));
   const chip = (label, n, on, click) => h('button', {type: 'button', class: 'chip', 'aria-pressed': on ? 'true' : 'false', onclick: click}, label, h('span', {class: 'n'}, n));
@@ -386,11 +414,12 @@ footer .wrap{padding-block:18px 36px;border-top:1px solid var(--line);font-size:
           d.st ? h('span', {class: 'badge' + (SOFT[d.st.toLowerCase()] ? ' warn' : '')}, d.st) : null, d.ow ? h('span', null, 'Owner: ' + d.ow) : null,
           d.au.length ? h('span', {class: 'aud'}, d.au.map((a) => h('span', null, a))) : null), notes));
   };
+  const teamChips = (base) => el('teamChips').replaceChildren(chip('All teams', base.length, !S.team, () => { S.team = ''; draw(); }), ...DATA.teams.map((t) => chip(t, base.filter((d) => d.au.includes(t)).length, S.team === t, () => { S.team = S.team === t ? '' : t; draw(); })));
   const drawDates = () => {
     const ws = words(S.q);
     const base = DATA.dates.filter((d) => (!S.program || d.pr === S.program) && (!S.status || d.st === S.status) && (!ws.length || hit(d._h, ws)) &&
       (S.when === 'all' || (S.when === 'up' ? (!d.s || d.e >= TODAY) : (d.s && d.e < TODAY))));
-    el('teamChips').replaceChildren(chip('All teams', base.length, !S.team, () => { S.team = ''; draw(); }), ...DATA.teams.map((t) => chip(t, base.filter((d) => d.au.includes(t)).length, S.team === t, () => { S.team = S.team === t ? '' : t; draw(); })));
+    teamChips(base);
     const rows = base.filter((d) => !S.team || d.au.includes(S.team)), dated = rows.filter((d) => d.s), undated = rows.filter((d) => !d.s), out = [];
     if (S.when === 'past') dated.reverse();
     const under = S.when === 'up' ? dated.filter((d) => d.s < TODAY) : [], rest = S.when === 'up' ? dated.filter((d) => d.s >= TODAY) : dated;
@@ -442,24 +471,88 @@ footer .wrap{padding-block:18px 36px;border-top:1px solid var(--line);font-size:
     }
     el('list').replaceChildren(...out);
   };
+  // ---- the Calendar tab: the same key dates on a month grid. A span longer than two weeks sits on its first and last day only.
+  const DOW = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  const drawCal = () => {
+    const ws = words(S.q), fits = (d) => (!S.program || d.pr === S.program) && (!S.status || d.st === S.status) && (!ws.length || hit(d._h, ws));
+    const base = DATA.dates.filter((d) => d.s && fits(d));
+    teamChips(base);
+    const dates = base.filter((d) => !S.team || d.au.includes(S.team));
+    const loose = DATA.dates.filter((d) => !d.s && fits(d) && (!S.team || d.au.includes(S.team))).length;
+    const cps = S.calPlan ? DATA.plan.filter((p) => p.due && (!S.team || p.team === S.team) && (!ws.length || hit(p._h, ws)) && (!S.program || (DATA._byId[p.kid] || {}).pr === S.program)) : [];
+    const byDay = {}, put = (k, x) => { (byDay[k] = byDay[k] || []).push(x); };
+    for (const d of dates) {
+      const n = between(d.e, d.s);
+      if (n > 13) { put(d.s, {d, tag: 'Starts: '}); put(d.e, {d, tag: 'Ends: '}); } else for (let i = 0; i <= n; i++) put(addDays(d.s, i), {d, tag: ''});
+    }
+    for (const p of cps) put(p.due, {p});
+    if (!S.month) S.month = TODAY.slice(0, 7);
+    if (S.month < DATA._minM) S.month = DATA._minM;
+    if (S.month > DATA._maxM) S.month = DATA._maxM;
+    const monthAt = (n) => new Date(Date.UTC(+S.month.slice(0, 4), +S.month.slice(5) - 1 + n, 1, 12)).toISOString().slice(0, 10);
+    const first = S.month + '-01', last = addDays(monthAt(1), -1), start = addDays(first, -D(first).getUTCDay());
+    const go = (n) => { S.month = monthAt(n).slice(0, 7); S.day = ''; drawCal(); };
+    const nav = h('div', {class: 'gnav'},
+      h('button', {type: 'button', class: 'rnd', id: 'gPrev', 'aria-label': 'Previous month', disabled: S.month <= DATA._minM, onclick: () => go(-1)}, '‹'),
+      h('h2', {id: 'gTitle'}, monthName(first)),
+      h('button', {type: 'button', class: 'chip', id: 'gToday', onclick: () => { S.month = TODAY.slice(0, 7); S.day = TODAY; drawCal(); }}, 'Today'),
+      h('button', {type: 'button', class: 'rnd', id: 'gNext', 'aria-label': 'Next month', disabled: S.month >= DATA._maxM, onclick: () => go(1)}, '›'));
+    const mark = (x) => x.p ? h('span', {class: 'dot cp' + (x.p.done ? ' done' : pstatus(x.p) === 'Overdue' ? ' late' : '')}) : h('span', {class: 'dot ' + (PROG[x.d.pr] || '')});
+    const cells = DOW.map((d) => h('div', {class: 'wd'}, d));
+    for (let i = 0; i < 42; i++) {
+      const k = addDays(start, i), out = k.slice(0, 7) !== S.month;
+      if (i === 35 && out) break;      // a sixth week is drawn only when the month reaches into it
+      const xs = byDay[k] || [];
+      cells.push(h('button', {type: 'button', class: 'cell' + (out ? ' out' : '') + (k === TODAY ? ' today' : ''), 'data-day': k, 'aria-pressed': S.day === k ? 'true' : 'false',
+        'aria-label': fmt(k, {month: 'long', day: 'numeric'}) + ', ' + xs.length + (xs.length === 1 ? ' item' : ' items'),
+        onclick: () => { S.day = S.day === k ? '' : k; if (out) S.month = k.slice(0, 7); drawCal(); }},
+        h('span', {class: 'num'}, String(+k.slice(8))),
+        xs.slice(0, 3).map((x) => h('span', {class: 'pill'}, mark(x), h('span', null, x.p ? x.p.cp : x.tag + x.d.ev))),
+        xs.length > 3 ? h('span', {class: 'more'}, '+' + (xs.length - 3) + ' more') : null,
+        h('span', {class: 'dots'}, xs.slice(0, 6).map(mark))));
+    }
+    const key = (cls, label) => h('span', {class: 'k'}, h('span', {class: 'dot ' + cls}), label);
+    const legend = h('p', {class: 'legend'}, Object.keys(PROG).filter((p) => DATA.dates.some((d) => d.pr === p)).map((p) => key(PROG[p], p)), key('', 'Other'),
+      S.calPlan ? [key('cp', 'Checkpoint'), key('cp late', 'Overdue checkpoint'), key('cp done', 'Done')] : null);
+    let panel;
+    if (S.day) {
+      const xs = byDay[S.day] || [];
+      panel = h('div', {class: 'day', id: 'dayPanel'}, h('h3', null, fmt(S.day, {weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'}), h('button', {type: 'button', class: 'link', id: 'wholeMonth', onclick: () => { S.day = ''; drawCal(); }}, 'Show the whole month')),
+        xs.length ? xs.map((x) => (x.p ? planRow(x.p, true) : dateRow(x.d))) : h('p', {class: 'empty'}, 'Nothing on this day.'));
+    } else {
+      const inMonth = dates.filter((d) => d.s <= last && d.e >= first), due = cps.filter((p) => p.due >= first && p.due <= last);
+      panel = h('div', {class: 'day', id: 'dayPanel'},
+        inMonth.length ? group('Key dates in ' + monthName(first), inMonth.map((d) => dateRow(d))) : h('p', {class: 'empty'}, 'No key dates match in ' + monthName(first) + '.'),
+        due.length ? group('Checkpoints due in ' + monthName(first), due.map((p) => planRow(p))) : null);
+    }
+    el('list').replaceChildren(nav, h('div', {class: 'grid', id: 'grid'}, cells), legend,
+      loose ? h('p', {class: 'calnote'}, loose + (loose === 1 ? ' matching row has' : ' matching rows have') + ' no date yet, so ' + (loose === 1 ? 'it is' : 'they are') + ' not on the calendar. Find ' + (loose === 1 ? 'it' : 'them') + ' under Key dates, in "No date yet".') : null, panel);
+  };
+  const NOTE = {dates: 'Every team\'s key dates. To change one, edit the workbook; this page follows by the next morning.',
+    cal: 'The key dates on a month grid. Pick a day to see it in full; a span longer than two weeks shows on its first and last day.',
+    plan: 'Prep steps counted back from each key date. To mark one done, put Y in the Done column of the workbook\'s Planning tab.'};
+  const redraw = () => (S.tab === 'plan' ? drawPlan() : S.tab === 'cal' ? drawCal() : drawDates());
   const draw = () => {
-    const plan = S.tab === 'plan';
-    el('tabDates').setAttribute('aria-pressed', plan ? 'false' : 'true'); el('tabPlan').setAttribute('aria-pressed', plan ? 'true' : 'false');
+    const plan = S.tab === 'plan', cal = S.tab === 'cal';
+    for (const [id, tab] of [['tabDates', 'dates'], ['tabCal', 'cal'], ['tabPlan', 'plan']]) el(id).setAttribute('aria-pressed', S.tab === tab ? 'true' : 'false');
     el('barDates').hidden = plan; el('barPlan').hidden = !plan;
-    el('tabNote').textContent = plan ? 'Prep steps counted back from each key date. To mark one done, put Y in the Done column of the workbook\'s Planning tab.' : 'Every team\'s key dates. To change one, edit the workbook; this page follows by the next morning.';
+    el('whenSeg').hidden = cal; el('calPlanWrap').hidden = !cal;
+    el('tabNote').textContent = NOTE[S.tab] || '';
     document.querySelectorAll('#whenSeg button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.w === S.when ? 'true' : 'false'));
-    if (plan) drawPlan(); else drawDates();
+    redraw();
   };
   const fill = (sel, first, values, picked) => { sel.replaceChildren(h('option', {value: ''}, first), ...values.map((v) => h('option', {value: v, selected: v === picked}, v))); };
   const load = (plainBytes) => {
     const p = JSON.parse(dec.decode(plainBytes));
     if (!p || !Array.isArray(p.dates) || !Array.isArray(p.plan)) throw new Error('data');
-    const s = (v) => (v == null ? '' : String(v));
+    const s = (v) => (v == null ? '' : String(v)), day = (v) => (/^\d{4}-\d{2}-\d{2}$/.test(s(v)) && !isNaN(D(s(v))) ? s(v) : '');
     p.teams = Array.isArray(p.teams) ? p.teams.map(s) : [];
-    p.dates = p.dates.map((d) => ({id: s(d.id), s: s(d.s), e: s(d.e) || s(d.s), ev: s(d.ev), pr: s(d.pr), gr: s(d.gr), ty: s(d.ty), st: s(d.st), ow: s(d.ow), fam: s(d.fam), tg: s(d.tg), pe: s(d.pe), no: s(d.no), so: s(d.so), au: Array.isArray(d.au) ? d.au.map(s) : []}));
-    p.plan = p.plan.map((c) => ({due: s(c.due), cp: s(c.cp), team: s(c.team), kid: s(c.kid), lead: typeof c.lead === 'number' ? c.lead : null, basis: c.basis === 'End' ? 'End' : 'Start', done: c.done === true, ow: s(c.ow), no: s(c.no)}));
+    p.dates = p.dates.map((d) => ({id: s(d.id), s: day(d.s), e: day(d.s) && day(d.e) >= day(d.s) ? day(d.e) : day(d.s), ev: s(d.ev), pr: s(d.pr), gr: s(d.gr), ty: s(d.ty), st: s(d.st), ow: s(d.ow), fam: s(d.fam), tg: s(d.tg), pe: s(d.pe), no: s(d.no), so: s(d.so), au: Array.isArray(d.au) ? d.au.map(s) : []}));
+    p.plan = p.plan.map((c) => ({due: day(c.due), cp: s(c.cp), team: s(c.team), kid: s(c.kid), lead: typeof c.lead === 'number' ? c.lead : null, basis: c.basis === 'End' ? 'End' : 'Start', done: c.done === true, ow: s(c.ow), no: s(c.no)}));
     p._byId = {}; for (const d of p.dates) { p._byId[d.id] = d; d._h = [d.ev, d.pr, d.gr, d.ty, d.st, d.ow, d.fam, d.tg, d.pe, d.no, d.au.join(' ')].join(' \n').toLowerCase(); }
     for (const c of p.plan) { const k = p._byId[c.kid]; c._h = [c.cp, c.team, c.ow, c.no, k ? k.ev + ' ' + k.gr + ' ' + k.pr : ''].join(' \n').toLowerCase(); }
+    const days = [...p.dates.filter((d) => d.s).flatMap((d) => [d.s, d.e]), ...p.plan.filter((c) => c.due).map((c) => c.due)].sort();
+    p._minM = (days[0] || TODAY).slice(0, 7); p._maxM = (days[days.length - 1] || TODAY).slice(0, 7);
     DATA = p;
     fill(el('fProgram'), 'All programs', [...new Set(p.dates.map((d) => d.pr).filter(Boolean))].sort(), S.program);
     fill(el('fStatus'), 'Any status', [...new Set(p.dates.map((d) => d.st).filter(Boolean))].sort(), S.status);
@@ -487,7 +580,7 @@ footer .wrap{padding-block:18px 36px;border-top:1px solid var(--line);font-size:
     SESSION = session;
     el('gate').hidden = true; el('app').hidden = false;
     el('adminOpen').hidden = session.role !== 'admin';
-    if (location.hash === '#planning') S.tab = 'plan';
+    if (location.hash === '#planning') S.tab = 'plan'; else if (location.hash === '#calendar') S.tab = 'cal';
     header(); draw();
   };
   let checked = Date.now();
@@ -513,12 +606,14 @@ footer .wrap{padding-block:18px 36px;border-top:1px solid var(--line);font-size:
   el('lock').addEventListener('click', async () => { forget(); await device.drop(); location.reload(); });
   el('adminOpen').addEventListener('click', () => { const a = el('admin'); a.hidden = !a.hidden; if (!a.hidden) { status(); a.scrollIntoView({behavior: 'smooth', block: 'start'}); } });
   el('tabDates').addEventListener('click', () => { S.tab = 'dates'; try { history.replaceState(null, '', '#dates'); } catch (e) { /* no history here */ } draw(); });
+  el('tabCal').addEventListener('click', () => { S.tab = 'cal'; try { history.replaceState(null, '', '#calendar'); } catch (e) { /* no history here */ } draw(); });
   el('tabPlan').addEventListener('click', () => { S.tab = 'plan'; try { history.replaceState(null, '', '#planning'); } catch (e) { /* no history here */ } draw(); });
-  el('qDates').addEventListener('input', (ev) => { S.q = ev.target.value; drawDates(); });
+  el('qDates').addEventListener('input', (ev) => { S.q = ev.target.value; redraw(); });
   el('qPlan').addEventListener('input', (ev) => { S.pq = ev.target.value; drawPlan(); });
-  el('fProgram').addEventListener('change', (ev) => { S.program = ev.target.value; drawDates(); });
-  el('fStatus').addEventListener('change', (ev) => { S.status = ev.target.value; drawDates(); });
-  el('showNotes').addEventListener('change', (ev) => { S.notes = ev.target.checked; drawDates(); });
+  el('fProgram').addEventListener('change', (ev) => { S.program = ev.target.value; redraw(); });
+  el('fStatus').addEventListener('change', (ev) => { S.status = ev.target.value; redraw(); });
+  el('showNotes').addEventListener('change', (ev) => { S.notes = ev.target.checked; redraw(); });
+  el('calPlan').addEventListener('change', (ev) => { S.calPlan = ev.target.checked; redraw(); });
   document.querySelectorAll('#whenSeg button').forEach((b) => b.addEventListener('click', () => { S.when = b.dataset.w; draw(); }));
   document.addEventListener('visibilitychange', () => { if (document.hidden || !SESSION) return; const t = todayNY(); if (t !== TODAY) { TODAY = t; draw(); } if (Date.now() - checked > 30 * 60 * 1000) { checked = Date.now(); refresh(); } });
   el('staffSuggest').addEventListener('click', () => { const a = 'abcdefghjkmnpqrstuvwxyz23456789', r = rand(15); let s = ''; for (let i = 0; i < 15; i++) { s += a[r[i] % a.length]; if (i % 5 === 4 && i < 14) s += '-'; } el('staffPw').value = s; });
