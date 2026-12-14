@@ -60,31 +60,31 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-13T20:48:48Z",
+  "at": "2026-12-14T10:56:58Z",
   "date": "2026-12-14",
   "items": [
    {
     "cardId": "community-prep-sheet-fill-in-dec11",
-    "mins": 60,
+    "mins": 45,
     "start": "09:00",
     "why": "Sheet due today; planning meeting Tuesday at 1:00"
    },
    {
     "cardId": "finance-streamlining-plan",
     "mins": 90,
-    "start": "10:15",
+    "start": "10:00",
     "why": "Overdue to Andy and Paul; feeds Thursday's session"
    },
    {
     "cardId": "c-mxhyfuzw-ix9ut",
     "mins": 30,
-    "start": "12:30",
+    "start": "12:00",
     "why": "Media Day is on Kyle's 2:00 agenda"
    },
    {
     "cardId": "cash-projection-nirmala",
     "mins": 15,
-    "start": "13:00",
+    "start": "12:45",
     "why": "Due today; raise it at the 1:30 Finance Weekly"
    }
   ],
@@ -92,7 +92,7 @@
    {
     "cardId": "c-mwzttgza-qh281",
     "date": "2026-12-15",
-    "why": "Indoor season starts Jan 11; Tuesday morning is free"
+    "why": "Indoor season starts Jan 11; Tuesday before 11:00 is free"
    },
    {
     "cardId": "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window",
@@ -105,7 +105,7 @@
     "why": "Before Thursday's workflow session on receipts"
    }
   ],
-  "summary": "Monday turns on finance: Finance Weekly with Nirmala at 1:30, which clashes with the Playbook AI call, then Kyle at 2:00. Finish the prep sheet and streamlining plan in the morning; have the cash projection ask ready before 1:30."
+  "summary": "Monday turns on finance: Finance Weekly with Nirmala at 1:30, clashing with the Playbook AI call, then Kyle at 2:00. Finish the prep sheet and streamlining plan this morning, and have the cash projection ask ready before 1:30."
  },
  "inbox": {
   "added": 0,
@@ -208,19 +208,19 @@
   "updatedAt": "2026-11-25T02:00:00Z"
  },
  "sync": {
-  "actionsAdded": 0,
+  "actionsAdded": 2,
   "brief": [
    {
-    "label": "Mon 12/14",
-    "text": "Finish your prep sheet tables before Monday's deadline; Gustavo, Cristian and Malorie have added their priorities, and the meeting is Tuesday at 1:00."
+    "label": "Today",
+    "text": "Send the agenda drafts: today's Finance Weekly and Kyle 1:1, then Tuesday's Kyle hour and Class/Rec/Camps meeting."
    },
    {
-    "label": "Mon 12/14",
-    "text": "Ask Nirmala for the cash projection and go through the audit loose ends at the 1:30 Finance Weekly."
+    "label": "Today",
+    "text": "Ask Nirmala for the cash projection and verify the $182,000 of non-cash contributions at the 1:30 Finance Weekly."
    },
    {
-    "label": "Mon 12/14",
-    "text": "Check and send the agenda drafts for Monday's Finance Weekly with Nirmala and 1:1 with Kyle."
+    "label": "Tue 12/15",
+    "text": "Settle spring targets, Rec hours, summer camp prices and school partners at the 1:00 in-person community programs meeting."
    },
    {
     "label": "Fri 12/18",
@@ -231,19 +231,9 @@
     "text": "Send Andy and Paul the finance streamlining plan; it was due Fri Dec 11 and is still open."
    }
   ],
-  "cardsAdded": 0,
+  "cardsAdded": 1,
   "cardsCompleted": 0,
   "deadlines": [
-   {
-    "date": "2026-12-13",
-    "label": "MLS Next Fest in Mesa ends",
-    "who": "Leanne"
-   },
-   {
-    "date": "2026-12-13",
-    "label": "Staff holiday bonus structure decided, for a Dec 15 payout",
-    "who": "Andy, Paul, KP"
-   },
    {
     "date": "2026-12-14",
     "label": "Community Programs prep sheet filled in",
@@ -286,8 +276,18 @@
    },
    {
     "date": "2026-12-15",
-    "label": "In-person ops meeting at about 3:00 PM: room booked, process list added",
-    "who": "Leanne, Mal"
+    "label": "In-person ops meeting at about 3:00 PM: agenda in the notes doc, not on the calendar",
+    "who": "KP, Mal, Leanne"
+   },
+   {
+    "date": "2026-12-15",
+    "label": "Kyle in person (11:00) and Class/Rec/Camps meeting (1:00): agenda emails drafted, waiting to send",
+    "who": "KP"
+   },
+   {
+    "date": "2026-12-16",
+    "label": "Ops Weekly Call (1:30) still on the calendar after the planned Tuesday in-person meeting",
+    "who": "KP, Mal, Leanne"
    },
    {
     "date": "2026-12-17",
@@ -320,6 +320,11 @@
     "who": "Gustavo"
    },
    {
+    "date": "2026-12-28",
+    "label": "Summer camp registration ready to open: prices, discounts, registration page",
+    "who": "KP"
+   },
+   {
     "date": "2026-12-30",
     "label": "NYC Parks new permit application window opens",
     "who": "Ops, KP"
@@ -332,12 +337,17 @@
    {
     "date": "2027-01-04",
     "label": "Summer camp registration opens",
-    "who": "Gustavo, Mal"
+    "who": "KP, Gustavo, Mal"
    },
    {
     "date": "2027-01-05",
     "label": "Per diem reimbursement procedures written with Kyle",
     "who": "KP, Kyle"
+   },
+   {
+    "date": "2027-01-05",
+    "label": "Spring School's Out Camp flyer, QR code and e-blast, asked of the media team",
+    "who": "Media team"
    },
    {
     "date": "2027-01-09",
@@ -380,19 +390,19 @@
     "who": "Ops, Leanne"
    }
   ],
-  "headline": "Monday is the crunch: the prep sheet is due, Nirmala needs the cash projection ask and audit loose ends, and two agenda emails wait to be sent; the finance job description is due Friday.",
-  "lastRun": "2026-12-13T20:48:48Z",
-  "lastRunStatus": "ok — no Drive doc changed since the 11:46am run and there are no new Gemini notes; the club calendar sheet and Calendar are unchanged. No day-before agenda due (Tuesday's are made Monday) and no recap due. Prep refreshed for 15 meetings; day plan written for Mon Dec 14.",
-  "meetingsRefreshed": 15,
-  "notesScanned": 19,
+  "headline": "Today is finance-heavy and four agenda drafts wait to be sent; Tuesday brings Kyle in person and the community programs planning meeting, and the finance job description is due Friday.",
+  "lastRun": "2026-12-14T10:56:58Z",
+  "lastRunStatus": "ok — 3 docs changed (prep sheet, Nirmala Finance Weekly, Ops Meeting); no new Gemini notes; club calendar sheet unchanged. Day-before agendas made for Tuesday's Kyle hour (notes doc) and Class/Rec/Camps meeting (agenda doc), drafts not sent. No recap due.",
+  "meetingsRefreshed": 16,
+  "notesScanned": 60,
   "themes": [
    {
     "name": "Deficit and cash",
-    "text": "The board saw the $596,000 forecast deficit on Dec 8. On Dec 11 Andy and Paul asked for a cash projection from Nirmala and receivables collected before January; you own both asks."
+    "text": "The board saw the $596,000 forecast deficit on Dec 8. Today's Finance Weekly asks Nirmala for a cash projection to year-end; collecting receivables before January is yours too."
    },
    {
     "name": "Audit and bank",
-    "text": "Audit closeout targets early January once you and Nirmala clear the loose ends and the auditors draft the 990. Bank of America goes in three steps; you and Paul own the medium-term plan."
+    "text": "Audit closeout targets early January; the $182,000 of non-cash contributions still needs verifying with Nirmala. Bank of America goes in three steps; you and Paul own the medium-term plan."
    },
    {
     "name": "Showcase spending",
@@ -404,11 +414,11 @@
    },
    {
     "name": "Community programs",
-    "text": "The Dec 15 prep sheet now has summer camp prices, spring classes and Gustavo's draft school offer; Cristian, Malorie and Gustavo added priorities. Your tables are still blank; the meeting is Tuesday at 1:00."
+    "text": "The prep sheet is now mostly filled in, your priorities included; targets, camp pricing and school status are still blank. The meeting is Tuesday at 1:00; its agenda email is drafted."
    },
    {
     "name": "Fields and permits",
-    "text": "The Parks new-permit window opens Dec 30 and your application card is overdue. Manhattan University talks wait on Thomas Giovatto's meetings."
+    "text": "The Parks new-permit window opens Dec 30 and your application card is overdue; permits lead the Tue Dec 15 ops agenda. Manhattan University talks wait on Thomas Giovatto's meetings."
    }
   ],
   "waitingLong": []

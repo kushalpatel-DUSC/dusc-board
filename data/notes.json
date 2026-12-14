@@ -457,6 +457,26 @@
     "owner": "TBD",
     "raised": "2026-12-07",
     "text": "Oumou and Cristian to fill in registrations and targets, spring schedules, prices and camp discounts on the Dec 15 prep sheet"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": "2027-01-05",
+    "id": "media-soc-spring-flyers-jan5",
+    "note": "Prep sheet, media needs",
+    "owner": "TBD",
+    "raised": "2026-12-14",
+    "text": "Media team to make the Spring School's Out Camp 2027 flyer with QR code and e-blast by Jan 5, as Oumou and Cristian asked"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "media-summer-camp-2027-flyers",
+    "note": "Summer camp registration opens Jan 4",
+    "owner": "TBD",
+    "raised": "2026-12-14",
+    "text": "Media team to make the Summer Camp 2027 flyer with QR code and e-blast, as Oumou and Cristian asked"
    }
   ],
   "cats": [
@@ -466,20 +486,22 @@
   "decisions": [],
   "fileId": "1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw",
   "keyPoints": [
-   "Summer camp at Pier 40, June 7 to Sep 3: full day $790 a week, half day $490.",
-   "Summer registration opens Jan 4; proposed discounts are $50 off per week and 10% for siblings.",
-   "Spring classes: Saturdays at St. Luke's rooftop from April 3, Sundays at Pier 40 rooftop from April 4.",
-   "Gustavo's draft school offer: ages 4–10, eight 50-minute sessions, free or $200–$240 per player.",
-   "Yours, still blank: top three priorities, school facilities, Community-to-Academy ideas and new space options."
+   "Top-three priorities are in from you, Oumou, Cristian, Gustavo and Malorie; more girls playing comes up most.",
+   "Prices stay the same for spring 2027: Rec $295, classes and weekday classes $475.",
+   "Camp discounts recommended: $50 off per summer week, 10% for siblings, and an early-bird rate.",
+   "Spring Rec times differ between the schedule and Facilities tables for Chelsea Waterside and Pier 40.",
+   "Still blank: registration targets, camp pricing, where each school stands, and the Community-to-Academy open points."
   ],
   "kind": "Planning notes",
-  "modified": "2026-12-12T22:20:08.133Z",
+  "modified": "2026-12-14T04:47:22.752Z",
   "openQuestions": [
    "How do we improve the Advanced Player Pathway camp?",
    "Who from the Academy needs to agree to the Community-to-Academy ideas?",
-   "Which five schools do we target first for the school program?"
+   "Which five schools do we target first for the school program?",
+   "Do we rent BMCC gym space for summer camp?",
+   "Which Spring Rec hours are right at Chelsea Waterside and Pier 40 indoor?"
   ],
-  "summary": "The fill-in sheet for Tuesday's Dec 15 community programs meeting, due Monday. Gustavo has now added his priorities and a draft school program offer; your own tables are still blank.",
+  "summary": "The fill-in sheet for Tuesday's Dec 15 planning meeting. Most tables are now filled in, including your priorities and school facilities list; registration targets, camp pricing and school status are still blank.",
   "title": "Community Programs Prep Sheet — Dec 15 meeting",
   "url": "https://docs.google.com/document/d/1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw/edit?usp=drivesdk&ouid=114282482648379906347"
  },
@@ -1885,18 +1907,19 @@
   ],
   "fileId": "11vtYiwpOpm4eid8Z6-LUL0NpH_jIqk3uyd0Kg4qVkhc",
   "keyPoints": [
-   "Dec 14 agenda: Bill.com demo date, Nirmala's gaps list, and prep for the Dec 17 Noemi session.",
-   "Also Dec 14: board follow-ups, tax returns and audit closeout, JetBlue flights, W9s and 1099s.",
-   "Nirmala brings a brief list by Dec 14: gaps to cover and tasks that can be systemized.",
+   "Dec 14 agenda: Bill.com demo date, Nirmala's gaps list, and W9s and the 1099 spreadsheet.",
+   "Also Dec 14: verify the $182,000 of non-cash contributions for the audit.",
+   "Also Dec 14: a cash projection to fiscal year-end, and when reserves must top up accounts.",
    "Bank of America is still unresolved; Andy needs to log in as account owner.",
    "Soccer Post: a proper ordering system is needed, with more detail recorded when money is spent."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-11T10:50:08.506Z",
+  "modified": "2026-12-14T02:39:16.822Z",
   "openQuestions": [
-   "What ordering system should Soccer Post purchases go through?"
+   "What ordering system should Soccer Post purchases go through?",
+   "When do accounts need topping up from reserves before the fiscal year ends?"
   ],
-  "summary": "The shared notes doc for the Monday and Tuesday calls with Nirmala. Monday's Dec 14 agenda is in, led by the Bill.com demo and Nirmala's list of finance role gaps.",
+  "summary": "The shared notes doc for the Monday and Tuesday calls with Nirmala. Monday's Dec 14 agenda now covers the Bill.com demo, the gaps list, the $182,000 of non-cash contributions and a cash projection.",
   "title": "Nirmala Finance Weekly (running notes)",
   "url": "https://docs.google.com/document/d/11vtYiwpOpm4eid8Z6-LUL0NpH_jIqk3uyd0Kg4qVkhc/edit"
  },
@@ -2271,14 +2294,14 @@
   ],
   "fileId": "1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg",
   "keyPoints": [
+   "Tue Dec 15 in person: permits, ref fees, the scheduling process and automated credit card reporting.",
+   "Also on Dec 15: looking ahead to spring and summer, and the club calendar.",
    "Dec 9: girls teams without an indoor slot train outside, with indoor space or Thompson Street in bad weather.",
    "January–February tournament plans are still awaited from Jesse, Jose Luis and Mauricio.",
-   "Kyle sends the winter message to parents on Friday Dec 11.",
-   "You added the GA Spring Showcase (April 1–4), showcase deposits and a reimbursement timeline for coaches.",
-   "Dec 2 items now struck through: Mal added you to the parent chat and confirmed Immaculate Conception Thursdays."
+   "GA Spring Showcase April 1–4: showcase deposits and a reimbursement timeline for coaches."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-11T01:08:14.052Z",
+  "modified": "2026-12-13T23:56:41.120Z",
   "openQuestions": [
    "What do Thompson Street and Charlton cost this winter?",
    "How much has the GA Winter Showcase cost against the $54,000 taken in?",
@@ -2287,7 +2310,7 @@
    "How does DUSC go about getting new Parks permits, such as the new Lower Riverside Park field?",
    "How can DUSC make the most of outdoor space over time?"
   ],
-  "summary": "The ops hub: action table, winter space tracker and meeting log. Mal's Dec 2 items are now struck through; the next meeting is planned in person on Tue Dec 15.",
+  "summary": "The ops hub: action table, winter space tracker and meeting log. The Tue Dec 15 in-person agenda is now in: permits, winter process fixes (ref fees, scheduling, automated card reporting), spring/summer and the club calendar.",
   "title": "DUSC Ops Meeting (running notes)",
   "url": "https://docs.google.com/document/d/1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg/edit"
  },
