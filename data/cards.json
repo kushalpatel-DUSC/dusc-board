@@ -1498,7 +1498,7 @@
    "rec"
   ],
   "createdAt": "2026-12-07T10:52:45Z",
-  "doneAt": null,
+  "doneAt": "2026-12-14T20:13:59.453Z",
   "due": "2026-12-11",
   "id": "community-prep-sheet-fill-in-dec11",
   "later": false,
@@ -1511,10 +1511,10 @@
   "raised": "2026-12-07",
   "source": "Community Programs Prep Sheet — Dec 15",
   "sourceUrl": "https://docs.google.com/document/d/1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw/edit?usp=drivesdk&ouid=114282482648379906347",
-  "status": "todo",
+  "status": "done",
   "title": "Fill in your parts of the Community Programs prep sheet by Friday Dec 11: NEST outline, St. Luke's, P.S. 234 facilities and your top three spring priorities",
   "triage": null,
-  "updatedAt": "2026-12-09T05:22:48.584Z",
+  "updatedAt": "2026-12-14T20:13:59.453Z",
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
