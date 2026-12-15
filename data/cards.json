@@ -2517,6 +2517,32 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "indeed-teamwork-camp-coach-posting": {
+  "cats": [
+   "staff",
+   "camps"
+  ],
+  "createdAt": "2026-12-15T20:53:58Z",
+  "doneAt": null,
+  "due": null,
+  "id": "indeed-teamwork-camp-coach-posting",
+  "note": "From the Dec 15 meeting: Gustavo is writing the camp coach job description; Indeed first, Teamwork Online as backup.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Staff and HR",
+  "raised": "2026-12-15",
+  "source": "Community Programs Prep Sheet — Dec 15",
+  "sourceUrl": "https://docs.google.com/document/d/1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Set up the club's Indeed and Teamwork Online accounts so the camp coach job can be posted",
+  "triage": "new",
+  "updatedAt": "2026-12-15T20:53:58Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "indoor-slots-u7-u8-leanne": {
   "cats": [
    "fields",
@@ -3312,6 +3338,32 @@
   "triage": null,
   "updatedAt": "2026-12-11T01:08:59.874Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "nyu-coaches-summer-camp-assistants": {
+  "cats": [
+   "camps",
+   "staff"
+  ],
+  "createdAt": "2026-12-15T20:53:58Z",
+  "doneAt": null,
+  "due": null,
+  "id": "nyu-coaches-summer-camp-assistants",
+  "note": "Dec 15 meeting: summer camps need engaged assistant coaches who enjoy playing.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Camps and community programs",
+  "raised": "2026-12-15",
+  "source": "Community Programs Prep Sheet — Dec 15",
+  "sourceUrl": "https://docs.google.com/document/d/1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Reach out to Joe Ruesgen and Scott Waddell about NYU men's and women's players as summer camp assistant coaches",
+  "triage": "new",
+  "updatedAt": "2026-12-15T20:53:58Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },

@@ -60,34 +60,42 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-15T16:52:01Z",
-  "date": "2026-12-15",
+  "at": "2026-12-15T20:53:58Z",
+  "date": "2026-12-16",
   "items": [
    {
-    "cardId": "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window",
-    "mins": 15,
+    "cardId": "schneps-eblast-content",
+    "mins": 45,
+    "start": "09:00",
+    "why": "Urgent and due today"
+   },
+   {
+    "cardId": "finance-streamlining-plan",
+    "mins": 90,
+    "start": "10:00",
+    "why": "Feeds Thursday's 1:30 workflow session"
+   },
+   {
+    "cardId": "reimbursement-policies-system",
+    "mins": 60,
+    "start": "13:00",
+    "why": "Receipt reimbursements come up Thursday at 1:30"
+   },
+   {
+    "cardId": "c-mwzttgza-qh281",
+    "mins": 60,
     "start": "15:00",
-    "why": "Permits lead the 3:15 Ops Team agenda"
+    "why": "Open afternoon; overdue since Nov 27"
    }
   ],
   "later": [
    {
-    "cardId": "c-mwzttgza-qh281",
-    "date": "2026-12-16",
-    "why": "Wednesday is open; space costs follow today's meetings"
-   },
-   {
-    "cardId": "finance-streamlining-plan",
-    "date": "2026-12-16",
-    "why": "Feeds Thursday's finance workflow session"
-   },
-   {
-    "cardId": "reimbursement-policies-system",
-    "date": "2026-12-17",
-    "why": "Before Thursday's 1:30 workflow session on receipts"
+    "cardId": "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window",
+    "date": "2026-12-22",
+    "why": "Ready before the Dec 23 Ops call; window opens Dec 30"
    }
   ],
-  "summary": "The afternoon runs on back-to-back meetings: the Finance Committee at 12:00, community programs 1:00–3:00 and the Ops Team at 3:15. Use the 15 minutes before 3:15 on the Parks permits, which lead its agenda."
+  "summary": "Wednesday is clear of meetings, so it is the day for overdue finance work. Send Schneps Media its eblast content first, then finish the streamlining plan and reimbursement fixes before Thursday's 1:30 workflow session."
  },
  "inbox": {
   "added": 0,
@@ -190,52 +198,32 @@
   "updatedAt": "2026-11-25T02:00:00Z"
  },
  "sync": {
-  "actionsAdded": 0,
+  "actionsAdded": 27,
   "brief": [
    {
-    "label": "Today",
-    "text": "Settle spring Rec hours, camp prices and the first school partners at 1:00; schedules, the coach roster and priorities are now on the prep sheet."
-   },
-   {
-    "label": "Today",
-    "text": "Agree the showcase deposit rule and the coach receipt timeline at the 3:15 Ops Team meeting; Parks permits lead its agenda."
-   },
-   {
-    "label": "Today",
-    "text": "Send the agenda emails drafted for the 1:00 community programs meeting and the 3:15 Ops Team, if not sent yet."
-   },
-   {
     "label": "Wed 12/16",
-    "text": "Send Schneps Media the billing details and eblast content; that card is marked urgent."
+    "text": "Send Schneps Media the billing details and eblast content; that card is marked urgent and due Wednesday."
    },
    {
     "label": "Stuck",
-    "text": "Send Andy and Paul the finance streamlining plan; it was due Fri Dec 11, and Thursday's workflow session feeds it."
+    "text": "Finish the finance streamlining plan for Andy and Paul; it was due Dec 11 and feeds Thursday's 1:30 workflow session."
+   },
+   {
+    "label": "Fri 12/18",
+    "text": "Finalize the finance job description for the 10:00 call with Andy and Paul so interviews can start in January."
+   },
+   {
+    "label": "Moving",
+    "text": "Set up Indeed and Teamwork Online and contact the NYU coaches, both agreed at today's community programs meeting."
+   },
+   {
+    "label": "This week",
+    "text": "Give owners to the Dec 15 camp and Rec next steps, starting with inviting Academy players into winter Rec."
    }
   ],
-  "cardsAdded": 0,
+  "cardsAdded": 2,
   "cardsCompleted": 0,
   "deadlines": [
-   {
-    "date": "2026-12-15",
-    "label": "Finance Committee meeting (12:00)",
-    "who": "KP"
-   },
-   {
-    "date": "2026-12-15",
-    "label": "Community programming planning meeting (1:00, in person)",
-    "who": "KP, Mal, Gustavo"
-   },
-   {
-    "date": "2026-12-15",
-    "label": "Ops Team in person (3:15): permits, winter process fixes, showcase deposits",
-    "who": "KP, Mal, Leanne"
-   },
-   {
-    "date": "2026-12-15",
-    "label": "Agenda emails drafted for Class/Rec/Camps (1:00) and Ops Team (3:15), waiting to send",
-    "who": "KP"
-   },
    {
     "date": "2026-12-16",
     "label": "Nirmala's final list of finance role gaps and tasks to systemize",
@@ -252,6 +240,11 @@
     "who": "KP, Noemi, Nirmala"
    },
    {
+    "date": "2026-12-17",
+    "label": "DUSC Website call with Cole (2:15); Mal to join on player pathways",
+    "who": "KP, Mal"
+   },
+   {
     "date": "2026-12-18",
     "label": "Finance job description finalized, for the 10:00 call with Andy and Paul",
     "who": "KP"
@@ -265,6 +258,11 @@
     "date": "2026-12-18",
     "label": "Fundraising Committee meeting (12:00)",
     "who": "KP"
+   },
+   {
+    "date": "2026-12-18",
+    "label": "Academy coaches to email their teams the winter Rec link with the Academy discount",
+    "who": "TBD"
    },
    {
     "date": "2026-12-23",
@@ -287,13 +285,23 @@
     "who": "KP"
    },
    {
+    "date": "2026-12-29",
+    "label": "Name and brand the summer AP camp, two weeks from Dec 15",
+    "who": "TBD"
+   },
+   {
     "date": "2026-12-30",
     "label": "NYC Parks new permit application window opens",
     "who": "Ops, KP"
    },
    {
+    "date": "2027-01-01",
+    "label": "Check winter Rec numbers; decide on a bigger Academy discount",
+    "who": "TBD"
+   },
+   {
     "date": "2027-01-04",
-    "label": "Summer camp registration opens",
+    "label": "Summer camp registration opens (Jan 3 or 4), with 10% sibling and early-bird discounts",
     "who": "KP, Gustavo, Mal"
    },
    {
@@ -319,7 +327,7 @@
    {
     "date": "2027-01-06",
     "label": "Byga ops demo",
-    "who": "KP, Ops"
+    "who": "KP, Mal, Leanne"
    },
    {
     "date": "2027-01-08",
@@ -358,8 +366,13 @@
    },
    {
     "date": "2027-02-08",
-    "label": "Spring 2027 Rec and classes registration opens (targets 180 each)",
+    "label": "Spring 2027 Rec and classes registration opens (targets 200–220 Rec, 180 classes)",
     "who": "Oumou, Cristian"
+   },
+   {
+    "date": "2027-02-15",
+    "label": "APP camps released for registration",
+    "who": "Camps team"
    },
    {
     "date": "2027-02-28",
@@ -372,6 +385,11 @@
     "who": "Ops"
    },
    {
+    "date": "2027-03-15",
+    "label": "Spring break camps, Mar 15–19 and 22–26 (AP camp $450, full day $765)",
+    "who": "Camps team"
+   },
+   {
     "date": "2027-04-01",
     "label": "HRPT spring outdoor season begins; GA Spring Showcase in North Carolina, April 1–4",
     "who": "Ops, Leanne"
@@ -382,15 +400,15 @@
     "who": "Oumou, Cristian"
    }
   ],
-  "headline": "The afternoon runs on back-to-back meetings, from community programs at 1:00 to the 3:15 Ops Team; the finance job description is due Friday.",
-  "lastRun": "2026-12-15T16:52:01Z",
-  "lastRunStatus": "ok — 2 docs changed (Community Programs prep sheet: spring schedules, coach roster and priorities filled in before the 1:00 meeting; Ops notes: club calendar and Soccer Post added to today's in-person agenda); no new to-dos; club calendar sheet unchanged; no day-before agenda or recap due; Rec/Class/Camp Dec 29 added.",
-  "meetingsRefreshed": 18,
-  "notesScanned": 63,
+  "headline": "Wednesday is open for the overdue finance work before Thursday's 1:30 workflow session; the finance job description is due Friday at 10:00 with Andy and Paul.",
+  "lastRun": "2026-12-15T20:54:15Z",
+  "lastRunStatus": "ok — 3 docs changed (Class/Rec/Camps Dec 15 Gemini notes: new digest, 24 other-people to-dos, nearly all unassigned; prep sheet: live meeting notes, 2 to-dos of yours; Kyle 1:1: January dates added to the agenda); club calendar sheet unchanged; no day-before agenda or recap due; new Dec 29 Recurring Finance meeting added.",
+  "meetingsRefreshed": 16,
+  "notesScanned": 62,
   "themes": [
    {
     "name": "Deficit and cash",
-    "text": "The board saw the $596,000 forecast deficit on Dec 8. Dec 14 set a cash estimate against the bank balance for the first week of January, with you and Nirmala."
+    "text": "The board saw the $596,000 forecast deficit on Dec 8; the Dec 15 meeting heard reserves will cover it. You and Nirmala owe a cash estimate in early January."
    },
    {
     "name": "Audit and bank",
@@ -398,7 +416,7 @@
    },
    {
     "name": "Finance systems",
-    "text": "The Bill.com demo is Wed Dec 23 at 2:00 and Byga demos are Jan 5 and 6; you gather the demo topics. Paychex can't file 1099s, so agree a plan with Paul."
+    "text": "The Bill.com demo is Wed Dec 23 and Byga demos are Jan 5 and 6, with Mal and Leanne joining the ops one. You gather the demo topics; the 1099 plan with Paul is open."
    },
    {
     "name": "Finance capacity",
@@ -406,11 +424,11 @@
    },
    {
     "name": "Community programs",
-    "text": "The prep sheet now has spring schedules, the coach roster and everyone's priorities; camp pricing and school status are still blank. Today's 1:00 meeting settles hours, camp prices and schools."
+    "text": "Dec 15 held prices and set summer registration for Jan 3–4 with 10% sibling and early-bird discounts. Most next steps have no owner; you set up Indeed and contact NYU coaches."
    },
    {
     "name": "Fields and permits",
-    "text": "The Parks new-permit window opens Dec 30 and your application card is overdue; permits lead today's 3:15 Ops Team agenda. The St. Luke's roof rental draft still needs your review with Mal."
+    "text": "The Parks new-permit window opens Dec 30 and your application card is overdue; it leads today's Ops Team agenda. The St. Luke's roof rental draft still needs your review with Mal."
    }
   ],
   "waitingLong": []
