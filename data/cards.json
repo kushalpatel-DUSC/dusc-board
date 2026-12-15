@@ -1490,6 +1490,32 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "cole-website-tryout-updates": {
+  "cats": [
+   "ops",
+   "academy"
+  ],
+  "createdAt": "2026-12-15T00:31:07Z",
+  "doneAt": null,
+  "due": "2026-12-17",
+  "id": "cole-website-tryout-updates",
+  "note": "Kyle asked you to pass the website work to Cole instead of Sydney; Cole confirmed the Thursday 2:15 call.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Systems and website",
+  "raised": "2026-12-14",
+  "source": "Email: MLS NEXT Talent ID Events",
+  "sourceKind": "email",
+  "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1884325740975154668",
+  "status": "todo",
+  "title": "Brief Cole at Thursday's 2:15 call on the website additions, starting with full MLS NEXT tryout info and a homepage tryout button linking to the PlayMetrics form",
+  "updatedAt": "2026-12-15T00:31:07Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "community-planning-meeting-prep": {
   "area": "Programs",
   "cats": [
