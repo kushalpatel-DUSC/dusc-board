@@ -575,7 +575,7 @@
   "start": "2026-12-17T14:15:00-05:00",
   "status": "upcoming",
   "title": "DUSC Website",
-  "updatedAt": "2026-12-15T10:54:16Z",
+  "updatedAt": "2026-12-15T16:52:01Z",
   "userEdited": false
  },
  "2t97cp99fcjmoimt1qscon68qm": {
@@ -712,7 +712,7 @@
   "start": "2026-12-15T11:00:00-05:00",
   "status": "upcoming",
   "title": "Kyle/Kushal",
-  "updatedAt": "2026-12-15T10:54:16Z",
+  "updatedAt": "2026-12-15T16:52:01Z",
   "userEdited": false
  },
  "36vp5aufuvs8frhp21rfk3fujg": {
@@ -824,7 +824,7 @@
   "meetUrl": "https://meet.google.com/rvo-sjeo-nzu",
   "prep": {
    "basedOn": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "title": "DUSC Community Programs Prep Sheet - Dec 15 Meeting",
     "url": "https://docs.google.com/document/d/1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw/edit"
    },
@@ -847,11 +847,11 @@
     }
    ],
    "highlights": [
-    "Spring 2027 targets: 180 in Rec and 180 in classes; spring registration opens Feb 8.",
-    "Summer camp per week: full day $790, half day $490, APP $730; registration opens Jan 4.",
-    "Proposed discounts: $50 off per summer week, 10% for siblings, and an early-bird rate.",
+    "Spring 2027 targets: 180 in Rec and 180 in classes; registration opens Feb 8 at unchanged prices.",
+    "Spring schedules are in: Rec at Chelsea Waterside and Pier 40 indoor, classes on St. Luke's roof and Pier 40 rooftop.",
     "Spring Rec hours still differ between Oumou's schedule and Mal's Facilities table.",
-    "Still blank: winter and spring camp pricing and where each school stands."
+    "Summer camp per week: full day $790, half day $490, APP $730; discounts proposed; registration opens Jan 4.",
+    "Still blank: winter and spring camp pricing, where each school stands, and the first five schools."
    ],
    "oneLine": "Settle spring targets, Rec hours, summer camp prices before Jan 4 registration, and school partners.",
    "suggested": [
@@ -862,8 +862,8 @@
     "School programs: where each school stands and the draft offering",
     "Community to Academy: which ideas to pilot this spring"
    ],
-   "summary": "The two-hour in-person planning meeting, run from the prep sheet. Discounts, permit blockers and a school program draft are now in; the agenda doc and email are drafted, not sent.",
-   "updatedAt": "2026-12-15T10:54:16Z"
+   "summary": "The two-hour in-person planning meeting, run from the prep sheet. Schedules, the coach roster and everyone's priorities are now in; camp pricing and school status are still blank. The agenda doc and email draft are ready.",
+   "updatedAt": "2026-12-15T16:52:01Z"
   },
   "prework": {
    "at": "2026-12-14T10:56:58Z",
@@ -881,7 +881,7 @@
   "start": "2026-12-15T13:00:00-05:00",
   "status": "upcoming",
   "title": "Class/Rec/Camps In Person Meeting",
-  "updatedAt": "2026-12-15T10:54:16Z",
+  "updatedAt": "2026-12-15T16:52:01Z",
   "userEdited": false
  },
  "3ev08hpk4upih2iefdgdbhq8nk": {
@@ -989,8 +989,8 @@
     "St. Luke's roof field agreement: what Michael Prater needs",
     "Thompson Street and Charlton contracts from Mal"
    ],
-   "summary": "The in-person ops hour with Leanne and Mal that replaces Wednesday's call. Your agenda in the ops notes: permits, ref fees, scheduling, card reporting, showcase travel policy, spring/summer, NEST, fan wear and Manhattan College.",
-   "updatedAt": "2026-12-15T10:54:16Z"
+   "summary": "The in-person ops hour with Leanne and Mal that replaces Wednesday's call. Your agenda in the ops notes now has eight topics, adding the spring/summer look-ahead, the club calendar and Soccer Post.",
+   "updatedAt": "2026-12-15T16:52:01Z"
   },
   "prework": {
    "at": "2026-12-15T10:54:16Z",
@@ -1008,7 +1008,7 @@
   "start": "2026-12-15T15:15:00-05:00",
   "status": "upcoming",
   "title": "Ops Team",
-  "updatedAt": "2026-12-15T10:54:16Z",
+  "updatedAt": "2026-12-15T16:52:01Z",
   "userEdited": false
  },
  "3lmv8ac6ne8fg7slprqv293vkr_20261110T183000Z": {
@@ -1525,7 +1525,7 @@
   "start": "2026-12-22T13:30:00-05:00",
   "status": "upcoming",
   "title": "Recurring Finance meeting",
-  "updatedAt": "2026-12-15T10:54:16Z",
+  "updatedAt": "2026-12-15T16:52:01Z",
   "userEdited": false
  },
  "3ph8llmeuj20rsb66unmvemppj": {
@@ -1605,7 +1605,7 @@
   "start": "2026-12-17T13:30:00-05:00",
   "status": "upcoming",
   "title": "Finance - Additional Workflow",
-  "updatedAt": "2026-12-15T10:54:16Z",
+  "updatedAt": "2026-12-15T16:52:01Z",
   "userEdited": false
  },
  "3spidcv3apv6c4nbe6v6ircb0n": {
@@ -2476,7 +2476,7 @@
   "start": "2026-12-23T13:30:00-05:00",
   "status": "upcoming",
   "title": "Ops Weekly Call",
-  "updatedAt": "2026-12-15T10:54:16Z",
+  "updatedAt": "2026-12-15T16:52:01Z",
   "userEdited": false
  },
  "68tduhijb4iokfbtn99ujkhvku_20261117T150000Z": {
@@ -3078,7 +3078,7 @@
   "meetUrl": "https://meet.google.com/hwp-kgiw-nrk",
   "prep": {
    "basedOn": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "title": "DUSC Community Programs Prep Sheet - Dec 15 Meeting",
     "url": "https://docs.google.com/document/d/1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw/edit"
    },
@@ -3119,14 +3119,109 @@
     "Spring 2027: when registration opens"
    ],
    "summary": "Last Rec/Class/Camp call before the holidays, a week after the Dec 15 planning meeting and six days before the winter break camp. Turn what was decided on Dec 15 into owners and dates.",
-   "updatedAt": "2026-12-15T10:54:16Z"
+   "updatedAt": "2026-12-15T16:52:01Z"
   },
   "recurringEventId": "68tduhijb4iokfbtn99ujkhvku_R20261208T150000",
   "seriesKey": "community-rec",
   "start": "2026-12-22T10:00:00-05:00",
   "status": "upcoming",
   "title": "Rec/Class/Camp Weekly Call",
-  "updatedAt": "2026-12-15T10:54:16Z",
+  "updatedAt": "2026-12-15T16:52:01Z",
+  "userEdited": false
+ },
+ "68tduhijb4iokfbtn99ujkhvku_20261229T150000Z": {
+  "agenda": [],
+  "agendaUpdatedAt": null,
+  "attendees": [
+   {
+    "email": "malorie.warents@dusc.net",
+    "name": "Malorie Warents"
+   },
+   {
+    "email": "gustavo.palomino@dusc.net",
+    "name": "Gustavo Palomino"
+   },
+   {
+    "email": "oumou.toure@dusc.net",
+    "name": "Oumou Toure"
+   },
+   {
+    "email": "cristian.velasco@dusc.net",
+    "name": "Cristian Velasco"
+   },
+   {
+    "email": "paulfox629@yahoo.com",
+    "name": "Paul Fox"
+   },
+   {
+    "email": "michael.merino@dusc.net",
+    "name": "Michael Merino"
+   },
+   {
+    "email": "simon.triantafillou@dusc.net",
+    "name": "Simon Triantafillou"
+   },
+   {
+    "email": "kyle.hagenburger@dusc.net",
+    "name": "Kyle Hagenburger"
+   }
+  ],
+  "end": "2026-12-29T10:30:00-05:00",
+  "eventId": "68tduhijb4iokfbtn99ujkhvku_20261229T150000Z",
+  "htmlLink": "https://www.google.com/calendar/event?eid=Njh0ZHVoaWpiNGlva2ZidG45OXVqa2h2a3VfMjAyNjEyMjlUMTUwMDAwWiBrdXNoYWwucGF0ZWxAZHVzYy5uZXQ&ctz=America/New_York",
+  "meetUrl": "https://meet.google.com/hwp-kgiw-nrk",
+  "prep": {
+   "basedOn": {
+    "date": "2026-12-15",
+    "title": "DUSC Community Programs Prep Sheet - Dec 15 Meeting",
+    "url": "https://docs.google.com/document/d/1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw/edit"
+   },
+   "draftAgenda": [
+    {
+     "text": "Summer registration Jan 4: prices, discounts, page ready?",
+     "why": "Club calendar · Jan 4"
+    },
+    {
+     "text": "Winter break camp Dec 28–31: numbers and staffing",
+     "why": "Club calendar · Dec 28"
+    },
+    {
+     "text": "Winter Rec from Jan 9/10: coaches and registrations",
+     "why": "Club calendar · Jan 9"
+    },
+    {
+     "text": "Media flyers for camps and classes: on track?",
+     "why": "Media team · due Jan 4"
+    },
+    {
+     "text": "Spring Rec hours: settle Chelsea Waterside and Pier 40",
+     "why": "Open question"
+    }
+   ],
+   "highlights": [
+    "No notes yet from the Dec 15 planning meeting or the Dec 22 call — this is from the Dec 15 prep sheet.",
+    "Summer registration opens Mon Jan 4: full day $790 a week, half day $490, APP $730.",
+    "The winter break camp, Dec 28–31, is still marked Draft on the club calendar.",
+    "Media team: Summer Camp flyer and e-blast due Jan 4, School's Out Camp flyer Jan 5.",
+    "Winter Rec at Pier 40 Indoor starts Jan 9/10."
+   ],
+   "oneLine": "Last check before summer registration opens Mon Jan 4 and winter Rec starts Jan 9/10.",
+   "suggested": [
+    "Summer registration Jan 4: prices, discounts and the page live",
+    "Winter break camp Dec 28–31: how it is going",
+    "Winter Rec at Pier 40 Indoor from Jan 9/10: coaches and rosters",
+    "Media flyers due Jan 4, Jan 5 and Jan 15: on track?",
+    "Spring registration Feb 8: what has to be ready"
+   ],
+   "summary": "The call between the holidays, in the week of the winter break camp and days before summer registration opens Jan 4. Confirm everything for registration and the winter Rec start is in place.",
+   "updatedAt": "2026-12-15T16:52:01Z"
+  },
+  "recurringEventId": "68tduhijb4iokfbtn99ujkhvku_R20261208T150000",
+  "seriesKey": "community-rec",
+  "start": "2026-12-29T10:00:00-05:00",
+  "status": "upcoming",
+  "title": "Rec/Class/Camp Weekly Call",
+  "updatedAt": "2026-12-15T16:52:01Z",
   "userEdited": false
  },
  "6bilrcbmht23o43aqm033ongef": {
@@ -3691,7 +3786,7 @@
   "start": "2026-12-21T13:30:00-05:00",
   "status": "upcoming",
   "title": "Finance Weekly",
-  "updatedAt": "2026-12-15T10:54:16Z",
+  "updatedAt": "2026-12-15T16:52:01Z",
   "userEdited": false
  },
  "6nc6i1n4kcjaak7pfr2nv8f5r5_20261228T183000Z": {
@@ -3763,7 +3858,7 @@
   "start": "2026-12-28T13:30:00-05:00",
   "status": "upcoming",
   "title": "Finance Weekly",
-  "updatedAt": "2026-12-15T10:54:16Z",
+  "updatedAt": "2026-12-15T16:52:01Z",
   "userEdited": false
  },
  "6r62hg7622qnio2m620uci69or": {
@@ -4304,7 +4399,7 @@
   "start": "2026-12-18T10:00:00-05:00",
   "status": "upcoming",
   "title": "Weekly Finance Call Andy+Paul",
-  "updatedAt": "2026-12-15T10:54:16Z",
+  "updatedAt": "2026-12-15T16:52:01Z",
   "userEdited": false
  },
  "70lljkejnn3us5i0v89naed5q0_20261225T190000Z": {
@@ -4365,7 +4460,7 @@
   "start": "2026-12-25T14:00:00-05:00",
   "status": "upcoming",
   "title": "Weekly Finance Call Andy+Paul",
-  "updatedAt": "2026-12-15T10:54:16Z",
+  "updatedAt": "2026-12-15T16:52:01Z",
   "userEdited": false
  },
  "714f1ou8ft0mirjipdqn9ijlhg": {
@@ -5086,7 +5181,7 @@
   "start": "2026-12-15T12:00:00-05:00",
   "status": "upcoming",
   "title": "Finance Committee",
-  "updatedAt": "2026-12-15T10:54:16Z",
+  "updatedAt": "2026-12-15T16:52:01Z",
   "userEdited": false
  },
  "_chqn6opd6coiqchg68r32c9h70oj4c1g81i7asr3": {
@@ -5213,7 +5308,7 @@
   "start": "2026-12-18T12:00:00-05:00",
   "status": "upcoming",
   "title": "Fundraising Committee",
-  "updatedAt": "2026-12-15T10:54:16Z",
+  "updatedAt": "2026-12-15T16:52:01Z",
   "userEdited": false
  },
  "dl8u6u3aa631dog9ncdpbfkrbk_20261109T190000Z": {
@@ -5714,7 +5809,7 @@
   "start": "2026-12-21T14:00:00-05:00",
   "status": "upcoming",
   "title": "Kyle/Kushal",
-  "updatedAt": "2026-12-15T10:54:16Z",
+  "updatedAt": "2026-12-15T16:52:01Z",
   "userEdited": false
  },
  "dl8u6u3aa631dog9ncdpbfkrbk_20261228T190000Z": {
@@ -5780,7 +5875,7 @@
   "start": "2026-12-28T14:00:00-05:00",
   "status": "upcoming",
   "title": "Kyle/Kushal",
-  "updatedAt": "2026-12-15T10:54:16Z",
+  "updatedAt": "2026-12-15T16:52:01Z",
   "userEdited": false
  },
  "epg84nj4u27l9tm0r7ttj945nn_20261208T180000Z": {
@@ -5921,7 +6016,7 @@
   "start": "2026-12-23T14:00:00-05:00",
   "status": "upcoming",
   "title": "Downtown United Soccer Club + BILL Demo",
-  "updatedAt": "2026-12-15T10:54:16Z",
+  "updatedAt": "2026-12-15T16:52:01Z",
   "userEdited": false
  },
  "rpbhb8ms4t31m9grlqoiesqufk": {

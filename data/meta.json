@@ -60,23 +60,22 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-15T10:54:16Z",
+  "at": "2026-12-15T16:52:01Z",
   "date": "2026-12-15",
   "items": [
    {
     "cardId": "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window",
-    "mins": 45,
-    "start": "09:00",
+    "mins": 15,
+    "start": "15:00",
     "why": "Permits lead the 3:15 Ops Team agenda"
-   },
-   {
-    "cardId": "c-mwzttgza-qh281",
-    "mins": 45,
-    "start": "10:00",
-    "why": "Space costs come up at the 1:00 meeting"
    }
   ],
   "later": [
+   {
+    "cardId": "c-mwzttgza-qh281",
+    "date": "2026-12-16",
+    "why": "Wednesday is open; space costs follow today's meetings"
+   },
    {
     "cardId": "finance-streamlining-plan",
     "date": "2026-12-16",
@@ -88,7 +87,7 @@
     "why": "Before Thursday's 1:30 workflow session on receipts"
    }
   ],
-  "summary": "Tuesday runs on meetings from 11:00 to 4:15: Kyle, the Finance Committee, community programs, then the in-person Ops Team. Use the morning for the Parks permit prep and the winter facility numbers before the afternoon."
+  "summary": "The afternoon runs on back-to-back meetings: the Finance Committee at 12:00, community programs 1:00–3:00 and the Ops Team at 3:15. Use the 15 minutes before 3:15 on the Parks permits, which lead its agenda."
  },
  "inbox": {
   "added": 0,
@@ -195,15 +194,15 @@
   "brief": [
    {
     "label": "Today",
-    "text": "Send the three agenda emails waiting for today: Kyle at 11:00, the 1:00 community programs meeting and the 3:15 Ops Team."
-   },
-   {
-    "label": "Today",
-    "text": "Settle spring Rec hours, camp discounts and the first school partners at 1:00; the prep sheet now has discounts and a school program draft."
+    "text": "Settle spring Rec hours, camp prices and the first school partners at 1:00; schedules, the coach roster and priorities are now on the prep sheet."
    },
    {
     "label": "Today",
     "text": "Agree the showcase deposit rule and the coach receipt timeline at the 3:15 Ops Team meeting; Parks permits lead its agenda."
+   },
+   {
+    "label": "Today",
+    "text": "Send the agenda emails drafted for the 1:00 community programs meeting and the 3:15 Ops Team, if not sent yet."
    },
    {
     "label": "Wed 12/16",
@@ -234,7 +233,7 @@
    },
    {
     "date": "2026-12-15",
-    "label": "Agenda emails drafted for Kyle (11:00), Class/Rec/Camps (1:00) and Ops Team (3:15), waiting to send",
+    "label": "Agenda emails drafted for Class/Rec/Camps (1:00) and Ops Team (3:15), waiting to send",
     "who": "KP"
    },
    {
@@ -383,11 +382,11 @@
     "who": "Oumou, Cristian"
    }
   ],
-  "headline": "Today runs on four meetings, from Kyle at 11:00 to the 3:15 Ops Team, with three agenda emails to send; the finance job description is due Friday.",
-  "lastRun": "2026-12-15T10:54:16Z",
-  "lastRunStatus": "ok — 4 docs changed (Ops notes: NEST, fan wear and Manhattan College added to today's in-person agenda; Community Programs prep sheet: discounts, permit blockers, school program draft; Kyle 1:1: Dec 15 agenda; Nirmala notes: only last run's recap fill); Ops Team agenda doc and email draft made; club calendar sheet unchanged; no recap due.",
-  "meetingsRefreshed": 17,
-  "notesScanned": 25,
+  "headline": "The afternoon runs on back-to-back meetings, from community programs at 1:00 to the 3:15 Ops Team; the finance job description is due Friday.",
+  "lastRun": "2026-12-15T16:52:01Z",
+  "lastRunStatus": "ok — 2 docs changed (Community Programs prep sheet: spring schedules, coach roster and priorities filled in before the 1:00 meeting; Ops notes: club calendar and Soccer Post added to today's in-person agenda); no new to-dos; club calendar sheet unchanged; no day-before agenda or recap due; Rec/Class/Camp Dec 29 added.",
+  "meetingsRefreshed": 18,
+  "notesScanned": 63,
   "themes": [
    {
     "name": "Deficit and cash",
@@ -407,7 +406,7 @@
    },
    {
     "name": "Community programs",
-    "text": "The prep sheet now has discounts, permit blockers and a school program draft; camp pricing and school status are still blank. Today's 1:00 meeting settles hours, camp prices and schools."
+    "text": "The prep sheet now has spring schedules, the coach roster and everyone's priorities; camp pricing and school status are still blank. Today's 1:00 meeting settles hours, camp prices and schools."
    },
    {
     "name": "Fields and permits",
