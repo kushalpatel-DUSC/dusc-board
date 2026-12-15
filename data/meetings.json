@@ -544,6 +544,36 @@
   "updatedAt": "2026-12-07T17:06:11Z",
   "userEdited": false
  },
+ "2g9fu2asdnkv5kgmer0ld82ijq": {
+  "agenda": [],
+  "agendaUpdatedAt": null,
+  "attendees": [
+   {
+    "email": "cole@saunter.work",
+    "name": "Cole Kennedy"
+   }
+  ],
+  "end": "2026-12-17T14:45:00-05:00",
+  "eventId": "2g9fu2asdnkv5kgmer0ld82ijq",
+  "htmlLink": "https://www.google.com/calendar/event?eid=Mmc5ZnUyYXNkbmt2NWtnbWVyMGxkODJpanEga3VzaGFsLnBhdGVsQGR1c2MubmV0&ctz=America/New_York",
+  "meetUrl": "https://meet.google.com/bcf-iapy-ssp",
+  "prep": {
+   "highlights": [],
+   "suggested": [
+    "MLS NEXT tryouts: full information on the site",
+    "Homepage tryout button linking to the PlayMetrics form",
+    "The rest of the website additions, in priority order"
+   ],
+   "summary": "First working call with Cole Kennedy now that you have taken the website over from Sydney: hand him the site additions, starting with the MLS NEXT tryouts."
+  },
+  "recurringEventId": null,
+  "seriesKey": null,
+  "start": "2026-12-17T14:15:00-05:00",
+  "status": "upcoming",
+  "title": "DUSC Website",
+  "updatedAt": "2026-12-15T04:31:41Z",
+  "userEdited": false
+ },
  "2t97cp99fcjmoimt1qscon68qm": {
   "agenda": [],
   "agendaUpdatedAt": null,
@@ -848,6 +878,41 @@
   "status": "upcoming",
   "title": "Class/Rec/Camps In Person Meeting",
   "updatedAt": "2026-12-14T20:55:00Z",
+  "userEdited": false
+ },
+ "3ev08hpk4upih2iefdgdbhq8nk": {
+  "agenda": [],
+  "agendaUpdatedAt": null,
+  "attendees": [
+   {
+    "email": "leanne.campbell@dusc.net",
+    "name": "Leanne Campbell"
+   },
+   {
+    "email": "malorie.warents@dusc.net",
+    "name": "Malorie Warents"
+   }
+  ],
+  "end": "2026-12-15T16:15:00-05:00",
+  "eventId": "3ev08hpk4upih2iefdgdbhq8nk",
+  "htmlLink": "https://www.google.com/calendar/event?eid=M2V2MDhocGs0dXBpaDJpZWZkZ2RiaHE4bmsga3VzaGFsLnBhdGVsQGR1c2MubmV0&ctz=America/New_York",
+  "meetUrl": "https://meet.google.com/yyq-vuvo-fxg",
+  "prep": {
+   "highlights": [],
+   "suggested": [
+    "Best of Cup: confirmed U17/U19 numbers and the budget",
+    "GA Spring Showcase budget: coach and SFA player costs",
+    "St. Luke's roof field agreement: what Michael Prater needs",
+    "Thompson Street and Charlton contracts from Mal"
+   ],
+   "summary": "The in-person ops hour with Leanne and Mal that replaces Wednesday's call; the agenda in the ops notes doc covers permits, ref fees, scheduling, card reporting, showcase travel policies and spring/summer."
+  },
+  "recurringEventId": null,
+  "seriesKey": "ops-weekly",
+  "start": "2026-12-15T15:15:00-05:00",
+  "status": "upcoming",
+  "title": "Ops Team",
+  "updatedAt": "2026-12-15T04:31:41Z",
   "userEdited": false
  },
  "3lmv8ac6ne8fg7slprqv293vkr_20261110T183000Z": {
@@ -2239,9 +2304,9 @@
   "recurringEventId": "606at15gvqj7ouob03ih8mg854_R20261111T183000",
   "seriesKey": "ops-weekly",
   "start": "2026-12-16T13:30:00-05:00",
-  "status": "upcoming",
+  "status": "cancelled",
   "title": "Ops Weekly Call",
-  "updatedAt": "2026-12-14T20:55:00Z",
+  "updatedAt": "2026-12-15T04:31:41Z",
   "userEdited": false
  },
  "606at15gvqj7ouob03ih8mg854_20261223T183000Z": {
