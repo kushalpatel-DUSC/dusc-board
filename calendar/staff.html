@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-LXNJno4bksS6XwWHZTNmXDNrfBzw7KNEBa/SNo1uAOM='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DRQghALdLsnGTyIIRO0fbMOO6WPc0aPuGiN5jNVeLpU='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://api.github.com; base-uri 'none'; form-action 'none'">
 <title>DUSC Staff Calendar</title>
 <link rel="icon" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -192,7 +192,7 @@ footer .wrap{padding-block:18px 36px;border-top:1px solid var(--line);font-size:
 <section class="bar" id="barDates"><div class="wrap">
   <div class="chips" id="teamChips" role="group" aria-label="Team"></div>
   <div class="row2"><input class="search" id="qDates" type="search" placeholder="Search key dates" aria-label="Search key dates" autocomplete="off"><select class="sel" id="fProgram" aria-label="Program"></select><select class="sel" id="fStatus" aria-label="Status"></select></div>
-  <div class="row2"><div class="seg" role="group" aria-label="When" id="whenSeg"><button type="button" data-w="up" aria-pressed="true">Upcoming</button><button type="button" data-w="past" aria-pressed="false">Past</button><button type="button" data-w="all" aria-pressed="false">All</button></div><label class="tog" id="calPlanWrap" hidden><input type="checkbox" id="calPlan"> Show planning checkpoints</label><label class="tog"><input type="checkbox" id="showNotes"> Show notes</label></div>
+  <div class="row2"><div class="seg" role="group" aria-label="When" id="whenSeg"><button type="button" data-w="up" aria-pressed="true">Upcoming</button><button type="button" data-w="past" aria-pressed="false">Past</button><button type="button" data-w="all" aria-pressed="false">All</button></div><label class="tog"><input type="checkbox" id="showHol" checked> Show holidays</label><label class="tog"><input type="checkbox" id="showSch" checked> Show school calendar</label><label class="tog" id="calPlanWrap" hidden><input type="checkbox" id="calPlan"> Show planning checkpoints</label><label class="tog"><input type="checkbox" id="showNotes"> Show notes</label></div>
 </div></section>
 <section class="bar" id="barPlan" hidden><div class="wrap">
   <div class="tiles" id="tiles" role="group" aria-label="Status"></div>
@@ -393,7 +393,13 @@ footer .wrap{padding-block:18px 36px;border-top:1px solid var(--line);font-size:
   };
   const PROG = {'Academy': 's-academy', 'Rec League': 's-rec', 'Classes': 's-classes', 'Camps': 's-camps', 'Events': 's-events'};
   const SOFT = {'review': 1, 'estimate': 1, 'to schedule': 1, 'draft': 1, 'tentative': 1};
-  const S = {tab: 'dates', team: '', program: '', status: '', when: 'up', q: '', notes: false, pTeam: '', pStatus: '', pq: '', month: '', day: '', calPlan: false};
+  const S = {tab: 'dates', team: '', program: '', status: '', when: 'up', q: '', notes: false, pTeam: '', pStatus: '', pq: '', month: '', day: '', calPlan: false, hol: true, sch: true};
+  const PREFS = 'dusc-staff-calendar-switches';
+  const savePrefs = () => { try { localStorage.setItem(PREFS, JSON.stringify({hol: S.hol, sch: S.sch, plan: S.calPlan, notes: S.notes})); } catch (e) { /* not kept: the defaults apply next time */ } };
+  try { const k = JSON.parse(localStorage.getItem(PREFS) || 'null'); if (k && typeof k === 'object') { S.hol = k.hol !== false; S.sch = k.sch !== false; S.calPlan = k.plan === true; S.notes = k.notes === true; } } catch (e) { /* defaults */ }
+  el('showHol').checked = S.hol; el('showSch').checked = S.sch; el('calPlan').checked = S.calPlan; el('showNotes').checked = S.notes;
+  // Holidays are rows whose Type says holiday; the school calendar is rows whose Type says school. Each has its own switch.
+  const shown = (d) => (S.hol || d._k !== 'hol') && (S.sch || d._k !== 'sch');
   const words = (q) => q.toLowerCase().split(/\s+/).filter(Boolean);
   const hit = (hay, ws) => ws.every((w) => hay.includes(w));
   const chip = (label, n, on, click) => h('button', {type: 'button', class: 'chip', 'aria-pressed': on ? 'true' : 'false', onclick: click}, label, h('span', {class: 'n'}, n));
@@ -417,7 +423,7 @@ footer .wrap{padding-block:18px 36px;border-top:1px solid var(--line);font-size:
   const teamChips = (base) => el('teamChips').replaceChildren(chip('All teams', base.length, !S.team, () => { S.team = ''; draw(); }), ...DATA.teams.map((t) => chip(t, base.filter((d) => d.au.includes(t)).length, S.team === t, () => { S.team = S.team === t ? '' : t; draw(); })));
   const drawDates = () => {
     const ws = words(S.q);
-    const base = DATA.dates.filter((d) => (!S.program || d.pr === S.program) && (!S.status || d.st === S.status) && (!ws.length || hit(d._h, ws)) &&
+    const base = DATA.dates.filter((d) => shown(d) && (!S.program || d.pr === S.program) && (!S.status || d.st === S.status) && (!ws.length || hit(d._h, ws)) &&
       (S.when === 'all' || (S.when === 'up' ? (!d.s || d.e >= TODAY) : (d.s && d.e < TODAY))));
     teamChips(base);
     const rows = base.filter((d) => !S.team || d.au.includes(S.team)), dated = rows.filter((d) => d.s), undated = rows.filter((d) => !d.s), out = [];
@@ -474,7 +480,7 @@ footer .wrap{padding-block:18px 36px;border-top:1px solid var(--line);font-size:
   // ---- the Calendar tab: the same key dates on a month grid. A span longer than two weeks sits on its first and last day only.
   const DOW = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   const drawCal = () => {
-    const ws = words(S.q), fits = (d) => (!S.program || d.pr === S.program) && (!S.status || d.st === S.status) && (!ws.length || hit(d._h, ws));
+    const ws = words(S.q), fits = (d) => shown(d) && (!S.program || d.pr === S.program) && (!S.status || d.st === S.status) && (!ws.length || hit(d._h, ws));
     const base = DATA.dates.filter((d) => d.s && fits(d));
     teamChips(base);
     const dates = base.filter((d) => !S.team || d.au.includes(S.team));
@@ -549,7 +555,7 @@ footer .wrap{padding-block:18px 36px;border-top:1px solid var(--line);font-size:
     p.teams = Array.isArray(p.teams) ? p.teams.map(s) : [];
     p.dates = p.dates.map((d) => ({id: s(d.id), s: day(d.s), e: day(d.s) && day(d.e) >= day(d.s) ? day(d.e) : day(d.s), ev: s(d.ev), pr: s(d.pr), gr: s(d.gr), ty: s(d.ty), st: s(d.st), ow: s(d.ow), fam: s(d.fam), tg: s(d.tg), pe: s(d.pe), no: s(d.no), so: s(d.so), au: Array.isArray(d.au) ? d.au.map(s) : []}));
     p.plan = p.plan.map((c) => ({due: day(c.due), cp: s(c.cp), team: s(c.team), kid: s(c.kid), lead: typeof c.lead === 'number' ? c.lead : null, basis: c.basis === 'End' ? 'End' : 'Start', done: c.done === true, ow: s(c.ow), no: s(c.no)}));
-    p._byId = {}; for (const d of p.dates) { p._byId[d.id] = d; d._h = [d.ev, d.pr, d.gr, d.ty, d.st, d.ow, d.fam, d.tg, d.pe, d.no, d.au.join(' ')].join(' \n').toLowerCase(); }
+    p._byId = {}; for (const d of p.dates) { p._byId[d.id] = d; d._k = /holiday/i.test(d.ty) ? 'hol' : /school/i.test(d.ty) ? 'sch' : ''; d._h = [d.ev, d.pr, d.gr, d.ty, d.st, d.ow, d.fam, d.tg, d.pe, d.no, d.au.join(' ')].join(' \n').toLowerCase(); }
     for (const c of p.plan) { const k = p._byId[c.kid]; c._h = [c.cp, c.team, c.ow, c.no, k ? k.ev + ' ' + k.gr + ' ' + k.pr : ''].join(' \n').toLowerCase(); }
     const days = [...p.dates.filter((d) => d.s).flatMap((d) => [d.s, d.e]), ...p.plan.filter((c) => c.due).map((c) => c.due)].sort();
     p._minM = (days[0] || TODAY).slice(0, 7); p._maxM = (days[days.length - 1] || TODAY).slice(0, 7);
@@ -612,8 +618,10 @@ footer .wrap{padding-block:18px 36px;border-top:1px solid var(--line);font-size:
   el('qPlan').addEventListener('input', (ev) => { S.pq = ev.target.value; drawPlan(); });
   el('fProgram').addEventListener('change', (ev) => { S.program = ev.target.value; redraw(); });
   el('fStatus').addEventListener('change', (ev) => { S.status = ev.target.value; redraw(); });
-  el('showNotes').addEventListener('change', (ev) => { S.notes = ev.target.checked; redraw(); });
-  el('calPlan').addEventListener('change', (ev) => { S.calPlan = ev.target.checked; redraw(); });
+  el('showNotes').addEventListener('change', (ev) => { S.notes = ev.target.checked; savePrefs(); redraw(); });
+  el('showHol').addEventListener('change', (ev) => { S.hol = ev.target.checked; savePrefs(); redraw(); });
+  el('showSch').addEventListener('change', (ev) => { S.sch = ev.target.checked; savePrefs(); redraw(); });
+  el('calPlan').addEventListener('change', (ev) => { S.calPlan = ev.target.checked; savePrefs(); redraw(); });
   document.querySelectorAll('#whenSeg button').forEach((b) => b.addEventListener('click', () => { S.when = b.dataset.w; draw(); }));
   document.addEventListener('visibilitychange', () => { if (document.hidden || !SESSION) return; const t = todayNY(); if (t !== TODAY) { TODAY = t; draw(); } if (Date.now() - checked > 30 * 60 * 1000) { checked = Date.now(); refresh(); } });
   el('staffSuggest').addEventListener('click', () => { const a = 'abcdefghjkmnpqrstuvwxyz23456789', r = rand(15); let s = ''; for (let i = 0; i < 15; i++) { s += a[r[i] % a.length]; if (i % 5 === 4 && i < 14) s += '-'; } el('staffPw').value = s; });
