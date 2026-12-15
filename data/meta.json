@@ -60,14 +60,14 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-14T20:55:00Z",
+  "at": "2026-12-15T10:54:16Z",
   "date": "2026-12-15",
   "items": [
    {
     "cardId": "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window",
     "mins": 45,
     "start": "09:00",
-    "why": "Permits lead the in-person ops talk this afternoon"
+    "why": "Permits lead the 3:15 Ops Team agenda"
    },
    {
     "cardId": "c-mwzttgza-qh281",
@@ -88,7 +88,7 @@
     "why": "Before Thursday's 1:30 workflow session on receipts"
    }
   ],
-  "summary": "Tuesday runs on meetings from 11:00 to 3:00: Kyle in person, the Finance Committee, then the community programs meeting. Use the morning for the Parks permit prep and winter facility numbers ahead of the afternoon ops talk."
+  "summary": "Tuesday runs on meetings from 11:00 to 4:15: Kyle, the Finance Committee, community programs, then the in-person Ops Team. Use the morning for the Parks permit prep and the winter facility numbers before the afternoon."
  },
  "inbox": {
   "added": 0,
@@ -191,23 +191,23 @@
   "updatedAt": "2026-11-25T02:00:00Z"
  },
  "sync": {
-  "actionsAdded": 1,
+  "actionsAdded": 0,
   "brief": [
    {
-    "label": "Tue 12/15",
-    "text": "Send the agenda emails for Kyle at 11:00 and the 1:00 community programs meeting; both drafts are waiting."
+    "label": "Today",
+    "text": "Send the three agenda emails waiting for today: Kyle at 11:00, the 1:00 community programs meeting and the 3:15 Ops Team."
    },
    {
-    "label": "Tue 12/15",
-    "text": "Settle spring Rec hours, camp pricing and school partners at the 1:00 meeting; the prep sheet is now nearly complete."
+    "label": "Today",
+    "text": "Settle spring Rec hours, camp discounts and the first school partners at 1:00; the prep sheet now has discounts and a school program draft."
+   },
+   {
+    "label": "Today",
+    "text": "Agree the showcase deposit rule and the coach receipt timeline at the 3:15 Ops Team meeting; Parks permits lead its agenda."
    },
    {
     "label": "Wed 12/16",
     "text": "Send Schneps Media the billing details and eblast content; that card is marked urgent."
-   },
-   {
-    "label": "Fri 12/18",
-    "text": "Finalize the finance job description for the 10:00 call with Andy and Paul, so interviews can start in January."
    },
    {
     "label": "Stuck",
@@ -229,18 +229,13 @@
    },
    {
     "date": "2026-12-15",
-    "label": "In-person ops meeting at about 3:00 PM: permits, process fixes, showcase travel policies; not on the calendar",
+    "label": "Ops Team in person (3:15): permits, winter process fixes, showcase deposits",
     "who": "KP, Mal, Leanne"
    },
    {
     "date": "2026-12-15",
-    "label": "Kyle in person (11:00) and Class/Rec/Camps meeting (1:00): agenda emails drafted, waiting to send",
+    "label": "Agenda emails drafted for Kyle (11:00), Class/Rec/Camps (1:00) and Ops Team (3:15), waiting to send",
     "who": "KP"
-   },
-   {
-    "date": "2026-12-16",
-    "label": "Ops Weekly Call (1:30) still on the calendar after the planned Tuesday in-person meeting",
-    "who": "KP, Mal, Leanne"
    },
    {
     "date": "2026-12-16",
@@ -301,6 +296,11 @@
     "date": "2027-01-04",
     "label": "Summer camp registration opens",
     "who": "KP, Gustavo, Mal"
+   },
+   {
+    "date": "2027-01-04",
+    "label": "Summer Camp 2027 flyer, QR code and e-blast, asked of the media team",
+    "who": "Media team"
    },
    {
     "date": "2027-01-05",
@@ -383,11 +383,11 @@
     "who": "Oumou, Cristian"
    }
   ],
-  "headline": "Tuesday is meeting-heavy: Kyle in person, the Finance Committee and the community programs meeting, with two agenda emails to send; the finance job description is due Friday.",
-  "lastRun": "2026-12-14T20:55:00Z",
-  "lastRunStatus": "ok — 2 docs changed (Nirmala Finance Weekly: Dec 14 notes; Community Programs prep sheet: spring targets and summer camp prices filled in); Finance Weekly Dec 14 recap filled in the notes doc; club calendar sheet unchanged; no day-before agenda due this run.",
-  "meetingsRefreshed": 16,
-  "notesScanned": 62,
+  "headline": "Today runs on four meetings, from Kyle at 11:00 to the 3:15 Ops Team, with three agenda emails to send; the finance job description is due Friday.",
+  "lastRun": "2026-12-15T10:54:16Z",
+  "lastRunStatus": "ok — 4 docs changed (Ops notes: NEST, fan wear and Manhattan College added to today's in-person agenda; Community Programs prep sheet: discounts, permit blockers, school program draft; Kyle 1:1: Dec 15 agenda; Nirmala notes: only last run's recap fill); Ops Team agenda doc and email draft made; club calendar sheet unchanged; no recap due.",
+  "meetingsRefreshed": 17,
+  "notesScanned": 25,
   "themes": [
    {
     "name": "Deficit and cash",
@@ -407,11 +407,11 @@
    },
    {
     "name": "Community programs",
-    "text": "The prep sheet is nearly complete: spring targets of 180 each and summer camp at $790 a week full day. Tuesday's 1:00 meeting settles hours, camp pricing and schools."
+    "text": "The prep sheet now has discounts, permit blockers and a school program draft; camp pricing and school status are still blank. Today's 1:00 meeting settles hours, camp prices and schools."
    },
    {
     "name": "Fields and permits",
-    "text": "The Parks new-permit window opens Dec 30 and your application card is overdue; permits lead Tuesday's in-person ops talk. The St. Luke's rental terms still need your review with Mal."
+    "text": "The Parks new-permit window opens Dec 30 and your application card is overdue; permits lead today's 3:15 Ops Team agenda. The St. Luke's roof rental draft still needs your review with Mal."
    }
   ],
   "waitingLong": []

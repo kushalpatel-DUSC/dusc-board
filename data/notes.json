@@ -429,8 +429,8 @@
  "community-programs-prep-sheet-dec15": {
   "actions": [
    {
-    "done": false,
-    "doneAt": null,
+    "done": true,
+    "doneAt": "2026-12-15T10:54:16Z",
     "due": "2026-12-11",
     "id": "mal-prep-sheet-facilities-permits",
     "note": null,
@@ -496,22 +496,23 @@
   "decisions": [],
   "fileId": "1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw",
   "keyPoints": [
-   "Spring 2027 targets: 180 in Rec and 180 in classes, with registration opening Feb 8.",
-   "Prices hold for spring: Rec $295, classes and weekday classes $475.",
-   "Summer camp per week: full day $790, half day $490, Advanced Player Pathway $730; registration opens Jan 4.",
-   "Spring Rec hours still differ between Oumou's schedule and Mal's Facilities table.",
-   "Still blank: winter and spring camp pricing, and where each school stands."
+   "Spring 2027 targets: 180 in Rec and 180 in classes; registration opens Feb 8.",
+   "Summer camp per week: full day $790, half day $490, APP $730; registration opens Jan 4.",
+   "Proposed discounts: $50 off per summer week, 10% for siblings, plus an early-bird rate.",
+   "School program draft: ages 4–10, 50-minute sessions for 8 weeks, free or $200–240 a player.",
+   "Spring Rec hours still differ between Oumou's schedule and Mal's Facilities table."
   ],
   "kind": "Planning notes",
-  "modified": "2026-12-14T18:10:30.647Z",
+  "modified": "2026-12-14T22:18:51.107Z",
   "openQuestions": [
    "How do we improve the Advanced Player Pathway camp?",
    "Which five schools do we target first for the school program?",
    "Do we rent BMCC gym space for summer camp?",
    "Which Spring Rec hours are right at Chelsea Waterside and Pier 40 indoor?",
-   "What do we tell families about the Community-to-Academy changes, and when?"
+   "What do we tell families about the Community-to-Academy changes, and when?",
+   "Can HRPT provide a water source at Pier 40 for summer camp?"
   ],
-  "summary": "The fill-in sheet for Tuesday's Dec 15 planning meeting. Nearly every table is filled in now, including spring targets and summer camp prices; winter and spring camp pricing and the school status table are still blank.",
+  "summary": "The fill-in sheet for today's 1:00 planning meeting. Discounts, permit blockers, the school program draft and facility rates are now in; winter and spring camp pricing and school status are still blank.",
   "title": "Community Programs Prep Sheet — Dec 15 meeting",
   "url": "https://docs.google.com/document/d/1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw/edit?usp=drivesdk&ouid=114282482648379906347"
  },
@@ -1861,26 +1862,26 @@
   "cats": [
    "academy"
   ],
-  "date": "2026-12-07",
+  "date": "2026-12-15",
   "decisions": [],
   "fileId": "1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4",
   "id": "kyle-kushal",
   "keyPoints": [
-   "Dec 14 agenda: MLS NEXT Fest travel spending leads, then tryouts and the winter parent message.",
-   "Tue Dec 15 in-person hour: 27-28 vision planning with Andy, GA fees and deposits, finance job description.",
-   "Also on Dec 15: the indoor Academy season from Jan 11 and the 2027 Staff Handbook.",
-   "Nothing was typed under the Dec 7 topics, and no Gemini notes from Dec 7 are in.",
+   "Tue Dec 15 agenda: the 27-28 season and five-year vision, planning with Andy.",
+   "Also Dec 15: the finance role job description, Byga, budget cuts and dates for January meetings.",
+   "Nothing was typed under the Dec 7 or Dec 14 topics, and no Gemini notes came in.",
+   "Dec 14 topics: MLS NEXT Fest travel spend, tryouts and the winter message to parents.",
    "From Nov 30: the club is looking at a $550–600k deficit; the finance hire is likely January."
   ],
   "kind": "Running 1:1 notes",
-  "modified": "2026-12-14T10:52:22.049Z",
+  "modified": "2026-12-15T02:47:45.720Z",
   "openQuestions": [
    "Who owns the Adidas promo re-negotiation with Joe while Kyle is away?",
    "Which roles need replacing, and with whom?",
    "Who runs Compensation and makes key decisions?",
    "Can showcase travel costs still be scaled back, or flights and hotels refunded?"
   ],
-  "summary": "Running 1:1 notes with Kyle. Agendas for today's 2:00 call and Tuesday's in-person hour are in the doc; nothing was typed under the Dec 7 topics.",
+  "summary": "Running 1:1 notes with Kyle. Today's 11:00 in-person agenda is in the doc: 27-28 season and five-year vision planning with Andy, the finance job description, Byga and budget cuts.",
   "title": "Kyle / Kushal 1:1",
   "url": "https://docs.google.com/document/d/1caLnz5HwVCAQpjFbqxxls_6fNMaqNSZ3gQmDNlDVpd4/edit"
  },
@@ -1974,7 +1975,7 @@
    "Paychex can't do the 1099s; the accounting firm can, at extra cost and time."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-14T19:16:08.333Z",
+  "modified": "2026-12-14T20:50:13.488Z",
   "openQuestions": [
    "What ordering system should Soccer Post purchases go through?",
    "When do accounts need topping up from reserves before the fiscal year ends?",
@@ -2357,13 +2358,13 @@
   "fileId": "1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg",
   "keyPoints": [
    "Tue Dec 15 in person: permits, ref fees, the scheduling process and automated credit card reporting.",
-   "Also Dec 15: travel policies for future showcases, including SFA player deposits and refunds for drop-outs.",
-   "Also on Dec 15: looking ahead to spring and summer, and the club calendar.",
+   "Also Dec 15: travel policies for future showcases, including SFA player deposits and drop-out refunds.",
+   "New on the Dec 15 agenda: NEST, fan wear and a Manhattan College game-day rental.",
    "January–February tournament plans are still awaited from Jesse, Jose Luis and Mauricio.",
    "GA Spring Showcase April 1–4: showcase deposits and a reimbursement timeline for coaches."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-14T16:29:10.164Z",
+  "modified": "2026-12-15T00:26:12.203Z",
   "openQuestions": [
    "What do Thompson Street and Charlton cost this winter?",
    "How much has the GA Winter Showcase cost against the $54,000 taken in?",
@@ -2373,7 +2374,7 @@
    "How can DUSC make the most of outdoor space over time?",
    "Should SFA players pay a showcase deposit, and what is the refund policy for drop-outs?"
   ],
-  "summary": "The ops hub: action table, winter space tracker and meeting log. Tuesday's in-person agenda now also covers travel policies for future showcases: deposits for SFA players and refunds for drop-outs.",
+  "summary": "The ops hub: action table, winter space tracker and meeting log. Today's in-person agenda added NEST, fan wear and a Manhattan College game-day rental to permits, winter fixes and showcase travel policies.",
   "title": "DUSC Ops Meeting (running notes)",
   "url": "https://docs.google.com/document/d/1oKx4MjuTmpLd-HHjKhNylBnqDCOGied_jFRSXzPTUHg/edit"
  },
