@@ -2572,7 +2572,7 @@
   ],
   "createdAt": "2026-12-15T20:53:58Z",
   "doneAt": null,
-  "due": null,
+  "due": "2026-12-18",
   "id": "indeed-teamwork-camp-coach-posting",
   "note": "From the Dec 15 meeting: Gustavo is writing the camp coach job description; Indeed first, Teamwork Online as backup.",
   "owner": "KP",
@@ -2585,11 +2585,12 @@
   "sourceUrl": "https://docs.google.com/document/d/1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw/edit?usp=drivesdk&ouid=114282482648379906347",
   "status": "todo",
   "title": "Set up the club's Indeed and Teamwork Online accounts so the camp coach job can be posted",
-  "triage": "new",
-  "updatedAt": "2026-12-15T20:53:58Z",
-  "userEdited": false,
+  "triage": null,
+  "updatedAt": "2026-12-16T18:01:57.052Z",
+  "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null
+  "waitingSince": null,
+  "later": false
  },
  "indoor-slots-u7-u8-leanne": {
   "cats": [
