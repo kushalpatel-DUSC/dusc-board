@@ -1241,7 +1241,7 @@
   ],
   "createdAt": "2026-12-14T10:56:58Z",
   "doneAt": null,
-  "due": "2026-12-28",
+  "due": "2026-12-18",
   "id": "cal-camps-summer-summer-camp-registration-opens",
   "note": "Prep sheet proposes full day $790 a week, half day $490, APP camp $730; $50 per week and 10% sibling discounts.",
   "owner": "KP",
@@ -1254,11 +1254,12 @@
   "sourceUrl": "https://docs.google.com/spreadsheets/d/1gw2G8kcw1Umd4Cm1jRoVbY8yHm4k5sKgXb5iw8xGHzA/edit",
   "status": "todo",
   "title": "Get summer camp registration ready to open on Mon Jan 4: prices, discounts and the registration page",
-  "triage": "new",
-  "updatedAt": "2026-12-14T10:56:58Z",
-  "userEdited": false,
+  "triage": null,
+  "updatedAt": "2026-12-16T18:02:03.459Z",
+  "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null
+  "waitingSince": null,
+  "later": false
  },
  "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window": {
   "cats": [
@@ -3411,7 +3412,7 @@
   "status": "todo",
   "title": "Reach out to Joe Ruesgen and Scott Waddell about NYU men's and women's players as summer camp assistant coaches",
   "triage": null,
-  "updatedAt": "2026-12-16T18:01:58.169Z",
+  "updatedAt": "2026-12-16T18:02:00.695Z",
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null,
