@@ -3215,7 +3215,7 @@
    "academy"
   ],
   "createdAt": "2026-12-11T20:33:06Z",
-  "doneAt": null,
+  "doneAt": "2026-12-16T18:02:46.627Z",
   "due": null,
   "id": "mls-next-ga-refunds-check",
   "note": "Near-term cash item from your agenda; flight credits count too.",
@@ -3227,10 +3227,10 @@
   "raised": "2026-12-11",
   "source": "Weekly Finance Call Andy+Paul — Dec 11 (Gemini notes)",
   "sourceUrl": "https://docs.google.com/document/d/1vKEJfcIs1JFmBARw0z64fl8pvA14NHt3WduqNhtCXfo/edit?usp=drivesdk&ouid=114282482648379906347",
-  "status": "todo",
+  "status": "done",
   "title": "Check for hotel refunds and credits still owed from MLS Next Fest and the GA showcases",
-  "updatedAt": "2026-12-11T20:33:06Z",
-  "userEdited": false,
+  "updatedAt": "2026-12-16T18:02:46.627Z",
+  "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
  },
