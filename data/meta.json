@@ -60,42 +60,41 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-16T10:52:00Z",
+  "at": "2026-12-16T16:49:34Z",
   "date": "2026-12-16",
   "items": [
    {
     "cardId": "schneps-eblast-content",
     "mins": 45,
-    "start": "09:00",
+    "start": "12:00",
     "why": "Urgent and due today"
    },
    {
     "cardId": "finance-streamlining-plan",
     "mins": 90,
-    "start": "10:00",
+    "start": "13:00",
     "why": "Feeds Thursday's 1:30 workflow session"
    },
    {
     "cardId": "reimbursement-policies-system",
     "mins": 60,
-    "start": "13:00",
-    "why": "Receipt reimbursements come up Thursday at 1:30"
-   },
-   {
-    "cardId": "c-mwzttgza-qh281",
-    "mins": 60,
     "start": "15:00",
-    "why": "Open afternoon; overdue since Nov 27"
+    "why": "Receipt reimbursements come up Thursday at 1:30"
    }
   ],
   "later": [
+   {
+    "cardId": "c-mwzttgza-qh281",
+    "date": "2026-12-21",
+    "why": "Open Monday morning; overdue since Nov 27"
+   },
    {
     "cardId": "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window",
     "date": "2026-12-22",
     "why": "Ready before the Dec 23 Ops call; window opens Dec 30"
    }
   ],
-  "summary": "Wednesday is clear of meetings since you declined the Ops call, so it is for overdue finance work. Send Schneps Media its eblast content first, then finish the streamlining plan and reimbursement fixes before Thursday's 1:30 session."
+  "summary": "Wednesday's afternoon is clear since you declined the Ops call. Send Schneps Media its eblast content first, then finish the streamlining plan and reimbursement fixes before Thursday's 1:30 finance session."
  },
  "inbox": {
   "added": 0,
@@ -198,7 +197,7 @@
   "updatedAt": "2026-11-25T02:00:00Z"
  },
  "sync": {
-  "actionsAdded": 4,
+  "actionsAdded": 0,
   "brief": [
    {
     "label": "Today",
@@ -400,11 +399,11 @@
     "who": "Oumou, Cristian"
    }
   ],
-  "headline": "Wednesday is open for the overdue finance work before Thursday's 1:30 workflow session, whose agenda email draft is ready to send; the finance job description is due Friday at 10:00.",
-  "lastRun": "2026-12-16T10:52:00Z",
-  "lastRunStatus": "ok — 1 doc changed: a second Dec 15 Class/Rec/Camps Gemini file (Byga walkthrough): new digest, 4 to-dos for others, none of yours. Its recording ran on for hours after the meeting and holds unrelated private details; only the DUSC part was used. Agenda doc and email draft made for Thu Dec 17 Finance - Additional Workflow (not sent). Club calendar unchanged; no recap due.",
+  "headline": "This afternoon is open for the overdue finance work before Thursday's 1:30 workflow session, whose agenda email draft is ready to send; the finance job description is due Friday at 10:00.",
+  "lastRun": "2026-12-16T16:49:34Z",
+  "lastRunStatus": "ok — no Drive doc changed since the 5:46 run, so no new to-dos. Club calendar sheet unchanged. No agenda due this run (Thursday's finance session already has its doc and draft); no recap due, as no Gemini notes exist yet for the linked meetings. Day plan redone for this afternoon.",
   "meetingsRefreshed": 15,
-  "notesScanned": 63,
+  "notesScanned": 64,
   "themes": [
    {
     "name": "Deficit and cash",
