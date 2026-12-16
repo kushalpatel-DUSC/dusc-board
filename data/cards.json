@@ -3397,7 +3397,7 @@
   ],
   "createdAt": "2026-12-15T20:53:58Z",
   "doneAt": null,
-  "due": null,
+  "due": "2026-12-18",
   "id": "nyu-coaches-summer-camp-assistants",
   "note": "Dec 15 meeting: summer camps need engaged assistant coaches who enjoy playing.",
   "owner": "KP",
@@ -3410,11 +3410,12 @@
   "sourceUrl": "https://docs.google.com/document/d/1xN5UTmQfRzsVUUpTPcKOv5DAexFZu_9Mow_BApGqOxw/edit?usp=drivesdk&ouid=114282482648379906347",
   "status": "todo",
   "title": "Reach out to Joe Ruesgen and Scott Waddell about NYU men's and women's players as summer camp assistant coaches",
-  "triage": "new",
-  "updatedAt": "2026-12-15T20:53:58Z",
-  "userEdited": false,
+  "triage": null,
+  "updatedAt": "2026-12-16T18:01:58.169Z",
+  "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null
+  "waitingSince": null,
+  "later": false
  },
  "onboarding-new-hire-procedures": {
   "cats": [
