@@ -666,19 +666,28 @@
   "url": "https://docs.google.com/document/d/17tQvTf0OWbX__QSxoQjl1jBdXYWQsslafv-j3hUvTU8/edit?usp=drivesdk&ouid=114282482648379906347"
  },
  "club-calendar": {
-  "area": "Systems",
-  "date": "2026-10-21",
+  "actions": [],
+  "cats": [
+   "ops"
+  ],
+  "date": "2026-12-16",
   "decisions": [],
   "fileId": "1cRLjkUjpvG_c-e8UItFnyj6u2qG0DxqQWXNTEWS7RNQ",
-  "id": "club-calendar",
   "keyPoints": [
-   "Check every row against Major Dates for conflicts before marking Confirmed."
+   "Best of Cup: B2011 and B2012 HG Jan 16–17; B2009/08 and B2010 HG Jan 23–24.",
+   "Spring games: MLS Next HG from Sat Feb 20, GA from Sun Feb 28; Jeff Cup Mar 12–14.",
+   "Spring Rec and classes registration opens Fri Feb 26; no early bird, and it usually stays open.",
+   "Summer camp registration opens Mon Jan 4; early bird ends Apr 1; summer weeks now start Jun 7.",
+   "HRPK winter permit ends Mar 31; GA Spring Showcase Apr 1–5."
   ],
   "kind": "Working document",
-  "modified": "2026-10-23T17:42:48Z",
-  "openQuestions": [],
-  "summary": "Operations working calendar for Aug 2026–Aug 2027: major dates (school closures, holidays, permit windows) drive when camps, Rec, Classes and Academy run. Program tables for Academy, Rec, Classes, Camps and Major Events still carry TBDs to fill.",
-  "title": "DUSC Club Calendar 2026–27",
+  "modified": "2026-12-16T19:53:08.729Z",
+  "openQuestions": [
+   "Which spring starts are right: Feb 20/Feb 28 here, or Mar 7/Mar 6 on the sheet?",
+   "Spring Rec registration: Feb 26 here, but Feb 8 in the Dec 15 prep sheet — which holds?"
+  ],
+  "summary": "The club's planning calendar doc, updated today with Academy tournament and spring start dates, summer camp weeks and spring registration. Its spring league starts now differ from the calendar sheet the board reads.",
+  "title": "DUSC Club Calendar Dates 2026–27",
   "url": "https://docs.google.com/document/d/1cRLjkUjpvG_c-e8UItFnyj6u2qG0DxqQWXNTEWS7RNQ/edit"
  },
  "community-programming": {

@@ -60,41 +60,42 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-16T16:49:34Z",
-  "date": "2026-12-16",
+  "at": "2026-12-16T20:52:00Z",
+  "date": "2026-12-17",
   "items": [
    {
     "cardId": "schneps-eblast-content",
     "mins": 45,
-    "start": "12:00",
-    "why": "Urgent and due today"
+    "start": "09:00",
+    "why": "Urgent; was due Wednesday"
    },
    {
     "cardId": "finance-streamlining-plan",
     "mins": 90,
-    "start": "13:00",
-    "why": "Feeds Thursday's 1:30 workflow session"
+    "start": "10:00",
+    "why": "Feeds the 1:30 finance workflow session"
    },
    {
     "cardId": "reimbursement-policies-system",
-    "mins": 60,
-    "start": "15:00",
-    "why": "Receipt reimbursements come up Thursday at 1:30"
+    "mins": 45,
+    "start": "11:45",
+    "why": "Receipt reimbursements are on the 1:30 agenda"
+   },
+   {
+    "cardId": "cole-website-tryout-updates",
+    "mins": 30,
+    "start": "12:45",
+    "why": "Brief ready for Cole's 2:15 call"
    }
   ],
   "later": [
-   {
-    "cardId": "c-mwzttgza-qh281",
-    "date": "2026-12-21",
-    "why": "Open Monday morning; overdue since Nov 27"
-   },
    {
     "cardId": "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window",
     "date": "2026-12-22",
     "why": "Ready before the Dec 23 Ops call; window opens Dec 30"
    }
   ],
-  "summary": "Wednesday's afternoon is clear since you declined the Ops call. Send Schneps Media its eblast content first, then finish the streamlining plan and reimbursement fixes before Thursday's 1:30 finance session."
+  "summary": "Thursday turns on the 1:30 finance workflow session and the 2:15 website call with Cole. Send Schneps Media its content first, then finish the streamlining plan and reimbursement fixes before 1:30, and the Cole brief before 2:15."
  },
  "inbox": {
   "added": 0,
@@ -201,23 +202,23 @@
   "brief": [
    {
     "label": "Today",
-    "text": "Send Schneps Media the billing details and eblast content; the card is urgent and due today."
+    "text": "Send Schneps Media the billing details and eblast content; the urgent card was due today and is still open."
    },
    {
     "label": "Thu 12/17",
-    "text": "Check and send the agenda email for Thursday's 1:30 finance workflow session; the draft to Noemi and Nirmala is waiting."
+    "text": "Finish the overdue streamlining plan before Thursday's 1:30 finance session; the agenda email to Noemi and Nirmala is still a draft."
    },
    {
-    "label": "Stuck",
-    "text": "Finish the finance streamlining plan for Andy and Paul; it was due Dec 11 and feeds Thursday's 1:30 session."
+    "label": "Thu 12/17",
+    "text": "Brief Cole at the 2:15 website call: full MLS NEXT tryout information and a homepage tryout button."
    },
    {
     "label": "Fri 12/18",
     "text": "Finalize the finance job description for the 10:00 call with Andy and Paul so interviews can start in January."
    },
    {
-    "label": "This week",
-    "text": "Ask Mal to trim the Dec 15 3:32 PM Gemini notes; the recording ran on and caught unrelated people's private details."
+    "label": "Moving",
+    "text": "Check today's club calendar doc edits: spring games now start Feb 20 (MLS Next HG) and Feb 28 (GA), not the sheet's March dates."
    }
   ],
   "cardsAdded": 0,
@@ -240,12 +241,32 @@
    },
    {
     "date": "2026-12-17",
-    "label": "DUSC Website call with Cole (2:15); Mal to join on player pathways",
+    "label": "DUSC Website call with Cole (2:15); brief him on MLS NEXT tryout info and the homepage button",
     "who": "KP, Mal"
    },
    {
     "date": "2026-12-18",
     "label": "Finance job description finalized, for the 10:00 call with Andy and Paul",
+    "who": "KP"
+   },
+   {
+    "date": "2026-12-18",
+    "label": "Summer camp registration ready to open: prices, discounts, registration page",
+    "who": "KP"
+   },
+   {
+    "date": "2026-12-18",
+    "label": "Indeed and Teamwork Online accounts set up for the camp coach posting",
+    "who": "KP"
+   },
+   {
+    "date": "2026-12-18",
+    "label": "NYU coaches contacted about summer camp assistant coaches",
+    "who": "KP"
+   },
+   {
+    "date": "2026-12-18",
+    "label": "Send the offer letter (your card)",
     "who": "KP"
    },
    {
@@ -277,11 +298,6 @@
     "date": "2026-12-28",
     "label": "Winter break camp, Dec 28–31 (still Draft on the club calendar)",
     "who": "Gustavo"
-   },
-   {
-    "date": "2026-12-28",
-    "label": "Summer camp registration ready to open: prices, discounts, registration page",
-    "who": "KP"
    },
    {
     "date": "2026-12-29",
@@ -359,13 +375,18 @@
     "who": "Media team"
    },
    {
+    "date": "2027-01-16",
+    "label": "Best of Cup: B2011 and B2012 HG Jan 16–17; B2009/08 and B2010 HG Jan 23–24",
+    "who": "Academy, KP (budget review)"
+   },
+   {
     "date": "2027-01-30",
     "label": "NYC Parks new permit application window closes",
     "who": "KP, Ops"
    },
    {
     "date": "2027-02-08",
-    "label": "Spring 2027 Rec and classes registration opens (targets 200–220 Rec, 180 classes)",
+    "label": "Spring 2027 Rec and classes registration opens per the Dec 15 prep sheet; the club calendar says Feb 26",
     "who": "Oumou, Cristian"
    },
    {
@@ -374,14 +395,24 @@
     "who": "Camps team"
    },
    {
-    "date": "2027-02-28",
-    "label": "MLS Next HG spring start; per diem procedures in place before spring travel",
+    "date": "2027-02-20",
+    "label": "MLS Next HG spring games start per the club calendar doc (sheet says Mar 7); per diem procedures in place before spring travel",
     "who": "Ops, KP, Kyle"
    },
    {
-    "date": "2027-03-06",
-    "label": "GA spring start (Mar 6); MLS Next AD spring start (Mar 7)",
+    "date": "2027-02-28",
+    "label": "GA spring games start per the club calendar doc (sheet says Mar 6)",
     "who": "Ops"
+   },
+   {
+    "date": "2027-03-07",
+    "label": "MLS Next AD spring start",
+    "who": "Ops"
+   },
+   {
+    "date": "2027-03-12",
+    "label": "Jeff Cup Showcase, GU15 and GU17 GA, Mar 12–14",
+    "who": "Academy"
    },
    {
     "date": "2027-03-15",
@@ -399,10 +430,10 @@
     "who": "Oumou, Cristian"
    }
   ],
-  "headline": "This afternoon is open for the overdue finance work before Thursday's 1:30 workflow session, whose agenda email draft is ready to send; the finance job description is due Friday at 10:00.",
-  "lastRun": "2026-12-16T16:49:34Z",
-  "lastRunStatus": "ok — no Drive doc changed since the 5:46 run, so no new to-dos. Club calendar sheet unchanged. No agenda due this run (Thursday's finance session already has its doc and draft); no recap due, as no Gemini notes exist yet for the linked meetings. Day plan redone for this afternoon.",
-  "meetingsRefreshed": 15,
+  "headline": "Thursday turns on the 1:30 finance workflow session, which your overdue streamlining plan feeds; the finance job description is due at Friday's 10:00 call with Andy and Paul.",
+  "lastRun": "2026-12-16T20:52:00Z",
+  "lastRunStatus": "ok — only the club calendar planning doc changed in Drive (new tournament, spring and summer dates; no owners, so no to-dos). Calendar sheet unchanged. No agenda or recap due this run. New Ops call Dec 30 added; day plan for Thursday.",
+  "meetingsRefreshed": 16,
   "notesScanned": 64,
   "themes": [
    {
@@ -419,15 +450,15 @@
    },
    {
     "name": "Finance capacity",
-    "text": "The job description is due Dec 18 so interviews start in January. Thursday's session with Noemi and Nirmala, agenda drafted, feeds your overdue streamlining plan; Nirmala's gaps list is due today."
+    "text": "The job description is due Dec 18 so interviews start in January. Thursday's session with Noemi and Nirmala feeds your overdue streamlining plan; Nirmala's gaps list was due today."
    },
    {
     "name": "Community programs",
-    "text": "Dec 15 held prices and set summer registration for Jan 3–4 with 10% sibling and early-bird discounts. Most next steps have no owner; you set up Indeed and contact NYU coaches."
+    "text": "Dec 15 held prices and set summer registration for Jan 4 with 10% sibling and early-bird discounts. You moved summer registration prep, the Indeed setup and the NYU coach outreach to Friday."
    },
    {
     "name": "Fields and permits",
-    "text": "The Parks new-permit window opens Dec 30 and your application card is overdue; the Dec 15 Ops Team meeting left no notes. The St. Luke's roof rental draft still needs your review with Mal."
+    "text": "The Parks new-permit window opens Dec 30 and your application card is overdue. The St. Luke's roof rental draft still needs your review with Mal; HRPK's winter permit runs to Mar 31."
    }
   ],
   "waitingLong": []

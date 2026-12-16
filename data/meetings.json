@@ -583,14 +583,14 @@
     "Toddler wet lab photos for the summer camp page"
    ],
    "summary": "First working call with Cole Kennedy now that the club runs the website directly. Hand him the site additions, starting with MLS NEXT tryouts; Dec 15 also wants coach profiles and player pathways, with Mal joining.",
-   "updatedAt": "2026-12-16T16:49:34Z"
+   "updatedAt": "2026-12-16T20:52:00Z"
   },
   "recurringEventId": null,
   "seriesKey": null,
   "start": "2026-12-17T14:15:00-05:00",
   "status": "upcoming",
   "title": "DUSC Website",
-  "updatedAt": "2026-12-16T16:49:34Z",
+  "updatedAt": "2026-12-16T20:52:00Z",
   "userEdited": false
  },
  "2t97cp99fcjmoimt1qscon68qm": {
@@ -725,9 +725,9 @@
   "recurringEventId": null,
   "seriesKey": "kyle-1on1",
   "start": "2026-12-15T11:00:00-05:00",
-  "status": "upcoming",
+  "status": "past",
   "title": "Kyle/Kushal",
-  "updatedAt": "2026-12-15T16:52:01Z",
+  "updatedAt": "2026-12-16T20:52:00Z",
   "userEdited": false
  },
  "36vp5aufuvs8frhp21rfk3fujg": {
@@ -1504,14 +1504,14 @@
     "W9s and the 1099 spreadsheet (due Jan 15)"
    ],
    "summary": "Nirmala's Tuesday hour, the last before the holiday break. Dec 14 agreed to fold the two weekly finance meetings into one Monday hour, so confirm whether this slot still runs.",
-   "updatedAt": "2026-12-16T16:49:34Z"
+   "updatedAt": "2026-12-16T20:52:00Z"
   },
   "recurringEventId": "3lmv8ac6ne8fg7slprqv293vkr",
   "seriesKey": "finance-weekly",
   "start": "2026-12-22T13:30:00-05:00",
   "status": "upcoming",
   "title": "Recurring Finance meeting",
-  "updatedAt": "2026-12-16T16:49:34Z",
+  "updatedAt": "2026-12-16T20:52:00Z",
   "userEdited": false
  },
  "3lmv8ac6ne8fg7slprqv293vkr_20261229T183000Z": {
@@ -1565,14 +1565,14 @@
     "Year-end close: 1099s, W-9s and the audit closeout"
    ],
    "summary": "Nirmala's Tuesday hour between Christmas and New Year, the day after the Monday finance hour. With the finance meetings folding into Monday, confirm whether this slot still runs.",
-   "updatedAt": "2026-12-16T16:49:34Z"
+   "updatedAt": "2026-12-16T20:52:00Z"
   },
   "recurringEventId": "3lmv8ac6ne8fg7slprqv293vkr",
   "seriesKey": "finance-weekly",
   "start": "2026-12-29T13:30:00-05:00",
   "status": "upcoming",
   "title": "Recurring Finance meeting",
-  "updatedAt": "2026-12-16T16:49:34Z",
+  "updatedAt": "2026-12-16T20:52:00Z",
   "userEdited": false
  },
  "3ph8llmeuj20rsb66unmvemppj": {
@@ -1652,7 +1652,7 @@
     "W9s and 1099s: who collects and files"
    ],
    "summary": "A 45-minute working session you set up with Noemi and Nirmala on the finance workflows. Map Noemi's manual tasks against Nirmala's gaps list and agree what the streamlining plan changes first.",
-   "updatedAt": "2026-12-16T16:49:34Z"
+   "updatedAt": "2026-12-16T20:52:00Z"
   },
   "prework": {
    "at": "2026-12-16T10:52:00Z",
@@ -1670,7 +1670,7 @@
   "start": "2026-12-17T13:30:00-05:00",
   "status": "upcoming",
   "title": "Finance - Additional Workflow",
-  "updatedAt": "2026-12-16T16:49:34Z",
+  "updatedAt": "2026-12-16T20:52:00Z",
   "userEdited": false
  },
  "3spidcv3apv6c4nbe6v6ircb0n": {
@@ -2507,8 +2507,8 @@
      "why": "Carried from Dec 9"
     },
     {
-     "text": "GA Spring Showcase budget: coach and SFA player costs",
-     "why": "Your card"
+     "text": "St. Luke's roof rental agreement: what Michael Prater still needs",
+     "why": "Your card · with Mal"
     },
     {
      "text": "Indoor season from Jan 11: anything still open",
@@ -2522,7 +2522,7 @@
    "highlights": [
     "No notes yet from the in-person Ops Team meeting on Tue 12/15 — this is from 12/9.",
     "Decided 12/9: showcase players pay a deposit; coach replenishments give way to receipt-based reimbursement.",
-    "KP: build the GA Spring Showcase budget with Leanne, including coach and SFA player expenses.",
+    "KP: build the GA Spring Showcase budget with Leanne (you ticked it done on 12/16).",
     "Open from 12/9: the boys' winter tournament plans from Jesse, Jose Luis and Mauricio."
    ],
    "oneLine": "Indoor season starts Jan 11: confirm schedules, tournaments and the parent message before the break.",
@@ -2531,17 +2531,93 @@
     "Indoor season from Jan 11: every team placed, families told",
     "Winter tournaments: boys' and girls' events in PlayMetrics",
     "Showcase deposit and reimbursement timeline: ready for spring",
+    "St. Luke's roof rental agreement: review with Mal",
     "New Parks permit applications: window opens Dec 30"
    ],
-   "summary": "Last Ops call before the winter recess starts Dec 24, a week after the in-person meeting on processes. Check what has to be in place for the indoor season starting Jan 11.",
-   "updatedAt": "2026-12-16T16:49:34Z"
+   "summary": "Last Ops call before the winter recess starts Dec 24; Leanne has declined, so it is you and Mal. Check what the indoor season starting Jan 11 still needs.",
+   "updatedAt": "2026-12-16T20:52:00Z"
   },
   "recurringEventId": "606at15gvqj7ouob03ih8mg854_R20261111T183000",
   "seriesKey": "ops-weekly",
   "start": "2026-12-23T13:30:00-05:00",
   "status": "upcoming",
   "title": "Ops Weekly Call",
-  "updatedAt": "2026-12-16T16:49:34Z",
+  "updatedAt": "2026-12-16T20:52:00Z",
+  "userEdited": false
+ },
+ "606at15gvqj7ouob03ih8mg854_20261230T183000Z": {
+  "agenda": [],
+  "agendaUpdatedAt": null,
+  "attendees": [
+   {
+    "email": "malorie.warents@dusc.net",
+    "name": "Malorie Warents"
+   },
+   {
+    "email": "leanne.campbell@dusc.net",
+    "name": "Leanne Campbell"
+   }
+  ],
+  "end": "2026-12-30T14:30:00-05:00",
+  "eventId": "606at15gvqj7ouob03ih8mg854_20261230T183000Z",
+  "htmlLink": "https://www.google.com/calendar/event?eid=NjA2YXQxNWd2cWo3b3VvYjAzaWg4bWc4NTRfMjAyNjEyMzBUMTgzMDAwWiBrdXNoYWwucGF0ZWxAZHVzYy5uZXQ&ctz=America/New_York",
+  "meetUrl": "https://meet.google.com/ffc-qwqh-avi",
+  "prep": {
+   "basedOn": {
+    "date": "2026-12-09",
+    "title": "Ops Weekly Call — Dec 9 (Gemini notes)",
+    "url": "https://docs.google.com/document/d/1rPE4AtrACpeqVg6BPbqQ6GywHXKMhL2-5AfFB0tWMec/edit?usp=drivesdk&ouid=114282482648379906347"
+   },
+   "draftAgenda": [
+    {
+     "text": "Showcase deposit: amount, and the rule for SFA players",
+     "why": "Carried from Dec 9"
+    },
+    {
+     "text": "Boys' winter tournament plans: in from Jose Luis, Mauricio?",
+     "why": "Carried from Dec 9"
+    },
+    {
+     "text": "New Parks permits: applications open Dec 30",
+     "why": "Your card · window opens today"
+    },
+    {
+     "text": "St. Luke's roof rental agreement: what Michael Prater still needs",
+     "why": "Your card · with Mal"
+    },
+    {
+     "text": "Byga ops demo Jan 6: what to cover",
+     "why": "Your card"
+    },
+    {
+     "text": "Indoor season from Jan 11: anything still open",
+     "why": "Club calendar · Jan 11"
+    }
+   ],
+   "highlights": [
+    "You meet on 12/23 first, and the 12/15 in-person meeting left no notes — this is from 12/9.",
+    "Decided 12/9: showcase players pay a deposit; coach replenishments give way to receipt-based reimbursement on a set timeline.",
+    "Decided 12/9: showcase and event budgets include coach and SFA player costs; two to a hotel room.",
+    "Open from 12/9: the boys' winter tournament plans from Jesse, Jose Luis and Mauricio."
+   ],
+   "oneLine": "The Parks new-permit window opens today: get the applications started.",
+   "suggested": [
+    "NYC Parks new permit applications: window opens Dec 30",
+    "Indoor season from Jan 11: every team placed, families told",
+    "Winter tournaments in PlayMetrics, including Best of Cup Jan 16–17",
+    "Showcase deposit and reimbursement timeline for spring",
+    "St. Luke's roof rental agreement with Michael Prater",
+    "Byga ops demo Jan 6: what Mal and Leanne want to see"
+   ],
+   "summary": "Holiday-week Ops call on the day the NYC Parks new-permit window opens, twelve days before the indoor season starts Jan 11. Leanne has declined; get the permit applications moving.",
+   "updatedAt": "2026-12-16T20:52:00Z"
+  },
+  "recurringEventId": "606at15gvqj7ouob03ih8mg854_R20261111T183000",
+  "seriesKey": "ops-weekly",
+  "start": "2026-12-30T13:30:00-05:00",
+  "status": "upcoming",
+  "title": "Ops Weekly Call",
+  "updatedAt": "2026-12-16T20:52:00Z",
   "userEdited": false
  },
  "68tduhijb4iokfbtn99ujkhvku_20261117T150000Z": {
@@ -3113,12 +3189,20 @@
     "name": "Gustavo Palomino"
    },
    {
+    "email": "calendar@dusc.net",
+    "name": "Calendar"
+   },
+   {
     "email": "oumou.toure@dusc.net",
     "name": "Oumou Toure"
    },
    {
     "email": "cristian.velasco@dusc.net",
     "name": "Cristian Velasco"
+   },
+   {
+    "email": "sydney.redisch@dusc.net",
+    "name": "Sydney Redisch"
    },
    {
     "email": "paulfox629@yahoo.com",
@@ -3162,7 +3246,7 @@
     },
     {
      "text": "Summer registration from Jan 4: what has to be ready",
-     "why": "Your card · due Dec 28"
+     "why": "Your card · due Dec 18"
     },
     {
      "text": "Weekday classes: bring them back, and where",
@@ -3194,14 +3278,14 @@
     "Player pathways meeting with Paul Fox: set a date"
    ],
    "summary": "Last Rec/Class/Camp call before the holidays, a week after the Dec 15 planning meeting. Give its many unowned next steps an owner and a date, starting with Academy players in winter Rec.",
-   "updatedAt": "2026-12-16T16:49:34Z"
+   "updatedAt": "2026-12-16T20:52:00Z"
   },
   "recurringEventId": "68tduhijb4iokfbtn99ujkhvku_R20261208T150000",
   "seriesKey": "community-rec",
   "start": "2026-12-22T10:00:00-05:00",
   "status": "upcoming",
   "title": "Rec/Class/Camp Weekly Call",
-  "updatedAt": "2026-12-16T16:49:34Z",
+  "updatedAt": "2026-12-16T20:52:00Z",
   "userEdited": false
  },
  "68tduhijb4iokfbtn99ujkhvku_20261229T150000Z": {
@@ -3217,12 +3301,20 @@
     "name": "Gustavo Palomino"
    },
    {
+    "email": "calendar@dusc.net",
+    "name": "Calendar"
+   },
+   {
     "email": "oumou.toure@dusc.net",
     "name": "Oumou Toure"
    },
    {
     "email": "cristian.velasco@dusc.net",
     "name": "Cristian Velasco"
+   },
+   {
+    "email": "sydney.redisch@dusc.net",
+    "name": "Sydney Redisch"
    },
    {
     "email": "paulfox629@yahoo.com",
@@ -3262,7 +3354,7 @@
     },
     {
      "text": "Summer registration Jan 4: prices, discounts, page ready?",
-     "why": "Your card · due Dec 28"
+     "why": "Your card · due Dec 18"
     },
     {
      "text": "Media flyers for camps and classes: on track?",
@@ -3294,14 +3386,14 @@
     "Winter Rec at Pier 40 Indoor from Jan 9/10: coaches and rosters"
    ],
    "summary": "The call between the holidays, in the week of the winter break camp and days before summer registration opens Jan 3–4. Confirm registration, discounts and the winter Rec start are in place.",
-   "updatedAt": "2026-12-16T16:49:34Z"
+   "updatedAt": "2026-12-16T20:52:00Z"
   },
   "recurringEventId": "68tduhijb4iokfbtn99ujkhvku_R20261208T150000",
   "seriesKey": "community-rec",
   "start": "2026-12-29T10:00:00-05:00",
   "status": "upcoming",
   "title": "Rec/Class/Camp Weekly Call",
-  "updatedAt": "2026-12-16T16:49:34Z",
+  "updatedAt": "2026-12-16T20:52:00Z",
   "userEdited": false
  },
  "6bilrcbmht23o43aqm033ongef": {
@@ -3859,14 +3951,14 @@
     "W9s and the 1099 spreadsheet (due Jan 15)"
    ],
    "summary": "The new one-hour Monday finance session with Nirmala, the last full week before the holidays. Check the cash estimate, the gaps list and the 1099 plan, and line up the Bill.com demo on Wed Dec 23.",
-   "updatedAt": "2026-12-16T16:49:34Z"
+   "updatedAt": "2026-12-16T20:52:00Z"
   },
   "recurringEventId": "6nc6i1n4kcjaak7pfr2nv8f5r5",
   "seriesKey": "finance-weekly",
   "start": "2026-12-21T13:30:00-05:00",
   "status": "upcoming",
   "title": "Finance Weekly",
-  "updatedAt": "2026-12-16T16:49:34Z",
+  "updatedAt": "2026-12-16T20:52:00Z",
   "userEdited": false
  },
  "6nc6i1n4kcjaak7pfr2nv8f5r5_20261228T183000Z": {
@@ -3931,14 +4023,14 @@
     "Audit closeout in early January"
    ],
    "summary": "The first finance hour after Christmas, a week before the Byga finance demo on Jan 5 and the cash estimate due in early January. Check the year-end items: 1099s, W-9s and the audit closeout.",
-   "updatedAt": "2026-12-16T16:49:34Z"
+   "updatedAt": "2026-12-16T20:52:00Z"
   },
   "recurringEventId": "6nc6i1n4kcjaak7pfr2nv8f5r5",
   "seriesKey": "finance-weekly",
   "start": "2026-12-28T13:30:00-05:00",
   "status": "upcoming",
   "title": "Finance Weekly",
-  "updatedAt": "2026-12-16T16:49:34Z",
+  "updatedAt": "2026-12-16T20:52:00Z",
   "userEdited": false
  },
  "6r62hg7622qnio2m620uci69or": {
@@ -4472,14 +4564,14 @@
     "Thursday's finance workflow session: what was agreed"
    ],
    "summary": "Last Friday call with Andy and Paul before the holidays, moved to 10:00. Report back on Friday's asks: the audit loose ends, the auditors and the 990, the Bank of America plan and the finance job description.",
-   "updatedAt": "2026-12-16T16:49:34Z"
+   "updatedAt": "2026-12-16T20:52:00Z"
   },
   "recurringEventId": "70lljkejnn3us5i0v89naed5q0",
   "seriesKey": "board-checkins",
   "start": "2026-12-18T10:00:00-05:00",
   "status": "upcoming",
   "title": "Weekly Finance Call Andy+Paul",
-  "updatedAt": "2026-12-16T16:49:34Z",
+  "updatedAt": "2026-12-16T20:52:00Z",
   "userEdited": false
  },
  "70lljkejnn3us5i0v89naed5q0_20261225T190000Z": {
@@ -4533,14 +4625,14 @@
     "Cash estimate due the first week of January"
    ],
    "summary": "Falls on Christmas Day, Fri Dec 25, at 2:00, and is still on the calendar. Decide at the Dec 18 call whether to hold it or cancel it.",
-   "updatedAt": "2026-12-16T16:49:34Z"
+   "updatedAt": "2026-12-16T20:52:00Z"
   },
   "recurringEventId": "70lljkejnn3us5i0v89naed5q0",
   "seriesKey": "board-checkins",
   "start": "2026-12-25T14:00:00-05:00",
   "status": "upcoming",
   "title": "Weekly Finance Call Andy+Paul",
-  "updatedAt": "2026-12-16T16:49:34Z",
+  "updatedAt": "2026-12-16T20:52:00Z",
   "userEdited": false
  },
  "714f1ou8ft0mirjipdqn9ijlhg": {
@@ -5259,9 +5351,9 @@
   "recurringEventId": null,
   "seriesKey": null,
   "start": "2026-12-15T12:00:00-05:00",
-  "status": "upcoming",
+  "status": "past",
   "title": "Finance Committee",
-  "updatedAt": "2026-12-15T16:52:01Z",
+  "updatedAt": "2026-12-16T20:52:00Z",
   "userEdited": false
  },
  "_chqn6opd6coiqchg68r32c9h70oj4c1g81i7asr3": {
@@ -5381,14 +5473,14 @@
     "Fundraising targets against the forecast deficit"
    ],
    "summary": "Fundraising Committee hour on Dec 18, in the last two weeks of the year-end giving season. Your card on the year-end campaign's plan and owner is now ticked done.",
-   "updatedAt": "2026-12-16T16:49:34Z"
+   "updatedAt": "2026-12-16T20:52:00Z"
   },
   "recurringEventId": null,
   "seriesKey": null,
   "start": "2026-12-18T12:00:00-05:00",
   "status": "upcoming",
   "title": "Fundraising Committee",
-  "updatedAt": "2026-12-16T16:49:34Z",
+  "updatedAt": "2026-12-16T20:52:00Z",
   "userEdited": false
  },
  "dl8u6u3aa631dog9ncdpbfkrbk_20261109T190000Z": {
@@ -5887,14 +5979,14 @@
     "Byga: will technical directors place players on teams themselves?"
    ],
    "summary": "Last 1:1 with Kyle before the holidays, three days after the Academy fall season ends. Close out the fall and line up the indoor season that starts Jan 11.",
-   "updatedAt": "2026-12-16T16:49:34Z"
+   "updatedAt": "2026-12-16T20:52:00Z"
   },
   "recurringEventId": "dl8u6u3aa631dog9ncdpbfkrbk_R20261026T180000",
   "seriesKey": "kyle-1on1",
   "start": "2026-12-21T14:00:00-05:00",
   "status": "upcoming",
   "title": "Kyle/Kushal",
-  "updatedAt": "2026-12-16T16:49:34Z",
+  "updatedAt": "2026-12-16T20:52:00Z",
   "userEdited": false
  },
  "dl8u6u3aa631dog9ncdpbfkrbk_20261228T190000Z": {
@@ -5957,14 +6049,14 @@
     "27-28 season and 5-year vision planning with Andy"
    ],
    "summary": "Holiday-week 1:1 with Kyle, a week before the per diem procedures are due and two weeks before the indoor Academy season starts on Jan 11.",
-   "updatedAt": "2026-12-16T16:49:34Z"
+   "updatedAt": "2026-12-16T20:52:00Z"
   },
   "recurringEventId": "dl8u6u3aa631dog9ncdpbfkrbk_R20261026T180000",
   "seriesKey": "kyle-1on1",
   "start": "2026-12-28T14:00:00-05:00",
   "status": "upcoming",
   "title": "Kyle/Kushal",
-  "updatedAt": "2026-12-16T16:49:34Z",
+  "updatedAt": "2026-12-16T20:52:00Z",
   "userEdited": false
  },
  "epg84nj4u27l9tm0r7ttj945nn_20261208T180000Z": {
@@ -6098,14 +6190,14 @@
     "How it fits next to Byga and the planned ops app"
    ],
    "summary": "Bill.com's demo for DUSC with Nirmala. Test accounts payable and the spend-and-expense cards against what the finance team needs from January.",
-   "updatedAt": "2026-12-16T16:49:34Z"
+   "updatedAt": "2026-12-16T20:52:00Z"
   },
   "recurringEventId": null,
   "seriesKey": null,
   "start": "2026-12-23T14:00:00-05:00",
   "status": "upcoming",
   "title": "Downtown United Soccer Club + BILL Demo",
-  "updatedAt": "2026-12-16T16:49:34Z",
+  "updatedAt": "2026-12-16T20:52:00Z",
   "userEdited": false
  },
  "rpbhb8ms4t31m9grlqoiesqufk": {
