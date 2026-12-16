@@ -60,7 +60,7 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-15T20:53:58Z",
+  "at": "2026-12-16T10:52:00Z",
   "date": "2026-12-16",
   "items": [
    {
@@ -95,7 +95,7 @@
     "why": "Ready before the Dec 23 Ops call; window opens Dec 30"
    }
   ],
-  "summary": "Wednesday is clear of meetings, so it is the day for overdue finance work. Send Schneps Media its eblast content first, then finish the streamlining plan and reimbursement fixes before Thursday's 1:30 workflow session."
+  "summary": "Wednesday is clear of meetings since you declined the Ops call, so it is for overdue finance work. Send Schneps Media its eblast content first, then finish the streamlining plan and reimbursement fixes before Thursday's 1:30 session."
  },
  "inbox": {
   "added": 0,
@@ -198,30 +198,30 @@
   "updatedAt": "2026-11-25T02:00:00Z"
  },
  "sync": {
-  "actionsAdded": 27,
+  "actionsAdded": 4,
   "brief": [
    {
-    "label": "Wed 12/16",
-    "text": "Send Schneps Media the billing details and eblast content; that card is marked urgent and due Wednesday."
+    "label": "Today",
+    "text": "Send Schneps Media the billing details and eblast content; the card is urgent and due today."
+   },
+   {
+    "label": "Thu 12/17",
+    "text": "Check and send the agenda email for Thursday's 1:30 finance workflow session; the draft to Noemi and Nirmala is waiting."
    },
    {
     "label": "Stuck",
-    "text": "Finish the finance streamlining plan for Andy and Paul; it was due Dec 11 and feeds Thursday's 1:30 workflow session."
+    "text": "Finish the finance streamlining plan for Andy and Paul; it was due Dec 11 and feeds Thursday's 1:30 session."
    },
    {
     "label": "Fri 12/18",
     "text": "Finalize the finance job description for the 10:00 call with Andy and Paul so interviews can start in January."
    },
    {
-    "label": "Moving",
-    "text": "Set up Indeed and Teamwork Online and contact the NYU coaches, both agreed at today's community programs meeting."
-   },
-   {
     "label": "This week",
-    "text": "Give owners to the Dec 15 camp and Rec next steps, starting with inviting Academy players into winter Rec."
+    "text": "Ask Mal to trim the Dec 15 3:32 PM Gemini notes; the recording ran on and caught unrelated people's private details."
    }
   ],
-  "cardsAdded": 2,
+  "cardsAdded": 0,
   "cardsCompleted": 0,
   "deadlines": [
    {
@@ -236,7 +236,7 @@
    },
    {
     "date": "2026-12-17",
-    "label": "Finance workflow session with Noemi and Nirmala (1:30)",
+    "label": "Finance workflow session with Noemi and Nirmala (1:30); agenda email drafted for you to send",
     "who": "KP, Noemi, Nirmala"
    },
    {
@@ -400,11 +400,11 @@
     "who": "Oumou, Cristian"
    }
   ],
-  "headline": "Wednesday is open for the overdue finance work before Thursday's 1:30 workflow session; the finance job description is due Friday at 10:00 with Andy and Paul.",
-  "lastRun": "2026-12-15T20:54:15Z",
-  "lastRunStatus": "ok — 3 docs changed (Class/Rec/Camps Dec 15 Gemini notes: new digest, 24 other-people to-dos, nearly all unassigned; prep sheet: live meeting notes, 2 to-dos of yours; Kyle 1:1: January dates added to the agenda); club calendar sheet unchanged; no day-before agenda or recap due; new Dec 29 Recurring Finance meeting added.",
-  "meetingsRefreshed": 16,
-  "notesScanned": 62,
+  "headline": "Wednesday is open for the overdue finance work before Thursday's 1:30 workflow session, whose agenda email draft is ready to send; the finance job description is due Friday at 10:00.",
+  "lastRun": "2026-12-16T10:52:00Z",
+  "lastRunStatus": "ok — 1 doc changed: a second Dec 15 Class/Rec/Camps Gemini file (Byga walkthrough): new digest, 4 to-dos for others, none of yours. Its recording ran on for hours after the meeting and holds unrelated private details; only the DUSC part was used. Agenda doc and email draft made for Thu Dec 17 Finance - Additional Workflow (not sent). Club calendar unchanged; no recap due.",
+  "meetingsRefreshed": 15,
+  "notesScanned": 63,
   "themes": [
    {
     "name": "Deficit and cash",
@@ -416,11 +416,11 @@
    },
    {
     "name": "Finance systems",
-    "text": "The Bill.com demo is Wed Dec 23 and Byga demos are Jan 5 and 6, with Mal and Leanne joining the ops one. You gather the demo topics; the 1099 plan with Paul is open."
+    "text": "Byga demos are Jan 5 and 6, and the Dec 15 programs meeting leaned toward leaving PlayMetrics after this playing year. The Bill.com demo is Dec 23; you gather the demo topics."
    },
    {
     "name": "Finance capacity",
-    "text": "The job description is due Dec 18 so interviews start in January. Thursday's session with Noemi and Nirmala feeds your overdue streamlining plan; Nirmala's gaps list comes Wednesday."
+    "text": "The job description is due Dec 18 so interviews start in January. Thursday's session with Noemi and Nirmala, agenda drafted, feeds your overdue streamlining plan; Nirmala's gaps list is due today."
    },
    {
     "name": "Community programs",
@@ -428,7 +428,7 @@
    },
    {
     "name": "Fields and permits",
-    "text": "The Parks new-permit window opens Dec 30 and your application card is overdue; it leads today's Ops Team agenda. The St. Luke's roof rental draft still needs your review with Mal."
+    "text": "The Parks new-permit window opens Dec 30 and your application card is overdue; the Dec 15 Ops Team meeting left no notes. The St. Luke's roof rental draft still needs your review with Mal."
    }
   ],
   "waitingLong": []

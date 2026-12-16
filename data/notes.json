@@ -594,6 +594,77 @@
   "title": "Class/Rec/Camps In Person Meeting — Dec 15 (Gemini notes)",
   "url": "https://docs.google.com/document/d/1u8IWP3zxzQczdoMt4mWaHnz3s_Hxxk30V5lZQy62Bv0/edit?usp=drivesdk&ouid=114282482648379906347"
  },
+ "class-rec-camps-in-person-2026-12-15-pm": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "crc2-td-team-placement",
+    "note": "From the Byga walkthrough, second Dec 15 session",
+    "owner": "TBD",
+    "raised": "2026-12-15",
+    "text": "Confirm with Kyle whether technical directors will place players on teams in Byga themselves or email administrators to do it"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "crc2-coach-email-visibility",
+    "note": "From the Byga walkthrough, second Dec 15 session",
+    "owner": "TBD",
+    "raised": "2026-12-15",
+    "text": "Ask Byga whether administrators can see the content of emails coaches send their teams"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "crc2-scholarship-uniforms",
+    "note": "From the Byga walkthrough, second Dec 15 session",
+    "owner": "TBD",
+    "raised": "2026-12-15",
+    "text": "Track scholarship players and their numbers, then place one bulk Soccer.com uniform order for them with a promo or discount code"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "crc2-school-sunday-rental",
+    "note": "From the Byga walkthrough, second Dec 15 session",
+    "owner": "TBD",
+    "raised": "2026-12-15",
+    "text": "Follow up with the school contact on renting the space on Sundays and a possible weekend event"
+   }
+  ],
+  "cats": [
+   "ops"
+  ],
+  "date": "2026-12-15",
+  "decisions": [
+   "Leave PlayMetrics and move to Byga after the current playing year.",
+   "The club will run the website directly; Mal joins Thursday's call with Cole."
+  ],
+  "fileId": "17tQvTf0OWbX__QSxoQjl1jBdXYWQsslafv-j3hUvTU8",
+  "keyPoints": [
+   "Byga covers tryout check-ins with photos, roster placement, daily registration reminders and custom player pools.",
+   "Coaches would request fields from a live availability calendar; Parks permits still need entering by hand.",
+   "Soccer.com integration sends uniform links automatically; scholarship players need a separate bulk order.",
+   "Byga's daily reports could replace manual finance reporting, a topic for Thursday's session with Noemi.",
+   "Only the first 45 minutes are DUSC business; nothing after that belongs on the board."
+  ],
+  "kind": "Gemini meeting notes",
+  "modified": "2026-12-16T08:41:07.034Z",
+  "openQuestions": [
+   "Will technical directors place players on teams themselves, or ask administrators to?",
+   "Can administrators see what coaches email their teams in Byga?",
+   "Can the PlayMetrics contract be partly paid to cover only the months until the switch?",
+   "What would the proposed Sunday space arrangement with the school cost the club?"
+  ],
+  "summary": "Second Gemini file from the Dec 15 programs meeting: a walkthrough of Byga as the PlayMetrics replacement. The recording ran on for hours afterwards and caught unrelated private conversations, including someone's ID details; ask Mal to trim or delete it.",
+  "title": "Class/Rec/Camps In Person Meeting — Dec 15, 3:32 PM (Gemini notes)",
+  "url": "https://docs.google.com/document/d/17tQvTf0OWbX__QSxoQjl1jBdXYWQsslafv-j3hUvTU8/edit?usp=drivesdk&ouid=114282482648379906347"
+ },
  "club-calendar": {
   "area": "Systems",
   "date": "2026-10-21",
