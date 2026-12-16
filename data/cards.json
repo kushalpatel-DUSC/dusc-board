@@ -996,7 +996,7 @@
    }
   },
   "createdAt": "2026-11-28T03:04:04.917Z",
-  "doneAt": null,
+  "doneAt": "2026-12-16T18:02:12.980Z",
   "due": "2026-11-27",
   "id": "c-mwzttgza-qh281",
   "mins": null,
@@ -1010,10 +1010,10 @@
   "source": "Quick list",
   "sourceKind": "quick",
   "sourceUrl": null,
-  "status": "doing",
+  "status": "done",
   "time": null,
   "title": "Finish setting up the Winter Facility Calcuations",
-  "updatedAt": "2026-12-14T20:14:21.161Z",
+  "updatedAt": "2026-12-16T18:02:12.980Z",
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
