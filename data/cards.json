@@ -1108,6 +1108,54 @@
   "waitingOn": "Bryan Frames",
   "waitingSince": "2026-12-14T20:14:34.294Z"
  },
+ "c-mxpc2ws2-35piz": {
+  "area": null,
+  "cats": [
+   "staff"
+  ],
+  "connect": {
+   "askedAt": "2026-12-15T23:29:32.785Z",
+   "at": "2026-12-16T00:31:23Z",
+   "context": "Alex and Carmen asked to hire Nick for the goalkeeping program; on Dec 15 you told Carmen you'd send the offer letter after the holiday party.",
+   "dupOf": null,
+   "links": [
+    {
+     "kind": "email",
+     "ref": "1a25bfec4e9dc50c",
+     "title": "Alex: Nick-GK coach",
+     "url": "https://mail.google.com/mail/#all/thread-f:1884123040776570124",
+     "why": "The GK coach hire this letter is for"
+    }
+   ],
+   "listId": "qmxpc2ws1",
+   "state": "done",
+   "suggest": {
+    "due": null,
+    "project": "Staff and HR"
+   }
+  },
+  "createdAt": "2026-12-15T23:29:32.785Z",
+  "doneAt": null,
+  "due": "2026-12-18",
+  "id": "c-mxpc2ws2-35piz",
+  "mins": null,
+  "note": null,
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "raised": "2026-12-15",
+  "source": "Quick list",
+  "sourceKind": "quick",
+  "sourceUrl": null,
+  "status": "todo",
+  "time": null,
+  "title": "Send Nick Offer Letter",
+  "updatedAt": "2026-12-15T23:29:32.785Z",
+  "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "cafeteria-space-photo-jesse-gustavo": {
   "area": "Facilities",
   "cats": [
@@ -4679,33 +4727,5 @@
   "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
- },
- "c-mxpc2ws2-35piz": {
-  "title": "Send Nick Offer Letter",
-  "owner": "KP",
-  "area": null,
-  "status": "todo",
-  "due": "2026-12-18",
-  "time": null,
-  "mins": null,
-  "raised": "2026-12-15",
-  "priority": null,
-  "note": null,
-  "source": "Quick list",
-  "sourceUrl": null,
-  "sourceKind": "quick",
-  "connect": {
-   "state": "pending",
-   "askedAt": "2026-12-15T23:29:32.785Z",
-   "listId": "qmxpc2ws1"
-  },
-  "pinned": false,
-  "pinnedAt": null,
-  "waitingOn": null,
-  "waitingSince": null,
-  "createdAt": "2026-12-15T23:29:32.785Z",
-  "updatedAt": "2026-12-15T23:29:32.785Z",
-  "doneAt": null,
-  "userEdited": true
  }
 }

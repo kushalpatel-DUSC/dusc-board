@@ -550,6 +550,16 @@
     "owner": "Leanne",
     "raised": "2026-12-15",
     "text": "Leanne to attend the Jan 6 registration platform demo with Mal and finance before anything is announced"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "crc-curriculum-open-items",
+    "note": "Curriculum was raised and left as an open item",
+    "owner": "TBD",
+    "raised": "2026-12-15",
+    "text": "Add curriculum to the team's open items list so it can be taken up at a future meeting"
    }
   ],
   "cats": [

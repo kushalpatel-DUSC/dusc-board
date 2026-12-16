@@ -551,6 +551,10 @@
    {
     "email": "cole@saunter.work",
     "name": "Cole Kennedy"
+   },
+   {
+    "email": "malorie.warents@dusc.net",
+    "name": "Malorie Warents"
    }
   ],
   "end": "2026-12-17T14:45:00-05:00",
@@ -578,7 +582,7 @@
   "start": "2026-12-17T14:15:00-05:00",
   "status": "upcoming",
   "title": "DUSC Website",
-  "updatedAt": "2026-12-15T20:53:58Z",
+  "updatedAt": "2026-12-16T00:31:23Z",
   "userEdited": false
  },
  "2t97cp99fcjmoimt1qscon68qm": {
@@ -760,37 +764,37 @@
   "agenda": [
    {
     "addedAt": "2026-12-14T10:56:58Z",
-    "done": false,
+    "done": true,
     "text": "Spring 2027: targets and each person's top three priorities"
    },
    {
     "addedAt": "2026-12-14T10:56:58Z",
-    "done": false,
+    "done": true,
     "text": "Spring Rec times: settle Chelsea Waterside and Pier 40 hours"
    },
    {
     "addedAt": "2026-12-14T10:56:58Z",
-    "done": false,
+    "done": true,
     "text": "Weekday classes: bring them back, and where"
    },
    {
     "addedAt": "2026-12-14T10:56:58Z",
-    "done": false,
+    "done": true,
     "text": "Summer camp: prices and discounts before Jan 4 registration"
    },
    {
     "addedAt": "2026-12-14T10:56:58Z",
-    "done": false,
+    "done": true,
     "text": "School programs: where each school stands, the draft offer"
    },
    {
     "addedAt": "2026-12-14T10:56:58Z",
-    "done": false,
+    "done": true,
     "text": "Community to Academy: which ideas to pilot this spring"
    },
    {
     "addedAt": "2026-12-14T10:56:58Z",
-    "done": false,
+    "done": true,
     "text": "Advanced Player Pathway camp: how to improve it"
    }
   ],
@@ -882,9 +886,9 @@
   "recurringEventId": null,
   "seriesKey": "community-rec",
   "start": "2026-12-15T13:00:00-05:00",
-  "status": "upcoming",
+  "status": "past",
   "title": "Class/Rec/Camps In Person Meeting",
-  "updatedAt": "2026-12-15T16:52:01Z",
+  "updatedAt": "2026-12-16T00:31:23Z",
   "userEdited": false
  },
  "3ev08hpk4upih2iefdgdbhq8nk": {
