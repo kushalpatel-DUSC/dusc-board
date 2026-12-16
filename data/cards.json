@@ -4381,7 +4381,7 @@
    "academy"
   ],
   "createdAt": "2026-12-10T03:07:04Z",
-  "doneAt": null,
+  "doneAt": "2026-12-16T18:02:44.660Z",
   "due": null,
   "id": "spring-showcase-budget-leanne",
   "note": "The showcase is April 1–4 in North Carolina for the 15s and 17s. Leanne will send her numbers and quotes to go over together; coach travel was never its own budget line before.",
@@ -4393,10 +4393,10 @@
   "raised": "2026-12-09",
   "source": "Ops Weekly Call — Dec 9 (Gemini notes)",
   "sourceUrl": "https://docs.google.com/document/d/1rPE4AtrACpeqVg6BPbqQ6GywHXKMhL2-5AfFB0tWMec/edit?usp=drivesdk&ouid=114282482648379906347",
-  "status": "todo",
+  "status": "done",
   "title": "Build the GA Spring Showcase budget with Leanne, including coach and SFA player expenses",
-  "updatedAt": "2026-12-10T03:07:04Z",
-  "userEdited": false,
+  "updatedAt": "2026-12-16T18:02:44.660Z",
+  "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
  },
