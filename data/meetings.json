@@ -1579,12 +1579,12 @@
   "agenda": [
    {
     "addedAt": "2026-12-16T10:52:00Z",
-    "done": false,
+    "done": true,
     "text": "Noemi's workflows: the manual steps, start to finish"
    },
    {
     "addedAt": "2026-12-16T10:52:00Z",
-    "done": false,
+    "done": true,
     "text": "Finance role gaps and tasks list: Nirmala's draft"
    },
    {
@@ -1599,17 +1599,17 @@
    },
    {
     "addedAt": "2026-12-16T10:52:00Z",
-    "done": false,
+    "done": true,
     "text": "Bill.com: what it would take over"
    },
    {
     "addedAt": "2026-12-16T10:52:00Z",
-    "done": false,
+    "done": true,
     "text": "Coach reimbursements from receipts: the payout timeline"
    },
    {
     "addedAt": "2026-12-16T10:52:00Z",
-    "done": false,
+    "done": true,
     "text": "W9s and the 1099 spreadsheet: on track?"
    }
   ],
@@ -1668,9 +1668,9 @@
   "recurringEventId": null,
   "seriesKey": "finance-weekly",
   "start": "2026-12-17T13:30:00-05:00",
-  "status": "upcoming",
+  "status": "past",
   "title": "Finance - Additional Workflow",
-  "updatedAt": "2026-12-17T16:50:00Z",
+  "updatedAt": "2026-12-17T20:32:20Z",
   "userEdited": false
  },
  "3spidcv3apv6c4nbe6v6ircb0n": {

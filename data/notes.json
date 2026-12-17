@@ -1228,6 +1228,93 @@
   "title": "Field Catchup — Nov 5 (Gemini notes)",
   "url": "https://docs.google.com/document/d/1NUz0uSInhoSB7nWClbCSpBREe1J_8PveM-I-hTHYKPI/edit?usp=drivesdk&ouid=114282482648379906347"
  },
+ "finance-additional-workflow-2026-12-17": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "nirmala-cover-noemi-vacation",
+    "note": null,
+    "owner": "Nirmala",
+    "raised": "2026-12-17",
+    "text": "Nirmala to cover Noemi's finance work while Noemi is on vacation"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "nirmala-share-finance-drive-folders",
+    "note": "Finance subfolders are restricted and permissions are set by hand.",
+    "owner": "Nirmala",
+    "raised": "2026-12-17",
+    "text": "Nirmala to share the missing finance Google Drive folders with KP so he can review the workflows and plan automation"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "nirmala-add-expense-issues-to-notes",
+    "note": null,
+    "owner": "Nirmala",
+    "raised": "2026-12-17",
+    "text": "Nirmala to add the reimbursement and expense issues to KP's shared meeting notes, with the details missing for QuickBooks categorization"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "noemi-oversee-coach-expenses-file",
+    "note": null,
+    "owner": "Noemi",
+    "raised": "2026-12-17",
+    "text": "Noemi to keep overseeing the coaches' expenses file and raise discrepancies with KP"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "noemi-add-expense-issues-to-notes",
+    "note": null,
+    "owner": "Noemi",
+    "raised": "2026-12-17",
+    "text": "Noemi to add the reimbursement and expense issues to KP's shared meeting notes, with the details missing for QuickBooks categorization"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "dusc-girls-night-columbia",
+    "note": "Mentioned in passing; no owner named.",
+    "owner": "TBD",
+    "raised": "2026-12-17",
+    "text": "Plan a DUSC girls night at Columbia so the club's girls can watch Columbia play"
+   }
+  ],
+  "cats": [
+   "finance"
+  ],
+  "date": "2026-12-17",
+  "decisions": [
+   "Adopt Bill.com for card expenses and reimbursements from January, pending discussion with Andy and Paul."
+  ],
+  "fileId": "1BmZVDu6VmStPnJAESjdMRzVX-TVVZWeMeJ3wKGa2lDo",
+  "keyPoints": [
+   "Noemi's week: correspondence and scheduled payments on Monday, AP bills and submissions Tuesday–Wednesday, PlayMetrics payouts, refunds and adjustments Thursday–Friday, plus bank and Merrill Lynch reconciliations.",
+   "Backlogs: credit card descriptions, Zeffy and donation statement uploads, and month-by-month folder uploads the auditors need at year end.",
+   "Coach expense claims show discrepancies, such as per diems claimed alongside separate travel receipts; the new travel and per diem policy takes effect in January.",
+   "Nirmala keeps 1099, W2 and W9 work manual and out of AI tools because it holds tax IDs; vendor details in QuickBooks need regular upkeep.",
+   "KP showed his automated dashboard (payouts update weekly; rosters are not reading) and shared access with Nirmala, Paul and Andy; Nirmala asked for training over the winter."
+  ],
+  "kind": "Gemini meeting notes",
+  "modified": "2026-12-17T19:43:53.405Z",
+  "openQuestions": [
+   "Who owns the credit cards and the critical non-coach review of the coaches' expense file going forward?"
+  ],
+  "summary": "KP, Nirmala and Noemi mapped Noemi's weekly finance workflow and where it has fallen behind: credit card descriptions, Zeffy and donation statements, the coaches' expense file and the year-end audit folders. They agreed to move card expenses and reimbursements to Bill.com from January, pending Andy and Paul, and KP takes the coach expense review and redesign.",
+  "title": "Finance - Additional Workflow — Dec 17 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/1BmZVDu6VmStPnJAESjdMRzVX-TVVZWeMeJ3wKGa2lDo/edit?usp=drivesdk&ouid=114282482648379906347"
+ },
  "finance-andy-paul-2026-12-07": {
   "actions": [
    {

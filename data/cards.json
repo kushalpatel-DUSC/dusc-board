@@ -1243,6 +1243,7 @@
   "doneAt": null,
   "due": "2026-12-18",
   "id": "cal-camps-summer-summer-camp-registration-opens",
+  "later": false,
   "note": "Prep sheet proposes full day $790 a week, half day $490, APP camp $730; $50 per week and 10% sibling discounts.",
   "owner": "KP",
   "pinned": false,
@@ -1258,8 +1259,7 @@
   "updatedAt": "2026-12-16T18:02:03.459Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "later": false
+  "waitingSince": null
  },
  "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window": {
   "cats": [
@@ -1362,6 +1362,30 @@
   "triage": null,
   "updatedAt": "2026-11-25T03:49:19.576Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "call-nirmala-after-workflow-session": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-12-17T20:32:20Z",
+  "doneAt": null,
+  "due": "2026-12-18",
+  "id": "call-nirmala-after-workflow-session",
+  "note": "She asked for a follow-up call after the Dec 17 session to go over pending items.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": null,
+  "raised": "2026-12-17",
+  "source": "Finance - Additional Workflow — Dec 17 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1BmZVDu6VmStPnJAESjdMRzVX-TVVZWeMeJ3wKGa2lDo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Call or text Nirmala by Friday Dec 18 so she can run the items left over from the workflow session by you",
+  "updatedAt": "2026-12-17T20:32:20Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
@@ -1514,6 +1538,30 @@
   "triage": null,
   "updatedAt": "2026-12-02T15:27:05.298Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "coach-expense-files-review": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-12-17T20:32:20Z",
+  "doneAt": null,
+  "due": null,
+  "id": "coach-expense-files-review",
+  "note": "From the Dec 17 workflow session: a non-coach needs to review the file critically; Noemi keeps overseeing it and brings discrepancies to you.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Policies and controls",
+  "raised": "2026-12-17",
+  "source": "Finance - Additional Workflow — Dec 17 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1BmZVDu6VmStPnJAESjdMRzVX-TVVZWeMeJ3wKGa2lDo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Review the coaches' expense files for discrepancies and policy compliance, such as per diems claimed alongside separate travel receipts",
+  "updatedAt": "2026-12-17T20:32:20Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
@@ -1741,6 +1789,30 @@
   "title": "KP and Mal to set up meeting with the Criollo Bros (schools programs)",
   "updatedAt": "2026-12-10T03:26:22.304Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "dashboard-roster-reading-fix": {
+  "cats": [
+   "ops"
+  ],
+  "createdAt": "2026-12-17T20:32:20Z",
+  "doneAt": null,
+  "due": null,
+  "id": "dashboard-roster-reading-fix",
+  "note": "Spotted while showing the dashboard to Nirmala and Noemi on Dec 17; the payout figures update, the rosters do not.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Systems and website",
+  "raised": "2026-12-17",
+  "source": "Finance - Additional Workflow — Dec 17 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1BmZVDu6VmStPnJAESjdMRzVX-TVVZWeMeJ3wKGa2lDo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Fix the roster reading on your automated dashboard, which shows red and is not picking up the rosters",
+  "updatedAt": "2026-12-17T20:32:20Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
@@ -2575,6 +2647,7 @@
   "doneAt": null,
   "due": "2026-12-18",
   "id": "indeed-teamwork-camp-coach-posting",
+  "later": false,
   "note": "From the Dec 15 meeting: Gustavo is writing the camp coach job description; Indeed first, Teamwork Online as backup.",
   "owner": "KP",
   "pinned": false,
@@ -2590,8 +2663,7 @@
   "updatedAt": "2026-12-16T18:01:57.052Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "later": false
+  "waitingSince": null
  },
  "indoor-slots-u7-u8-leanne": {
   "cats": [
@@ -3400,6 +3472,7 @@
   "doneAt": null,
   "due": "2026-12-18",
   "id": "nyu-coaches-summer-camp-assistants",
+  "later": false,
   "note": "Dec 15 meeting: summer camps need engaged assistant coaches who enjoy playing.",
   "owner": "KP",
   "pinned": false,
@@ -3415,8 +3488,7 @@
   "updatedAt": "2026-12-16T18:02:00.695Z",
   "userEdited": true,
   "waitingOn": null,
-  "waitingSince": null,
-  "later": false
+  "waitingSince": null
  },
  "onboarding-new-hire-procedures": {
   "cats": [
@@ -4214,6 +4286,30 @@
   "triage": null,
   "updatedAt": "2026-11-25T04:07:33.950Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "share-finance-workflow-notes": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-12-17T20:32:20Z",
+  "doneAt": null,
+  "due": null,
+  "id": "share-finance-workflow-notes",
+  "note": "They will add the details missing for QuickBooks categorization of reimbursements and expenses.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Policies and controls",
+  "raised": "2026-12-17",
+  "source": "Finance - Additional Workflow — Dec 17 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1BmZVDu6VmStPnJAESjdMRzVX-TVVZWeMeJ3wKGa2lDo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Share your Finance - Additional Workflow notes doc with Nirmala and Noemi so they can add the reimbursement and expense issues",
+  "updatedAt": "2026-12-17T20:32:20Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
