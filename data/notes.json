@@ -1315,6 +1315,49 @@
   "title": "Finance - Additional Workflow — Dec 17 (Gemini notes)",
   "url": "https://docs.google.com/document/d/1BmZVDu6VmStPnJAESjdMRzVX-TVVZWeMeJ3wKGa2lDo/edit?usp=drivesdk&ouid=114282482648379906347"
  },
+ "finance-additional-workflow-notes-2026-12-17": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "credit-card-descriptions-backlog",
+    "note": "Backlog named at the Dec 17 workflow session.",
+    "owner": "TBD",
+    "raised": "2026-12-17",
+    "text": "Someone to add proper descriptions to the credit card transactions still missing them"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "donation-zeffy-statements-upload",
+    "note": "Backlog named at the Dec 17 workflow session.",
+    "owner": "TBD",
+    "raised": "2026-12-17",
+    "text": "Someone to upload the Zeffy and donation statements to the finance folders"
+   }
+  ],
+  "cats": [
+   "finance"
+  ],
+  "date": "2026-12-17",
+  "decisions": [],
+  "fileId": "121qOtJaESntRxh5_qkdHQOUzUy2vuupwk2Be-Mi14-U",
+  "keyPoints": [
+   "Noemi's week: correspondence Monday, payables Tuesday–Wednesday, PlayMetrics payouts and refunds Thursday–Friday.",
+   "Behind on: credit card descriptions, and uploading Zeffy and donation statements to the folders.",
+   "The coaches' expense file needs a critical review by a non-coach; discrepancies were found.",
+   "New vendors' W9s and tax IDs must go into QuickBooks and the 1099 vendor sheet.",
+   "The finance team needs more help, and credit card ownership is still unassigned."
+  ],
+  "kind": "Meeting notes",
+  "modified": "2026-12-17T19:20:42.457Z",
+  "openQuestions": [],
+  "summary": "Your own notes from Thursday's workflow session with Nirmala and Noemi. They map Noemi's weekly finance cycle and the backlog, and give you one to-do: a new travel and per diem policy, already on your board for Jan 5.",
+  "title": "Finance - Additional Workflow — Dec 17 (your typed notes)",
+  "url": "https://docs.google.com/document/d/121qOtJaESntRxh5_qkdHQOUzUy2vuupwk2Be-Mi14-U/edit?usp=drivesdk&ouid=114282482648379906347"
+ },
  "finance-andy-paul-2026-12-07": {
   "actions": [
    {
