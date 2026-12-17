@@ -60,7 +60,7 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-16T20:52:00Z",
+  "at": "2026-12-17T10:58:00Z",
   "date": "2026-12-17",
   "items": [
    {
@@ -202,38 +202,28 @@
   "brief": [
    {
     "label": "Today",
-    "text": "Send Schneps Media the billing details and eblast content; the urgent card was due today and is still open."
+    "text": "Send Schneps Media the billing details and eblast content; the urgent card was due yesterday and is still open."
    },
    {
-    "label": "Thu 12/17",
-    "text": "Finish the overdue streamlining plan before Thursday's 1:30 finance session; the agenda email to Noemi and Nirmala is still a draft."
+    "label": "Today",
+    "text": "Finish the overdue streamlining plan before today's 1:30 finance workflow session with Noemi and Nirmala."
    },
    {
-    "label": "Thu 12/17",
+    "label": "Today",
     "text": "Brief Cole at the 2:15 website call: full MLS NEXT tryout information and a homepage tryout button."
    },
    {
     "label": "Fri 12/18",
-    "text": "Finalize the finance job description for the 10:00 call with Andy and Paul so interviews can start in January."
+    "text": "Bring the final finance job description to the 10:00 call with Andy and Paul; the agenda is in their notes doc and the email is drafted."
    },
    {
     "label": "Moving",
-    "text": "Check today's club calendar doc edits: spring games now start Feb 20 (MLS Next HG) and Feb 28 (GA), not the sheet's March dates."
+    "text": "Check the club calendar doc's new dates: spring games now start Feb 20 (MLS Next HG) and Feb 28 (GA), not the sheet's March dates."
    }
   ],
   "cardsAdded": 0,
   "cardsCompleted": 0,
   "deadlines": [
-   {
-    "date": "2026-12-16",
-    "label": "Nirmala's final list of finance role gaps and tasks to systemize",
-    "who": "Nirmala"
-   },
-   {
-    "date": "2026-12-16",
-    "label": "Schneps Media billing details and eblast content (urgent)",
-    "who": "KP"
-   },
    {
     "date": "2026-12-17",
     "label": "Finance workflow session with Noemi and Nirmala (1:30); agenda email drafted for you to send",
@@ -246,7 +236,7 @@
    },
    {
     "date": "2026-12-18",
-    "label": "Finance job description finalized, for the 10:00 call with Andy and Paul",
+    "label": "Finance job description finalized, for the 10:00 call with Andy and Paul (agenda in their notes doc, email drafted)",
     "who": "KP"
    },
    {
@@ -430,9 +420,9 @@
     "who": "Oumou, Cristian"
    }
   ],
-  "headline": "Thursday turns on the 1:30 finance workflow session, which your overdue streamlining plan feeds; the finance job description is due at Friday's 10:00 call with Andy and Paul.",
-  "lastRun": "2026-12-16T20:52:00Z",
-  "lastRunStatus": "ok — only the club calendar planning doc changed in Drive (new tournament, spring and summer dates; no owners, so no to-dos). Calendar sheet unchanged. No agenda or recap due this run. New Ops call Dec 30 added; day plan for Thursday.",
+  "headline": "Today turns on the 1:30 finance workflow session, which your overdue streamlining plan feeds; Friday's 10:00 call with Andy and Paul expects the final finance job description.",
+  "lastRun": "2026-12-17T10:58:00Z",
+  "lastRunStatus": "ok — no Drive notes changed since the last run and the calendar sheet is unchanged, so no new to-dos. Friday's Andy+Paul agenda went into their notes doc and the email is drafted, not sent. No recap due: no Gemini notes yet from the Kyle/Kushal calls.",
   "meetingsRefreshed": 16,
   "notesScanned": 64,
   "themes": [
@@ -450,7 +440,7 @@
    },
    {
     "name": "Finance capacity",
-    "text": "The job description is due Dec 18 so interviews start in January. Thursday's session with Noemi and Nirmala feeds your overdue streamlining plan; Nirmala's gaps list was due today."
+    "text": "The job description is due at Friday's 10:00 call so interviews start in January. Today's session with Noemi and Nirmala feeds your overdue streamlining plan; Nirmala's gaps list was due Dec 16."
    },
    {
     "name": "Community programs",
