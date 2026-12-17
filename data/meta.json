@@ -60,32 +60,32 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-17T10:58:00Z",
+  "at": "2026-12-17T16:50:00Z",
   "date": "2026-12-17",
   "items": [
    {
     "cardId": "schneps-eblast-content",
-    "mins": 45,
-    "start": "09:00",
-    "why": "Urgent; was due Wednesday"
+    "mins": 30,
+    "start": "12:00",
+    "why": "Urgent; was due yesterday"
    },
    {
     "cardId": "finance-streamlining-plan",
-    "mins": 90,
-    "start": "10:00",
+    "mins": 45,
+    "start": "12:30",
     "why": "Feeds the 1:30 finance workflow session"
+   },
+   {
+    "cardId": "cole-website-tryout-updates",
+    "mins": 15,
+    "start": "13:15",
+    "why": "Brief ready for Cole's 2:15 call"
    },
    {
     "cardId": "reimbursement-policies-system",
     "mins": 45,
-    "start": "11:45",
-    "why": "Receipt reimbursements are on the 1:30 agenda"
-   },
-   {
-    "cardId": "cole-website-tryout-updates",
-    "mins": 30,
-    "start": "12:45",
-    "why": "Brief ready for Cole's 2:15 call"
+    "start": "15:00",
+    "why": "Fold in what the 1:30 session agreed"
    }
   ],
   "later": [
@@ -95,7 +95,7 @@
     "why": "Ready before the Dec 23 Ops call; window opens Dec 30"
    }
   ],
-  "summary": "Thursday turns on the 1:30 finance workflow session and the 2:15 website call with Cole. Send Schneps Media its content first, then finish the streamlining plan and reimbursement fixes before 1:30, and the Cole brief before 2:15."
+  "summary": "Thursday afternoon turns on the 1:30 finance workflow session and the 2:15 website call with Cole. Send Schneps Media its content first, then finish the streamlining plan before 1:30 and the Cole brief before 2:15."
  },
  "inbox": {
   "added": 0,
@@ -214,7 +214,7 @@
    },
    {
     "label": "Fri 12/18",
-    "text": "Bring the final finance job description to the 10:00 call with Andy and Paul; the agenda is in their notes doc and the email is drafted."
+    "text": "Send the drafted agenda email for Friday's 10:00 call with Andy and Paul, and bring the final finance job description."
    },
    {
     "label": "Moving",
@@ -421,8 +421,8 @@
    }
   ],
   "headline": "Today turns on the 1:30 finance workflow session, which your overdue streamlining plan feeds; Friday's 10:00 call with Andy and Paul expects the final finance job description.",
-  "lastRun": "2026-12-17T10:58:00Z",
-  "lastRunStatus": "ok — no Drive notes changed since the last run and the calendar sheet is unchanged, so no new to-dos. Friday's Andy+Paul agenda went into their notes doc and the email is drafted, not sent. No recap due: no Gemini notes yet from the Kyle/Kushal calls.",
+  "lastRun": "2026-12-17T16:50:00Z",
+  "lastRunStatus": "ok — no new notes since the morning run: the only Drive change was the Dec 18 agenda this task put in the Andy+Paul notes doc, so no new to-dos. Calendar sheet unchanged. No agenda due today (Monday's are made Friday) and no recap due: no Gemini notes yet for the linked meetings.",
   "meetingsRefreshed": 16,
   "notesScanned": 64,
   "themes": [
