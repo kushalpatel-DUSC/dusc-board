@@ -4551,32 +4551,32 @@
    },
    {
     "addedAt": "2026-12-17T10:58:00Z",
-    "done": false,
+    "done": true,
     "text": "Tax returns and audit closeout call: dates"
    },
    {
     "addedAt": "2026-12-17T10:58:00Z",
-    "done": false,
+    "done": true,
     "text": "Bank of America: the medium-term access plan"
    },
    {
     "addedAt": "2026-12-17T10:58:00Z",
-    "done": false,
+    "done": true,
     "text": "Cash projection for the coming months: first look"
    },
    {
     "addedAt": "2026-12-17T10:58:00Z",
-    "done": false,
+    "done": true,
     "text": "Finance workflows: the plan to streamline manual work"
    },
    {
     "addedAt": "2026-12-17T10:58:00Z",
-    "done": false,
+    "done": true,
     "text": "1099 filing: the plan, since Paychex can't file them"
    },
    {
     "addedAt": "2026-12-17T10:58:00Z",
-    "done": false,
+    "done": true,
     "text": "Finance workflow session Dec 17: what was agreed"
    }
   ],
@@ -4648,9 +4648,9 @@
   "recurringEventId": "70lljkejnn3us5i0v89naed5q0",
   "seriesKey": "board-checkins",
   "start": "2026-12-18T10:00:00-05:00",
-  "status": "upcoming",
+  "status": "past",
   "title": "Weekly Finance Call Andy+Paul",
-  "updatedAt": "2026-12-18T10:53:13Z",
+  "updatedAt": "2026-12-18T16:32:46Z",
   "userEdited": false
  },
  "70lljkejnn3us5i0v89naed5q0_20261225T190000Z": {

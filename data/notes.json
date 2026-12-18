@@ -4348,6 +4348,132 @@
   "title": "Weekly Finance Call Andy+Paul — Dec 11 (Gemini notes)",
   "url": "https://docs.google.com/document/d/1vKEJfcIs1JFmBARw0z64fl8pvA14NHt3WduqNhtCXfo/edit?usp=drivesdk&ouid=114282482648379906347"
  },
+ "weekly-finance-call-2026-12-18": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "andy-send-noemi-contract-paul",
+    "note": null,
+    "owner": "Andy",
+    "raised": "2026-12-18",
+    "text": "Andy to send Paul Noemi's current contract so Paul can amend it for the change from January 1"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "paul-amend-noemi-contract",
+    "note": null,
+    "owner": "Paul",
+    "raised": "2026-12-18",
+    "text": "Paul to amend Noemi's contract for the change from January 1 once Andy sends it"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "andy-new-year-timetable",
+    "note": null,
+    "owner": "Andy",
+    "raised": "2026-12-18",
+    "text": "Andy to agree the new-year timetable with Kyle and KP before the holiday break, so the team knows what happens when"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "file-fs-990-then-restate",
+    "note": "Current filings and the April annual report come first.",
+    "owner": "TBD",
+    "raised": "2026-12-18",
+    "text": "Complete and file the 2025/26 financial statements and Form 990, then restate the prior two or three years of tax disclosures"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "finance-staffing-role-split",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-12-18",
+    "text": "Work out the finance staffing needs and how the work divides between the general manager and the incoming bookkeeper"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "notify-staff-premium-deductions",
+    "note": "Paul is waiting on Paychex.",
+    "owner": "TBD",
+    "raised": "2026-12-18",
+    "text": "Tell staff when health premiums start coming out of their pay, once Paychex and Jennifer confirm the date"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "kristen-debit-card-bofa-access",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-12-18",
+    "text": "Get Kristen a debit card and her own Bank of America access so Paul can come off the login"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "find-alternative-bank",
+    "note": "Medium- to long-term plan.",
+    "owner": "TBD",
+    "raised": "2026-12-18",
+    "text": "Find an alternative bank so the club can move off Bank of America"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "board-staff-contact-ground-rules",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-12-18",
+    "text": "Sit down after the holidays to set ground rules: board members clear initiatives with Andy and Paul before contacting staff"
+   }
+  ],
+  "cats": [
+   "finance"
+  ],
+  "date": "2026-12-18",
+  "decisions": [
+   "Hold the audit closeout call in early January, from Jan 4, when Nirmala is available.",
+   "Nirmala is paid her full hours including the Christmas holiday; her extra-hours request for the 1099 work waits for the January workload review.",
+   "Build a high-level FP&A scenario tool, designed by Andy, Paul and KP before KP builds it out.",
+   "Amend Noemi's contract for the change from January 1.",
+   "Look for an alternative to Bank of America in the medium to long term.",
+   "Set ground rules after the holidays for board members contacting staff."
+  ],
+  "fileId": "1bD24CdrZSas-Zq5Ff4Hz1k1kx9p4yiSs7Akpzk3tovo",
+  "keyPoints": [
+   "W2s and 1099s are due Feb 1; W9s are collected when vendors are onboarded and 1099s go to contractors such as coaches.",
+   "Current 2025/26 filings and the April annual report come first; the prior two or three years of tax disclosures are restated after.",
+   "Andy wants an FP&A decision tool to test program-by-program profitability (Academy, rec, classes, camps) against a projected deficit of about $600,000; KP offered to draft the framework.",
+   "Nirmala's cash projection slipped behind the audit and health-plan work; KP builds it against bank balances if it is not ready in January.",
+   "Health premium deductions wait on Paychex confirming the start date; staff are told once it is set.",
+   "Kristen gets a debit card and her own Bank of America access so Paul can come off the login; longer term the club leaves Bank of America."
+  ],
+  "kind": "Gemini meeting notes",
+  "modified": "2026-12-18T16:08:20.397Z",
+  "openQuestions": [
+   "Which year-end W2 and 1099 filings will Paychex handle?",
+   "When do health premium deductions start?",
+   "How should finance work divide between the general manager and the incoming bookkeeper, and does the hire need FP&A skills?",
+   "Which bank should the club move to?"
+  ],
+  "summary": "Andy, Paul and KP set the audit closeout call for early January (from Jan 4) and worked through the year-end W2 and 1099 filings, both due Feb 1. They agreed to build a high-level FP&A tool to judge program profitability against the projected deficit, with KP drafting the framework, and to plan a move away from Bank of America. Nirmala is paid for the Christmas holiday and her workload gets a full review in January.",
+  "title": "Weekly Finance Call Andy+Paul — Dec 18 (Gemini notes)",
+  "url": "https://docs.google.com/document/d/1bD24CdrZSas-Zq5Ff4Hz1k1kx9p4yiSs7Akpzk3tovo/edit?usp=drivesdk&ouid=114282482648379906347"
+ },
  "winter-futsal": {
   "actions": [
    {

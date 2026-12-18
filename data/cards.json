@@ -1389,6 +1389,30 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "cash-flow-projection-fallback": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-12-18T16:32:46Z",
+  "doneAt": null,
+  "due": null,
+  "id": "cash-flow-projection-fallback",
+  "note": "Her projection slipped behind the audit and health-plan work.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Budget gap and costs",
+  "raised": "2026-12-18",
+  "source": "Weekly Finance Call Andy+Paul — Dec 18 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1bD24CdrZSas-Zq5Ff4Hz1k1kx9p4yiSs7Akpzk3tovo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Build the cash flow projection against the current bank balances yourself if Nirmala has not finished it before January",
+  "updatedAt": "2026-12-18T16:32:46Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "cash-projection-nirmala": {
   "cats": [
    "finance"
@@ -2308,6 +2332,30 @@
   "status": "todo",
   "title": "Review Format's agreement for the coach brochure system and tell Sydney whether she can sign it",
   "updatedAt": "2026-12-11T20:33:06Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "fpa-decision-tool-framework": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-12-18T16:32:46Z",
+  "doneAt": null,
+  "due": null,
+  "id": "fpa-decision-tool-framework",
+  "note": "Andy wants it to judge program profitability (Academy, rec, classes, camps) against the projected deficit.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Budget gap and costs",
+  "raised": "2026-12-18",
+  "source": "Weekly Finance Call Andy+Paul — Dec 18 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1bD24CdrZSas-Zq5Ff4Hz1k1kx9p4yiSs7Akpzk3tovo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Draft the framework for the FP&A decision-making tool (program-by-program revenue, costs and the drivers to model scenarios), shape it with Andy and Paul, then build it out with outside help",
+  "updatedAt": "2026-12-18T16:32:46Z",
   "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
@@ -3408,6 +3456,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "nirmala-christmas-holiday-pay": {
+  "cats": [
+   "staff",
+   "finance"
+  ],
+  "createdAt": "2026-12-18T16:32:46Z",
+  "doneAt": null,
+  "due": null,
+  "id": "nirmala-christmas-holiday-pay",
+  "note": "Agreed with Andy and Paul on the Dec 18 call.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Staff and HR",
+  "raised": "2026-12-18",
+  "source": "Weekly Finance Call Andy+Paul — Dec 18 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1bD24CdrZSas-Zq5Ff4Hz1k1kx9p4yiSs7Akpzk3tovo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Let Nirmala know she will be paid for the Christmas holiday and that her work is appreciated",
+  "updatedAt": "2026-12-18T16:32:46Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "nirmala-weekly-task-list": {
   "area": "Finance",
   "cats": [
@@ -3431,6 +3504,31 @@
   "triage": null,
   "updatedAt": "2026-11-25T04:06:25.989Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "nirmala-workload-review-january": {
+  "cats": [
+   "finance",
+   "staff"
+  ],
+  "createdAt": "2026-12-18T16:32:46Z",
+  "doneAt": null,
+  "due": "2027-01-08",
+  "id": "nirmala-workload-review-january",
+  "note": "Agreed with Andy and Paul on Dec 18 to get a fuller picture of the finance workflows.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Finance hire and coverage",
+  "raised": "2026-12-18",
+  "source": "Weekly Finance Call Andy+Paul — Dec 18 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1bD24CdrZSas-Zq5Ff4Hz1k1kx9p4yiSs7Akpzk3tovo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Review Nirmala's workload and tasks in the first week of January: separate critical from non-critical work and build a contingency plan for the critical weekly approvals",
+  "updatedAt": "2026-12-18T16:32:46Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
@@ -4824,6 +4922,30 @@
   "title": "Tell Mal whether to hold the winter schedule release and how to communicate that it covers January and February only",
   "updatedAt": "2026-12-10T03:25:54.973Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "year-end-w2-1099-paychex-check": {
+  "cats": [
+   "finance"
+  ],
+  "createdAt": "2026-12-18T16:32:46Z",
+  "doneAt": null,
+  "due": null,
+  "id": "year-end-w2-1099-paychex-check",
+  "note": "Andy and Paul: W9s are collected when vendors are onboarded; 1099s go to contractors such as coaches by Feb 1.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Audit and year-end",
+  "raised": "2026-12-18",
+  "source": "Weekly Finance Call Andy+Paul — Dec 18 (Gemini notes)",
+  "sourceUrl": "https://docs.google.com/document/d/1bD24CdrZSas-Zq5Ff4Hz1k1kx9p4yiSs7Akpzk3tovo/edit?usp=drivesdk&ouid=114282482648379906347",
+  "status": "todo",
+  "title": "Pin down the year-end W2 and 1099 filings (due Feb 1): ask Kristen and Paychex what Paychex will file, look up last year's 1099s, and go through the 1099 and W9 process in QuickBooks with Nirmala",
+  "updatedAt": "2026-12-18T16:32:46Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  }
