@@ -60,7 +60,7 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-17T20:51:57Z",
+  "at": "2026-12-18T10:53:13Z",
   "date": "2026-12-18",
   "items": [
    {
@@ -72,26 +72,26 @@
    {
     "cardId": "schneps-eblast-content",
     "mins": 30,
-    "start": "10:45",
+    "start": "11:00",
     "why": "Urgent and overdue since Wednesday"
    },
    {
     "cardId": "call-nirmala-after-workflow-session",
     "mins": 15,
-    "start": "11:15",
+    "start": "11:30",
     "why": "Promised to Nirmala by Friday"
    },
    {
     "cardId": "c-mxpc2ws2-35piz",
     "mins": 30,
     "start": "13:15",
-    "why": "Due Friday"
+    "why": "Due today"
    },
    {
     "cardId": "cal-camps-summer-summer-camp-registration-opens",
     "mins": 60,
     "start": "14:00",
-    "why": "Registration opens Jan 4; prep due Friday"
+    "why": "Registration opens Jan 4; prep due today"
    },
    {
     "cardId": "indeed-teamwork-camp-coach-posting",
@@ -103,19 +103,19 @@
     "cardId": "nyu-coaches-summer-camp-assistants",
     "mins": 15,
     "start": "15:45",
-    "why": "Due Friday; one short email to two coaches"
+    "why": "Due today; one short email to two coaches"
    }
   ],
   "later": [
    {
     "cardId": "finance-streamlining-plan",
     "date": "2026-12-21",
-    "why": "Write up after Friday's call with Andy and Paul"
+    "why": "Write up after today's call with Andy and Paul"
    },
    {
     "cardId": "cole-website-tryout-updates",
     "date": "2026-12-21",
-    "why": "Follow up with Cole after Thursday's website call"
+    "why": "Follow up with Cole on the new request list"
    },
    {
     "cardId": "reimbursement-policies-system",
@@ -128,7 +128,7 @@
     "why": "Ready before Dec 23 Ops call; window opens Dec 30"
    }
   ],
-  "summary": "Friday turns on the 10:00 call with Andy and Paul and the noon Fundraising Committee. Finish the finance job description before 10:00; the afternoon clears summer camp registration, the coach posting and the offer letter, all due Friday."
+  "summary": "Friday turns on the 10:00 call with Andy and Paul and the noon Fundraising Committee. Finish the finance job description before 10:00; the afternoon clears the offer letter, summer camp registration and the coach posting, all due today."
  },
  "inbox": {
   "added": 0,
@@ -231,27 +231,27 @@
   "updatedAt": "2026-11-25T02:00:00Z"
  },
  "sync": {
-  "actionsAdded": 2,
+  "actionsAdded": 5,
   "brief": [
    {
-    "label": "Fri 12/18",
-    "text": "Finalize the finance job description before Friday's 10:00 call with Andy and Paul, where it is due."
+    "label": "Today",
+    "text": "Finish the finance job description before the 10:00 call with Andy and Paul, where it is due."
    },
    {
-    "label": "Fri 12/18",
-    "text": "Ask Andy and Paul on Friday to approve moving card expenses and reimbursements to Bill.com from January, as agreed Thursday."
+    "label": "Today",
+    "text": "Ask Andy and Paul at 10:00 to approve moving card expenses and reimbursements to Bill.com from January."
    },
    {
     "label": "Stuck",
     "text": "Send Schneps Media the billing details and eblast content; the urgent card has been overdue since Wednesday."
    },
    {
-    "label": "Fri 12/18",
-    "text": "Call or text Nirmala by Friday so she can run Thursday's leftover finance items by you."
+    "label": "Today",
+    "text": "Get summer camp registration ready to open Jan 4: prices, discounts and the registration page are due today."
    },
    {
-    "label": "Fri 12/18",
-    "text": "Get summer camp registration ready to open Jan 4: prices, discounts and the registration page are due Friday."
+    "label": "Mon 12/21",
+    "text": "Check and send the agenda drafts for Monday's Finance Weekly with Nirmala and your 1:1 with Kyle."
    }
   ],
   "cardsAdded": 0,
@@ -398,9 +398,19 @@
     "who": "Academy, KP (budget review)"
    },
    {
+    "date": "2027-01-17",
+    "label": "MLS NEXT Talent ID events at Pier 40, Jan 17 and 24 (on the website request list)",
+    "who": "Academy"
+   },
+   {
     "date": "2027-01-30",
     "label": "NYC Parks new permit application window closes",
     "who": "KP, Ops"
+   },
+   {
+    "date": "2027-02-06",
+    "label": "Winter College ID Camp at Pier 40: boys Feb 6, girls Feb 7; registration links still needed for the website",
+    "who": "Max Watson, TBD"
    },
    {
     "date": "2027-02-08",
@@ -448,11 +458,11 @@
     "who": "Oumou, Cristian"
    }
   ],
-  "headline": "Friday's 10:00 call with Andy and Paul expects the final finance job description and now their go-ahead on Bill.com for card expenses and reimbursements from January.",
-  "lastRun": "2026-12-17T20:51:57Z",
-  "lastRunStatus": "ok — one new Drive doc: your typed notes from Thursday's finance workflow session. Its one to-do for you (a new travel and per diem policy) is already on your board as the per diem card due Jan 5, so no new card; 2 unowned backlog items added to the note. Calendar sheet unchanged. No agenda due (Monday's are made Friday) and no recap due: no Gemini notes yet for the linked meetings.",
+  "headline": "Today's 10:00 call with Andy and Paul expects the final finance job description and their go-ahead on Bill.com; your doc agenda adds audit closeout dates and the 1099 plan.",
+  "lastRun": "2026-12-18T10:53:13Z",
+  "lastRunStatus": "ok — 2 Drive docs changed: you rewrote today's agenda in the Andy+Paul notes doc (no new to-dos), and the new website request list for Cole got a digest with 5 unowned to-dos. Monday's Finance Weekly and Kyle 1:1 agendas are in their notes docs; both email drafts wait for you, unsent. Calendar sheet unchanged; no recap due.",
   "meetingsRefreshed": 14,
-  "notesScanned": 66,
+  "notesScanned": 71,
   "themes": [
    {
     "name": "Deficit and cash",
@@ -460,23 +470,23 @@
    },
    {
     "name": "Audit and bank",
-    "text": "Audit closeout targets early January; the Adidas non-cash contributions must be adjusted to actual spend, about $182,000. Bank of America goes in three steps; you and Paul own the medium-term plan."
+    "text": "Audit closeout targets early January; today's agenda asks for dates for the tax returns and closeout call. Bank of America goes in three steps; you and Paul own the medium-term plan."
    },
    {
-    "name": "Finance systems",
-    "text": "Thursday agreed to move card expenses and reimbursements to Bill.com from January, pending Andy and Paul; the demo is Dec 23. Byga demos are Jan 5 and 6; you gather the topics."
-   },
-   {
-    "name": "Finance capacity",
-    "text": "The job description is due at Friday's 10:00 call so interviews start in January. Thursday mapped Noemi's weekly finance cycle and backlogs; you owe the streamlining plan, the coach expense review and the per diem policy."
+    "name": "Finance systems and staffing",
+    "text": "Bill.com for cards and reimbursements from January needs Andy and Paul's go-ahead; demo Dec 23. The job description is due today; you owe the streamlining plan, coach expense review and per diem policy."
    },
    {
     "name": "Community programs",
-    "text": "Dec 15 held prices and set summer registration for Jan 4 with 10% sibling and early-bird discounts. You moved summer registration prep, the Indeed setup and the NYU coach outreach to Friday."
+    "text": "Dec 15 held prices and set summer registration for Jan 4 with 10% sibling and early-bird discounts. Summer registration prep, the Indeed setup and the NYU coach outreach are all due today."
    },
    {
     "name": "Fields and permits",
     "text": "The Parks new-permit window opens Dec 30 and your application card is overdue. The St. Luke's roof rental draft still needs your review with Mal; HRPK's winter permit runs to Mar 31."
+   },
+   {
+    "name": "Website requests",
+    "text": "One running list for Cole now holds every website change, from the Talent ID events to 28 broken links. Many rows wait on DUSC for dates, links or prices."
    }
   ],
   "waitingLong": []

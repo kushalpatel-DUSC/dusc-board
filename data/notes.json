@@ -1064,6 +1064,85 @@
   "title": "DUSC Rec Meeting — Nov 5 (Gemini notes)",
   "url": "https://docs.google.com/document/d/1pQJGL-JgWqbqMwHWwqfKcv_vV3l4ShQ491-o_kCRbK0/edit?usp=drivesdk&ouid=114282482648379906347"
  },
+ "dusc-website-requests": {
+  "actions": [
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "web-tryout-details",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-12-17",
+    "text": "Someone to send Cole the 2027 tryout details for the website: the boys U7 open tryout, the girls tryouts, and the homepage Tryouts button link"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "web-academy-fees-forms",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-12-17",
+    "text": "Someone to send Cole the current Academy dues range, a working scholarship form link and the BU10 DEV Zeffy link"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "web-rec-classes-info",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-12-17",
+    "text": "Someone to send Cole the winter Rec and classes season name, dates and prices, the spring Rec schedule, one rule for class group names and each class's coach"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "web-college-id-camp-links",
+    "note": "Max Watson holds the college list; camp is Feb 6–7 at Pier 40.",
+    "owner": "TBD",
+    "raised": "2026-12-17",
+    "text": "Someone to send Cole the Boys Day and Girls Day registration links and the confirmed college list with logos for the College ID Camp page"
+   },
+   {
+    "done": false,
+    "doneAt": null,
+    "due": null,
+    "id": "web-general-links-content",
+    "note": null,
+    "owner": "TBD",
+    "raised": "2026-12-17",
+    "text": "Someone to send Cole DUSC's social media links, where the Alumni, Men's and Women's buttons should go, the Google Ads addresses to redirect, and current futsal and summer 2027 camp details"
+   }
+  ],
+  "cats": [
+   "ops"
+  ],
+  "date": "2026-12-17",
+  "decisions": [
+   "Website requests go to Cole in one running list, replacing the two Dec 17 drafts."
+  ],
+  "fileId": "1G83e7fsVMtq6YHaDDz9a8y7YB_fudTYX1liHrXWSQAw",
+  "keyPoints": [
+   "Ready to post: MLS NEXT Talent ID events on Jan 17 and 24, with the PlayMetrics register link.",
+   "College ID Camp copy is ready: Feb 6 boys, Feb 7 girls at Pier 40; links and colleges missing.",
+   "Classes: winter dates and two group-name fixes are ready; a naming rule and coaches are still needed.",
+   "Site fixes ready: login link, program tiles, typos, page addresses; 28 resource links are broken.",
+   "Rec pages need the winter season name, dates and price, and the spring schedule."
+  ],
+  "kind": "Working list",
+  "modified": "2026-12-18T03:14:42.540Z",
+  "openQuestions": [
+   "Do the Spanish pages update when an English page changes?",
+   "Can Cole restore the 28 broken resource files from the old site?",
+   "Should class groups show ages or birth years?"
+  ],
+  "summary": "One running list of website changes for Cole, replacing the two Dec 17 drafts. Many rows still wait on DUSC for dates, links or prices before Cole can make them.",
+  "title": "DUSC Website Requests — running list for Cole",
+  "url": "https://docs.google.com/document/d/1G83e7fsVMtq6YHaDDz9a8y7YB_fudTYX1liHrXWSQAw/edit?usp=drivesdk&ouid=114282482648379906347"
+ },
  "dusc-x-soccerpost-2026-11-05": {
   "actions": [
    {
@@ -1733,18 +1812,20 @@
   ],
   "fileId": "14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc",
   "keyPoints": [
+   "Today's agenda: dates for the tax returns and audit closeout call, then the 1099 and W9 filing plan.",
+   "Also on today's agenda: healthcare next steps, Bank of America, and Nirmala's cash projection timeline.",
    "Bank of America: Kristen uses Paul's login for now, Noemi gets signer access; you and Paul sort medium term.",
-   "Audit: you take the Northwell trainer and $182,000 of non-cash contributions to Nirmala on Monday.",
-   "Andy reviews the 990; you schedule the January closeout with the auditors and the audit committee.",
-   "Near-term cash: SFA players not paying, hotel refunds from MLS Next Fest and GA, a cash projection.",
-   "Expense commitments: invoices should be checked against contract terms before they are paid."
+   "Audit: Andy reviews the 990; you schedule the January closeout with the auditors and the audit committee.",
+   "Near-term cash: SFA players not paying, hotel refunds from MLS Next Fest and GA, a cash projection."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-17T10:48:57.659Z",
+  "modified": "2026-12-18T01:11:34.451Z",
   "openQuestions": [
-   "How will invoices be checked against contract terms in future?"
+   "How will invoices be checked against contract terms in future?",
+   "What are the best dates for the tax returns and audit closeout call?",
+   "What is the plan for the 1099 and W9 filings?"
   ],
-  "summary": "The shared notes doc for the Andy and Paul calls. The Dec 18 agenda is in, led by the final finance job description; the Dec 11 section holds the last recap and action items.",
+  "summary": "The shared notes doc for the Andy and Paul calls. You rewrote today's agenda: tax return and audit closeout dates, the 1099 and W9 plan, healthcare next steps, Bank of America and the cash projection.",
   "title": "Finance Catch Up - Andy + Paul Weekly (running notes)",
   "url": "https://docs.google.com/document/d/14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc/edit"
  },
