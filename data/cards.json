@@ -436,7 +436,7 @@
    "academy"
   ],
   "createdAt": "2026-12-15T04:31:41Z",
-  "doneAt": null,
+  "doneAt": "2026-12-18T19:23:53.996Z",
   "due": null,
   "id": "best-of-cup-budget-review",
   "note": "Leanne needs to send registration to the U17/U19 HG teams this week; she is working from the MLS Next Fest rosters, while only 17 are confirmed for U17.",
@@ -449,10 +449,10 @@
   "source": "Email: Best of Cup (Jan 2027) - Operations",
   "sourceKind": "email",
   "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1884573137103976002",
-  "status": "todo",
+  "status": "done",
   "title": "Review Leanne's Best of Cup (Jan 2027) budget sheet for the U17/U19 Homegrown teams: settle the confirmed headcount and check that coaches and SFA players are budgeted",
-  "updatedAt": "2026-12-15T04:31:41Z",
-  "userEdited": false,
+  "updatedAt": "2026-12-18T19:23:53.996Z",
+  "userEdited": true,
   "waitingOn": null,
   "waitingSince": null
  },
