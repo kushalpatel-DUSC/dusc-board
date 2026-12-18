@@ -588,9 +588,9 @@
   "recurringEventId": null,
   "seriesKey": null,
   "start": "2026-12-17T14:15:00-05:00",
-  "status": "upcoming",
+  "status": "past",
   "title": "DUSC Website",
-  "updatedAt": "2026-12-17T16:50:00Z",
+  "updatedAt": "2026-12-18T20:55:00Z",
   "userEdited": false
  },
  "2t97cp99fcjmoimt1qscon68qm": {
@@ -1505,14 +1505,14 @@
     "W9s and the 1099 spreadsheet (due Jan 15)"
    ],
    "summary": "Nirmala's Tuesday hour, the last before the holiday break. Dec 14 agreed to fold the two weekly finance meetings into one Monday hour, so confirm whether this slot still runs.",
-   "updatedAt": "2026-12-18T16:53:31Z"
+   "updatedAt": "2026-12-18T20:55:00Z"
   },
   "recurringEventId": "3lmv8ac6ne8fg7slprqv293vkr",
   "seriesKey": "finance-weekly",
   "start": "2026-12-22T13:30:00-05:00",
   "status": "upcoming",
   "title": "Recurring Finance meeting",
-  "updatedAt": "2026-12-18T16:53:31Z",
+  "updatedAt": "2026-12-18T20:55:00Z",
   "userEdited": false
  },
  "3lmv8ac6ne8fg7slprqv293vkr_20261229T183000Z": {
@@ -1566,14 +1566,14 @@
     "Year-end close: 1099s, W-9s and the audit closeout"
    ],
    "summary": "Nirmala's Tuesday hour between Christmas and New Year, the day after the Monday finance hour. With the finance meetings folding into Monday, confirm whether this slot still runs.",
-   "updatedAt": "2026-12-18T16:53:31Z"
+   "updatedAt": "2026-12-18T20:55:00Z"
   },
   "recurringEventId": "3lmv8ac6ne8fg7slprqv293vkr",
   "seriesKey": "finance-weekly",
   "start": "2026-12-29T13:30:00-05:00",
   "status": "upcoming",
   "title": "Recurring Finance meeting",
-  "updatedAt": "2026-12-18T16:53:31Z",
+  "updatedAt": "2026-12-18T20:55:00Z",
   "userEdited": false
  },
  "3ph8llmeuj20rsb66unmvemppj": {
@@ -2536,14 +2536,14 @@
     "New Parks permit applications: window opens Dec 30"
    ],
    "summary": "Last Ops call before the winter recess starts Dec 24; Leanne has declined, so it is you and Mal. Check what the indoor season starting Jan 11 still needs.",
-   "updatedAt": "2026-12-18T16:53:31Z"
+   "updatedAt": "2026-12-18T20:55:00Z"
   },
   "recurringEventId": "606at15gvqj7ouob03ih8mg854_R20261111T183000",
   "seriesKey": "ops-weekly",
   "start": "2026-12-23T13:30:00-05:00",
   "status": "upcoming",
   "title": "Ops Weekly Call",
-  "updatedAt": "2026-12-18T16:53:31Z",
+  "updatedAt": "2026-12-18T20:55:00Z",
   "userEdited": false
  },
  "606at15gvqj7ouob03ih8mg854_20261230T183000Z": {
@@ -2611,14 +2611,14 @@
     "Byga ops demo Jan 6: what Mal and Leanne want to see"
    ],
    "summary": "Holiday-week Ops call on the day the NYC Parks new-permit window opens, twelve days before the indoor season starts Jan 11. Leanne has declined; get the permit applications moving.",
-   "updatedAt": "2026-12-18T16:53:31Z"
+   "updatedAt": "2026-12-18T20:55:00Z"
   },
   "recurringEventId": "606at15gvqj7ouob03ih8mg854_R20261111T183000",
   "seriesKey": "ops-weekly",
   "start": "2026-12-30T13:30:00-05:00",
   "status": "upcoming",
   "title": "Ops Weekly Call",
-  "updatedAt": "2026-12-18T16:53:31Z",
+  "updatedAt": "2026-12-18T20:55:00Z",
   "userEdited": false
  },
  "68tduhijb4iokfbtn99ujkhvku_20261117T150000Z": {
@@ -3279,14 +3279,14 @@
     "Player pathways meeting with Paul Fox: set a date"
    ],
    "summary": "Last Rec/Class/Camp call before the holidays, a week after the Dec 15 planning meeting. Give its many unowned next steps an owner and a date, starting with Academy players in winter Rec.",
-   "updatedAt": "2026-12-18T16:53:31Z"
+   "updatedAt": "2026-12-18T20:55:00Z"
   },
   "recurringEventId": "68tduhijb4iokfbtn99ujkhvku_R20261208T150000",
   "seriesKey": "community-rec",
   "start": "2026-12-22T10:00:00-05:00",
   "status": "upcoming",
   "title": "Rec/Class/Camp Weekly Call",
-  "updatedAt": "2026-12-18T16:53:31Z",
+  "updatedAt": "2026-12-18T20:55:00Z",
   "userEdited": false
  },
  "68tduhijb4iokfbtn99ujkhvku_20261229T150000Z": {
@@ -3387,14 +3387,14 @@
     "Winter Rec at Pier 40 Indoor from Jan 9/10: coaches and rosters"
    ],
    "summary": "The call between the holidays, in the week of the winter break camp and days before summer registration opens Jan 3–4. Confirm registration, discounts and the winter Rec start are in place.",
-   "updatedAt": "2026-12-18T16:53:31Z"
+   "updatedAt": "2026-12-18T20:55:00Z"
   },
   "recurringEventId": "68tduhijb4iokfbtn99ujkhvku_R20261208T150000",
   "seriesKey": "community-rec",
   "start": "2026-12-29T10:00:00-05:00",
   "status": "upcoming",
   "title": "Rec/Class/Camp Weekly Call",
-  "updatedAt": "2026-12-18T16:53:31Z",
+  "updatedAt": "2026-12-18T20:55:00Z",
   "userEdited": false
  },
  "6bilrcbmht23o43aqm033ongef": {
@@ -3968,7 +3968,7 @@
     "Bill.com demo Wed Dec 23: what to test"
    ],
    "summary": "The new Monday finance hour with Nirmala. Bring Friday's outcomes: the audit closeout call from Jan 4, the 1099 and W9 process (due Feb 1) and the cash projection, before Wednesday's Bill.com demo.",
-   "updatedAt": "2026-12-18T16:53:31Z"
+   "updatedAt": "2026-12-18T20:55:00Z"
   },
   "prework": {
    "at": "2026-12-18T10:53:13Z",
@@ -3986,7 +3986,7 @@
   "start": "2026-12-21T13:30:00-05:00",
   "status": "upcoming",
   "title": "Finance Weekly",
-  "updatedAt": "2026-12-18T16:53:31Z",
+  "updatedAt": "2026-12-18T20:55:00Z",
   "userEdited": false
  },
  "6nc6i1n4kcjaak7pfr2nv8f5r5_20261228T183000Z": {
@@ -4051,14 +4051,14 @@
     "Audit closeout in early January"
    ],
    "summary": "The first finance hour after Christmas, a week before the Byga finance demo on Jan 5 and the cash estimate due in early January. Check the year-end items: 1099s, W-9s and the audit closeout.",
-   "updatedAt": "2026-12-18T16:53:31Z"
+   "updatedAt": "2026-12-18T20:55:00Z"
   },
   "recurringEventId": "6nc6i1n4kcjaak7pfr2nv8f5r5",
   "seriesKey": "finance-weekly",
   "start": "2026-12-28T13:30:00-05:00",
   "status": "upcoming",
   "title": "Finance Weekly",
-  "updatedAt": "2026-12-18T16:53:31Z",
+  "updatedAt": "2026-12-18T20:55:00Z",
   "userEdited": false
  },
  "6r62hg7622qnio2m620uci69or": {
@@ -4708,14 +4708,94 @@
     "Bill.com from January: the go-ahead"
    ],
    "summary": "Falls on Christmas Day at 2:00 and is still on the calendar; the Dec 18 notes don't say it was cancelled. If it runs: the FP&A framework, the W2 and 1099 filings, and the audit closeout date.",
-   "updatedAt": "2026-12-18T16:53:31Z"
+   "updatedAt": "2026-12-18T20:55:00Z"
   },
   "recurringEventId": "70lljkejnn3us5i0v89naed5q0",
   "seriesKey": "board-checkins",
   "start": "2026-12-25T14:00:00-05:00",
   "status": "upcoming",
   "title": "Weekly Finance Call Andy+Paul",
-  "updatedAt": "2026-12-18T16:53:31Z",
+  "updatedAt": "2026-12-18T20:55:00Z",
+  "userEdited": false
+ },
+ "70lljkejnn3us5i0v89naed5q0_20270101T190000Z": {
+  "agenda": [],
+  "agendaUpdatedAt": null,
+  "attendees": [
+   {
+    "email": "andrew.scruton@dusc.net",
+    "name": "Andrew Scruton"
+   },
+   {
+    "email": "paul.sowell@dusc.net",
+    "name": "Paul Sowell"
+   }
+  ],
+  "end": "2027-01-01T15:00:00-05:00",
+  "eventId": "70lljkejnn3us5i0v89naed5q0_20270101T190000Z",
+  "htmlLink": "https://www.google.com/calendar/event?eid=NzBsbGprZWpubjN1czVpMHY4OW5hZWQ1cTBfMjAyNzAxMDFUMTkwMDAwWiBrdXNoYWwucGF0ZWxAZHVzYy5uZXQ&ctz=America/New_York",
+  "meetUrl": "https://meet.google.com/fvb-sqeu-czd",
+  "prep": {
+   "basedOn": {
+    "date": "2026-12-18",
+    "title": "Weekly Finance Call Andy+Paul — Dec 18 (Gemini notes)",
+    "url": "https://docs.google.com/document/d/1bD24CdrZSas-Zq5Ff4Hz1k1kx9p4yiSs7Akpzk3tovo/edit?usp=drivesdk&ouid=114282482648379906347"
+   },
+   "draftAgenda": [
+    {
+     "text": "FP&A decision tool: review the first framework",
+     "why": "Carried from Dec 18"
+    },
+    {
+     "text": "W2 and 1099 filings: what Paychex will file",
+     "why": "Carried from Dec 18"
+    },
+    {
+     "text": "Audit closeout meeting: the early-January date",
+     "why": "Carried from Dec 18"
+    },
+    {
+     "text": "New-year timetable with Kyle: agreed before the break?",
+     "why": "Andy · from Dec 18"
+    },
+    {
+     "text": "Finance streamlining plan: their review",
+     "why": "Your card · due Dec 11"
+    },
+    {
+     "text": "January season review with Andy and Paul: the date",
+     "why": "Your card"
+    },
+    {
+     "text": "Bank of America: access now, and which bank next",
+     "why": "Open question"
+    }
+   ],
+   "highlights": [
+    "The Christmas Day call on 12/25 comes first; if it runs, its notes replace these from 12/18.",
+    "Decided 12/18: audit closeout call in early January, from Jan 4; W2s and 1099s are due Feb 1.",
+    "Decided 12/18: build a high-level FP&A scenario tool; Andy, Paul and KP design it before KP builds it.",
+    "KP: ask Kristen and Paychex what Paychex files, look up last year's 1099s, and draft the FP&A framework.",
+    "Unassigned: Kristen's debit card and own Bank of America access, then an alternative bank."
+   ],
+   "oneLine": "New Year's Day: if it runs, review the FP&A framework and confirm the audit closeout date.",
+   "suggested": [
+    "Whether this New Year's Day call goes ahead",
+    "FP&A decision tool: the first framework",
+    "W2 and 1099 filings: what Paychex covers (due Feb 1)",
+    "Audit closeout call: confirm the date from Jan 4",
+    "January season review with Andy and Paul: the date",
+    "Bank of America: access now, and which bank next"
+   ],
+   "summary": "Falls on New Year's Day at 2:00, a week after the Christmas Day call; both are still on the calendar. If it runs: the FP&A framework draft, the W2 and 1099 filings, and the audit closeout from Jan 4.",
+   "updatedAt": "2026-12-18T20:55:00Z"
+  },
+  "recurringEventId": "70lljkejnn3us5i0v89naed5q0",
+  "seriesKey": "board-checkins",
+  "start": "2027-01-01T14:00:00-05:00",
+  "status": "upcoming",
+  "title": "Weekly Finance Call Andy+Paul",
+  "updatedAt": "2026-12-18T20:55:00Z",
   "userEdited": false
  },
  "714f1ou8ft0mirjipdqn9ijlhg": {
@@ -6075,7 +6155,7 @@
     "Byga: will technical directors place players on teams themselves?"
    ],
    "summary": "Last 1:1 with Kyle before the holidays, three days after the Academy fall season ends. Close out the fall and line up the indoor season that starts Jan 11.",
-   "updatedAt": "2026-12-18T16:53:31Z"
+   "updatedAt": "2026-12-18T20:55:00Z"
   },
   "prework": {
    "at": "2026-12-18T10:53:13Z",
@@ -6093,7 +6173,7 @@
   "start": "2026-12-21T14:00:00-05:00",
   "status": "upcoming",
   "title": "Kyle/Kushal",
-  "updatedAt": "2026-12-18T16:53:31Z",
+  "updatedAt": "2026-12-18T20:55:00Z",
   "userEdited": false
  },
  "dl8u6u3aa631dog9ncdpbfkrbk_20261228T190000Z": {
@@ -6156,14 +6236,14 @@
     "27-28 season and 5-year vision planning with Andy"
    ],
    "summary": "Holiday-week 1:1 with Kyle, a week before the per diem procedures are due and two weeks before the indoor Academy season starts on Jan 11.",
-   "updatedAt": "2026-12-18T16:53:31Z"
+   "updatedAt": "2026-12-18T20:55:00Z"
   },
   "recurringEventId": "dl8u6u3aa631dog9ncdpbfkrbk_R20261026T180000",
   "seriesKey": "kyle-1on1",
   "start": "2026-12-28T14:00:00-05:00",
   "status": "upcoming",
   "title": "Kyle/Kushal",
-  "updatedAt": "2026-12-18T16:53:31Z",
+  "updatedAt": "2026-12-18T20:55:00Z",
   "userEdited": false
  },
  "epg84nj4u27l9tm0r7ttj945nn_20261208T180000Z": {
@@ -6298,14 +6378,14 @@
     "How it fits next to Byga and the planned ops app"
    ],
    "summary": "Bill.com's demo for DUSC with Nirmala. Thursday's session agreed to move card expenses and reimbursements to Bill.com from January if Andy and Paul agree, so test those flows and the coach expense file.",
-   "updatedAt": "2026-12-18T16:53:31Z"
+   "updatedAt": "2026-12-18T20:55:00Z"
   },
   "recurringEventId": null,
   "seriesKey": null,
   "start": "2026-12-23T14:00:00-05:00",
   "status": "upcoming",
   "title": "Downtown United Soccer Club + BILL Demo",
-  "updatedAt": "2026-12-18T16:53:31Z",
+  "updatedAt": "2026-12-18T20:55:00Z",
   "userEdited": false
  },
  "rpbhb8ms4t31m9grlqoiesqufk": {

@@ -60,70 +60,62 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-18T16:53:31Z",
-  "date": "2026-12-18",
+  "at": "2026-12-18T20:55:00Z",
+  "date": "2026-12-21",
   "items": [
    {
     "cardId": "schneps-eblast-content",
     "mins": 30,
-    "start": "13:00",
+    "start": "09:00",
     "why": "Urgent and overdue since Wednesday"
-   },
-   {
-    "cardId": "finance-jd-finalize-dec18",
-    "mins": 45,
-    "start": "13:45",
-    "why": "Due today; interviews start early January"
-   },
-   {
-    "cardId": "c-mxpc2ws2-35piz",
-    "mins": 30,
-    "start": "14:45",
-    "why": "Due today"
    },
    {
     "cardId": "call-nirmala-after-workflow-session",
     "mins": 15,
-    "start": "15:30",
-    "why": "Promised to Nirmala by Friday"
+    "start": "09:30",
+    "why": "Reach her before the 1:30 finance hour"
+   },
+   {
+    "cardId": "finance-jd-finalize-dec18",
+    "mins": 45,
+    "start": "10:00",
+    "why": "Finance role cover is on the 1:30 agenda"
+   },
+   {
+    "cardId": "c-mxpc2ws2-35piz",
+    "mins": 30,
+    "start": "11:00",
+    "why": "Overdue since Friday"
+   },
+   {
+    "cardId": "cal-camps-summer-summer-camp-registration-opens",
+    "mins": 60,
+    "start": "11:45",
+    "why": "Needed for Tuesday's 10:00 camp call"
+   },
+   {
+    "cardId": "indeed-teamwork-camp-coach-posting",
+    "mins": 30,
+    "start": "15:00",
+    "why": "Camp coach posting comes up Tuesday"
    },
    {
     "cardId": "nyu-coaches-summer-camp-assistants",
     "mins": 15,
-    "start": "16:00",
-    "why": "Due today; one short email to two coaches"
+    "start": "15:45",
+    "why": "One short email before Tuesday's camp call"
    }
   ],
   "later": [
    {
-    "cardId": "cal-camps-summer-summer-camp-registration-opens",
-    "date": "2026-12-21",
-    "why": "Before Tuesday's Rec/Class/Camp call; opens Jan 4"
-   },
-   {
-    "cardId": "indeed-teamwork-camp-coach-posting",
-    "date": "2026-12-21",
-    "why": "Camp coach posting comes up Tuesday"
-   },
-   {
-    "cardId": "staff-handbook-2027",
-    "date": "2026-12-21",
-    "why": "On Monday's agenda with Kyle"
-   },
-   {
-    "cardId": "cole-website-tryout-updates",
+    "cardId": "finance-streamlining-plan",
     "date": "2026-12-22",
-    "why": "Follow up with Cole on the request list"
+    "why": "Send to Andy and Paul before the Dec 25 call"
    },
    {
     "cardId": "reimbursement-policies-system",
     "date": "2026-12-22",
     "why": "Before the Bill.com demo on Wed Dec 23"
-   },
-   {
-    "cardId": "finance-streamlining-plan",
-    "date": "2026-12-22",
-    "why": "Send to Andy and Paul before the break"
    },
    {
     "cardId": "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window",
@@ -136,7 +128,7 @@
     "why": "The Bill.com demo is at 2:00"
    }
   ],
-  "summary": "The afternoon after the noon Fundraising Committee is for what was due today: the Schneps eblast, the finance job description and the offer letter. Summer registration prep and the Indeed setup move to Monday, before Tuesday's Rec/Class/Camp call."
+  "summary": "Monday turns on the 1:30 finance hour with Nirmala and the 2:00 Kyle 1:1. Clear the Schneps eblast, the finance job description and the offer letter by lunch, and summer registration prep before Tuesday's camp call."
  },
  "inbox": {
   "added": 0,
@@ -247,15 +239,15 @@
    },
    {
     "label": "Today",
-    "text": "Finish the finance job description today; it did not come up at the 10:00 call with Andy and Paul."
-   },
-   {
-    "label": "Mon 12/21",
-    "text": "Get summer camp registration ready before Tuesday's Rec/Class/Camp call: prices, discounts and the page must be live for Jan 4."
+    "text": "Finish the finance job description so interviews can start the first week of January."
    },
    {
     "label": "Mon 12/21",
     "text": "Check and send the agenda drafts for Monday's Finance Weekly with Nirmala and your 1:1 with Kyle."
+   },
+   {
+    "label": "Mon 12/21",
+    "text": "Get summer camp registration ready before Tuesday's Rec/Class/Camp call: prices, discounts and the page must be live for Jan 4."
    },
    {
     "label": "Wed 12/23",
@@ -294,11 +286,6 @@
     "date": "2026-12-18",
     "label": "Academy fall season ends; outdoor training under the HRPT permit stops",
     "who": "Leanne"
-   },
-   {
-    "date": "2026-12-18",
-    "label": "Fundraising Committee meeting (12:00)",
-    "who": "KP"
    },
    {
     "date": "2026-12-18",
@@ -344,6 +331,11 @@
     "date": "2027-01-01",
     "label": "Check winter Rec numbers; decide on a bigger Academy discount",
     "who": "TBD"
+   },
+   {
+    "date": "2027-01-01",
+    "label": "Weekly Finance Call with Andy and Paul still on the calendar for New Year's Day (2:00)",
+    "who": "KP, Andy, Paul"
    },
    {
     "date": "2027-01-04",
@@ -418,7 +410,7 @@
    {
     "date": "2027-01-16",
     "label": "Best of Cup: B2011 and B2012 HG Jan 16–17; B2009/08 and B2010 HG Jan 23–24",
-    "who": "Academy, KP (budget review)"
+    "who": "Academy"
    },
    {
     "date": "2027-01-17",
@@ -487,8 +479,8 @@
    }
   ],
   "headline": "Andy and Paul set the audit closeout call from Jan 4 and asked you to draft an FP&A decision tool; the job description and the Bill.com go-ahead still need closing before the holidays.",
-  "lastRun": "2026-12-18T16:53:31Z",
-  "lastRunStatus": "ok — 1 Drive doc changed: your typed notes from today's Andy+Paul call, all already covered by the inbox sweep's cards and to-dos. The recap, decisions and action items for that call are now in its notes doc. Calendar sheet unchanged; no day-before agenda due.",
+  "lastRun": "2026-12-18T20:55:00Z",
+  "lastRunStatus": "ok — no Drive doc changed since the midday run and the calendar sheet is unchanged; no day-before agenda or recap was due. Added the Jan 1 call with Andy and Paul; Monday's day plan is written.",
   "meetingsRefreshed": 13,
   "notesScanned": 72,
   "themes": [
@@ -514,7 +506,7 @@
    },
    {
     "name": "Website requests",
-    "text": "One running list for Cole now holds every website change, from the Talent ID events to 28 broken links. Many rows wait on DUSC for dates, links or prices."
+    "text": "You briefed Cole at Thursday's call; one running list now holds every website change, from the Talent ID events to 28 broken links. Many rows wait on DUSC for dates, links or prices."
    }
   ],
   "waitingLong": []
