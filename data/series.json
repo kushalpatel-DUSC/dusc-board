@@ -26,7 +26,7 @@
    "url": "https://docs.google.com/document/d/1bD24CdrZSas-Zq5Ff4Hz1k1kx9p4yiSs7Akpzk3tovo/edit?usp=drivesdk&ouid=114282482648379906347"
   },
   "name": "Andy & Paul check-ins",
-  "nextAt": "2026-12-18T10:00:00-05:00",
+  "nextAt": "2026-12-25T14:00:00-05:00",
   "notesDoc": {
    "docId": "14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc",
    "match": [
@@ -41,8 +41,8 @@
   "recurringEventId": null,
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "On Dec 18 Andy and Paul set the audit closeout call for early January (from Jan 4) and agreed KP pins down the W2 and 1099 filings due Feb 1. Next up: the FP&A decision tool to judge program profitability against the deficit, Kristen's own Bank of America access and a new bank, and Nirmala's January workload review. The finance job description was not covered.",
-  "updatedAt": "2026-12-18T16:32:46Z",
+  "summary": "On Dec 18 Andy and Paul set the audit closeout call for early January (from Jan 4); you pin down the W2 and 1099 filings due Feb 1 and draft the FP&A decision tool framework. The finance job description and the Bill.com go-ahead were not covered; the next call falls on Christmas Day.",
+  "updatedAt": "2026-12-18T16:53:31Z",
   "userEdited": false
  },
  "community-rec": {
@@ -95,7 +95,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "The Dec 15 in-person meeting held prices, set summer registration for Jan 3–4 with 10% sibling and early-bird discounts, and agreed to invite Academy players into winter Rec. Its second session leaned toward leaving PlayMetrics for Byga after this playing year. You moved the Indeed setup, the NYU coach outreach and summer registration prep to Fri Dec 18.",
-  "updatedAt": "2026-12-18T10:53:13Z",
+  "updatedAt": "2026-12-18T16:53:31Z",
   "userEdited": false
  },
  "finance-weekly": {
@@ -145,8 +145,8 @@
   "recurringEventId": "6nc6i1n4kcjaak7pfr2nv8f5r5",
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "The Dec 17 workflow session mapped Noemi's weekly finance cycle and backlogs and agreed to move card expenses and reimbursements to Bill.com from January, pending Andy and Paul. Monday's Finance Weekly agenda is in the notes doc and the email draft waits for you; the Bill.com demo is Wed Dec 23.",
-  "updatedAt": "2026-12-18T10:53:13Z",
+  "summary": "The Dec 17 workflow session mapped Noemi's weekly finance cycle and agreed to move card expenses and reimbursements to Bill.com from January, pending Andy and Paul. Monday's agenda is in the notes doc and its email draft waits for you; on Dec 18 Andy and Paul set the audit closeout call from Jan 4, when Nirmala is available.",
+  "updatedAt": "2026-12-18T16:53:31Z",
   "userEdited": false
  },
  "kyle-1on1": {
@@ -197,8 +197,8 @@
   "recurringEventId": "dl8u6u3aa631dog9ncdpbfkrbk",
   "running": "",
   "runningUpdatedAt": null,
-  "summary": "The Dec 15 in-person 1:1 left no notes beyond the agenda, which added credit cards and January dates: Sun Jan 3 and a Jan 8–9 leadership session with tryout planning. Monday's agenda is in the notes doc and the email draft waits for you; per diem procedures are due Jan 5.",
-  "updatedAt": "2026-12-18T10:53:13Z",
+  "summary": "The Dec 15 in-person 1:1 left no notes beyond the agenda, which added credit cards and January dates: Sun Jan 3 and a Jan 8–9 leadership session with tryout planning. Monday's agenda is in the notes doc and the email draft waits for you; Andy is to agree the new-year timetable with you and Kyle before the break.",
+  "updatedAt": "2026-12-18T16:53:31Z",
   "userEdited": false
  },
  "kyle-andy-weekly": {
@@ -234,7 +234,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "Nothing is on your calendar for this series. The registrations report, your Roster Rightsize input and the GA Winter Showcase overrun explanation for Andy are all ticked done.",
-  "updatedAt": "2026-12-18T10:53:13Z",
+  "updatedAt": "2026-12-18T16:53:31Z",
   "userEdited": false
  },
  "ops-weekly": {
@@ -286,7 +286,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "The in-person Ops Team meeting on Tue Dec 15 left no notes yet, so permits, winter fixes and showcase deposits stand as they were on Dec 9. Next Ops call is Wed Dec 23, the last before the recess; Leanne has declined it.",
-  "updatedAt": "2026-12-18T10:53:13Z",
+  "updatedAt": "2026-12-18T16:53:31Z",
   "userEdited": false
  },
  "soccer-for-all": {
@@ -318,7 +318,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "The 11/18 committee meeting came off your calendar and no new date is set. The 11/19 SFA review agreed to count scholarships per program line; Nirmala is finalizing the SFA number with Simon for Morgan; Mal is adding about 60 missing names to her sheet and asking PlayMetrics how to report discounts. The Academy's 67 players include scholarship players, which skews the rate analysis.",
-  "updatedAt": "2026-12-18T10:53:13Z",
+  "updatedAt": "2026-12-18T16:53:31Z",
   "userEdited": false
  },
  "vendors": {
@@ -354,7 +354,7 @@
   "running": "",
   "runningUpdatedAt": null,
   "summary": "Adidas held its first monthly call on Fri Dec 11; no notes from it have come in. The Dec 15 programs meeting leaned toward Byga replacing PlayMetrics after this playing year, with demos Jan 5 and 6. The Soccer Post promo caps are still open.",
-  "updatedAt": "2026-12-18T10:53:13Z",
+  "updatedAt": "2026-12-18T16:53:31Z",
   "userEdited": false
  }
 }

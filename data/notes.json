@@ -1804,28 +1804,27 @@
   "cats": [
    "finance"
   ],
-  "date": "2026-12-11",
+  "date": "2026-12-18",
   "decisions": [
-   "Bank of America in three steps: short-term access, a medium-term plan, then a new bank.",
-   "Audit closeout meeting targeted for early January, after the 990s are drafted.",
-   "GA tournament player fees rise to cover coach travel; tournament travel needs a deposit."
+   "Audit closeout call from Jan 4, the earlier the better.",
+   "Build a high-level FP&A scenario tool before KP builds it out with help.",
+   "Look for an alternative to Bank of America in the medium to long term."
   ],
   "fileId": "14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc",
   "keyPoints": [
-   "Today's agenda: dates for the tax returns and audit closeout call, then the 1099 and W9 filing plan.",
-   "Also on today's agenda: healthcare next steps, Bank of America, and Nirmala's cash projection timeline.",
-   "Bank of America: Kristen uses Paul's login for now, Noemi gets signer access; you and Paul sort medium term.",
-   "Audit: Andy reviews the 990; you schedule the January closeout with the auditors and the audit committee.",
-   "Near-term cash: SFA players not paying, hotel refunds from MLS Next Fest and GA, a cash projection."
+   "Audit closeout call: from Jan 4, the earlier the better; filings go on a calendar-year basis.",
+   "W2s and 1099s are due Feb 1; you check with Kristen and Paychex what Paychex provides.",
+   "Health premium deductions: staff are told once the start date is confirmed.",
+   "Finance needs an FP&A tool to model program profitability: Academy, rec, classes and camps.",
+   "The Dec 18 recap, decisions and action items are now filled in from the Gemini notes."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-18T01:11:34.451Z",
+  "modified": "2026-12-18T16:49:33.327Z",
   "openQuestions": [
    "How will invoices be checked against contract terms in future?",
-   "What are the best dates for the tax returns and audit closeout call?",
    "What is the plan for the 1099 and W9 filings?"
   ],
-  "summary": "The shared notes doc for the Andy and Paul calls. You rewrote today's agenda: tax return and audit closeout dates, the 1099 and W9 plan, healthcare next steps, Bank of America and the cash projection.",
+  "summary": "The shared notes doc for the Andy and Paul calls. Today's typed notes set the audit closeout from Jan 4 and the W2 and 1099 deadline of Feb 1, and asked for an FP&A decision tool.",
   "title": "Finance Catch Up - Andy + Paul Weekly (running notes)",
   "url": "https://docs.google.com/document/d/14qxsRgjKhFl45l591pTIouKlNLi2WUKzN7VMYf8R9sc/edit"
  },
@@ -2483,7 +2482,7 @@
    "From Nov 30: the club is looking at a $550–600k deficit; the finance hire is likely January."
   ],
   "kind": "Running 1:1 notes",
-  "modified": "2026-12-15T17:56:12.029Z",
+  "modified": "2026-12-18T10:50:32.611Z",
   "openQuestions": [
    "Who owns the Adidas promo re-negotiation with Joe while Kyle is away?",
    "Which roles need replacing, and with whom?",
@@ -2585,7 +2584,7 @@
    "Paychex can't do the 1099s; the accounting firm can, at extra cost and time."
   ],
   "kind": "Running meeting notes",
-  "modified": "2026-12-14T20:50:13.488Z",
+  "modified": "2026-12-18T10:50:31.812Z",
   "openQuestions": [
    "What ordering system should Soccer Post purchases go through?",
    "When do accounts need topping up from reserves before the fiscal year ends?",

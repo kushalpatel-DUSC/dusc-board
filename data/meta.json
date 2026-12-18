@@ -60,62 +60,60 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-18T10:53:13Z",
+  "at": "2026-12-18T16:53:31Z",
   "date": "2026-12-18",
   "items": [
    {
-    "cardId": "finance-jd-finalize-dec18",
-    "mins": 45,
-    "start": "09:00",
-    "why": "Due at the 10:00 call with Andy and Paul"
-   },
-   {
     "cardId": "schneps-eblast-content",
     "mins": 30,
-    "start": "11:00",
+    "start": "13:00",
     "why": "Urgent and overdue since Wednesday"
    },
    {
-    "cardId": "call-nirmala-after-workflow-session",
-    "mins": 15,
-    "start": "11:30",
-    "why": "Promised to Nirmala by Friday"
+    "cardId": "finance-jd-finalize-dec18",
+    "mins": 45,
+    "start": "13:45",
+    "why": "Due today; interviews start early January"
    },
    {
     "cardId": "c-mxpc2ws2-35piz",
     "mins": 30,
-    "start": "13:15",
+    "start": "14:45",
     "why": "Due today"
    },
    {
-    "cardId": "cal-camps-summer-summer-camp-registration-opens",
-    "mins": 60,
-    "start": "14:00",
-    "why": "Registration opens Jan 4; prep due today"
-   },
-   {
-    "cardId": "indeed-teamwork-camp-coach-posting",
-    "mins": 30,
-    "start": "15:15",
-    "why": "Camp coach job can't post until accounts exist"
+    "cardId": "call-nirmala-after-workflow-session",
+    "mins": 15,
+    "start": "15:30",
+    "why": "Promised to Nirmala by Friday"
    },
    {
     "cardId": "nyu-coaches-summer-camp-assistants",
     "mins": 15,
-    "start": "15:45",
+    "start": "16:00",
     "why": "Due today; one short email to two coaches"
    }
   ],
   "later": [
    {
-    "cardId": "finance-streamlining-plan",
+    "cardId": "cal-camps-summer-summer-camp-registration-opens",
     "date": "2026-12-21",
-    "why": "Write up after today's call with Andy and Paul"
+    "why": "Before Tuesday's Rec/Class/Camp call; opens Jan 4"
+   },
+   {
+    "cardId": "indeed-teamwork-camp-coach-posting",
+    "date": "2026-12-21",
+    "why": "Camp coach posting comes up Tuesday"
+   },
+   {
+    "cardId": "staff-handbook-2027",
+    "date": "2026-12-21",
+    "why": "On Monday's agenda with Kyle"
    },
    {
     "cardId": "cole-website-tryout-updates",
-    "date": "2026-12-21",
-    "why": "Follow up with Cole on the new request list"
+    "date": "2026-12-22",
+    "why": "Follow up with Cole on the request list"
    },
    {
     "cardId": "reimbursement-policies-system",
@@ -123,12 +121,22 @@
     "why": "Before the Bill.com demo on Wed Dec 23"
    },
    {
-    "cardId": "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window",
+    "cardId": "finance-streamlining-plan",
     "date": "2026-12-22",
-    "why": "Ready before Dec 23 Ops call; window opens Dec 30"
+    "why": "Send to Andy and Paul before the break"
+   },
+   {
+    "cardId": "cal-general-nyc-parks-spring-summer-2027-new-permit-application-window",
+    "date": "2026-12-23",
+    "why": "Before the 1:30 Ops call; window opens Dec 30"
+   },
+   {
+    "cardId": "bill-pay-software-demo",
+    "date": "2026-12-23",
+    "why": "The Bill.com demo is at 2:00"
    }
   ],
-  "summary": "Friday turns on the 10:00 call with Andy and Paul and the noon Fundraising Committee. Finish the finance job description before 10:00; the afternoon clears the offer letter, summer camp registration and the coach posting, all due today."
+  "summary": "The afternoon after the noon Fundraising Committee is for what was due today: the Schneps eblast, the finance job description and the offer letter. Summer registration prep and the Indeed setup move to Monday, before Tuesday's Rec/Class/Camp call."
  },
  "inbox": {
   "added": 0,
@@ -231,27 +239,27 @@
   "updatedAt": "2026-11-25T02:00:00Z"
  },
  "sync": {
-  "actionsAdded": 5,
+  "actionsAdded": 0,
   "brief": [
    {
     "label": "Today",
-    "text": "Finish the finance job description before the 10:00 call with Andy and Paul, where it is due."
-   },
-   {
-    "label": "Today",
-    "text": "Ask Andy and Paul at 10:00 to approve moving card expenses and reimbursements to Bill.com from January."
-   },
-   {
-    "label": "Stuck",
     "text": "Send Schneps Media the billing details and eblast content; the urgent card has been overdue since Wednesday."
    },
    {
     "label": "Today",
-    "text": "Get summer camp registration ready to open Jan 4: prices, discounts and the registration page are due today."
+    "text": "Finish the finance job description today; it did not come up at the 10:00 call with Andy and Paul."
+   },
+   {
+    "label": "Mon 12/21",
+    "text": "Get summer camp registration ready before Tuesday's Rec/Class/Camp call: prices, discounts and the page must be live for Jan 4."
    },
    {
     "label": "Mon 12/21",
     "text": "Check and send the agenda drafts for Monday's Finance Weekly with Nirmala and your 1:1 with Kyle."
+   },
+   {
+    "label": "Wed 12/23",
+    "text": "Get Andy and Paul's go-ahead for Bill.com from January before Wednesday's 2:00 demo with Nirmala."
    }
   ],
   "cardsAdded": 0,
@@ -259,7 +267,7 @@
   "deadlines": [
    {
     "date": "2026-12-18",
-    "label": "Finance job description finalized for the 10:00 call with Andy and Paul; also ask their go-ahead on Bill.com from January",
+    "label": "Finance job description finalized (not covered at the 10:00 call with Andy and Paul)",
     "who": "KP"
    },
    {
@@ -308,6 +316,11 @@
     "who": "KP, Nirmala"
    },
    {
+    "date": "2026-12-24",
+    "label": "New-year timetable agreed with Kyle and KP before the holiday break",
+    "who": "Andy"
+   },
+   {
     "date": "2026-12-25",
     "label": "Weekly Finance Call with Andy and Paul still on the calendar for Christmas Day (2:00)",
     "who": "KP, Andy, Paul"
@@ -343,6 +356,11 @@
     "who": "Media team"
    },
    {
+    "date": "2027-01-04",
+    "label": "Audit closeout call, from Jan 4 (the earlier the better)",
+    "who": "KP, Andy, Paul, Nirmala"
+   },
+   {
     "date": "2027-01-05",
     "label": "Per diem reimbursement procedures written with Kyle",
     "who": "KP, Kyle"
@@ -366,6 +384,11 @@
     "date": "2027-01-08",
     "label": "Cash estimate showing when reserves run down (first week of January)",
     "who": "KP, Nirmala"
+   },
+   {
+    "date": "2027-01-08",
+    "label": "Finance workload review and cover plan, first week of January",
+    "who": "KP"
    },
    {
     "date": "2027-01-09",
@@ -406,6 +429,11 @@
     "date": "2027-01-30",
     "label": "NYC Parks new permit application window closes",
     "who": "KP, Ops"
+   },
+   {
+    "date": "2027-02-01",
+    "label": "W2s and 1099s due; confirm what Paychex files",
+    "who": "KP, Paul"
    },
    {
     "date": "2027-02-06",
@@ -458,27 +486,27 @@
     "who": "Oumou, Cristian"
    }
   ],
-  "headline": "Today's 10:00 call with Andy and Paul expects the final finance job description and their go-ahead on Bill.com; your doc agenda adds audit closeout dates and the 1099 plan.",
-  "lastRun": "2026-12-18T10:53:13Z",
-  "lastRunStatus": "ok — 2 Drive docs changed: you rewrote today's agenda in the Andy+Paul notes doc (no new to-dos), and the new website request list for Cole got a digest with 5 unowned to-dos. Monday's Finance Weekly and Kyle 1:1 agendas are in their notes docs; both email drafts wait for you, unsent. Calendar sheet unchanged; no recap due.",
-  "meetingsRefreshed": 14,
-  "notesScanned": 71,
+  "headline": "Andy and Paul set the audit closeout call from Jan 4 and asked you to draft an FP&A decision tool; the job description and the Bill.com go-ahead still need closing before the holidays.",
+  "lastRun": "2026-12-18T16:53:31Z",
+  "lastRunStatus": "ok — 1 Drive doc changed: your typed notes from today's Andy+Paul call, all already covered by the inbox sweep's cards and to-dos. The recap, decisions and action items for that call are now in its notes doc. Calendar sheet unchanged; no day-before agenda due.",
+  "meetingsRefreshed": 13,
+  "notesScanned": 72,
   "themes": [
    {
     "name": "Deficit and cash",
-    "text": "The board saw the $596,000 forecast deficit on Dec 8; the Dec 15 meeting heard reserves will cover it. You and Nirmala owe a cash estimate in early January."
+    "text": "Andy wants an FP&A tool to judge program profitability against the projected deficit of about $600,000; you draft the framework. If the cash projection isn't ready in January, you build it."
    },
    {
     "name": "Audit and bank",
-    "text": "Audit closeout targets early January; today's agenda asks for dates for the tax returns and closeout call. Bank of America goes in three steps; you and Paul own the medium-term plan."
+    "text": "The audit closeout call goes from Jan 4 and W2s and 1099s are due Feb 1. Kristen gets her own Bank of America access; then the club moves banks."
    },
    {
     "name": "Finance systems and staffing",
-    "text": "Bill.com for cards and reimbursements from January needs Andy and Paul's go-ahead; demo Dec 23. The job description is due today; you owe the streamlining plan, coach expense review and per diem policy."
+    "text": "Bill.com for cards and reimbursements from January still needs Andy and Paul's go-ahead; demo Dec 23. The job description is due today; interviews start early January."
    },
    {
     "name": "Community programs",
-    "text": "Dec 15 held prices and set summer registration for Jan 4 with 10% sibling and early-bird discounts. Summer registration prep, the Indeed setup and the NYU coach outreach are all due today."
+    "text": "Summer registration opens Jan 4 with 10% sibling and early-bird discounts; its prep, the Indeed setup and the NYU coach outreach were due today. Winter Rec starts Jan 9/10."
    },
    {
     "name": "Fields and permits",
