@@ -60,53 +60,49 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-18T20:55:00Z",
-  "date": "2026-12-21",
+  "at": "2026-12-19T10:49:21Z",
+  "date": "2026-12-19",
   "items": [
    {
     "cardId": "schneps-eblast-content",
     "mins": 30,
-    "start": "09:00",
+    "start": "10:00",
     "why": "Urgent and overdue since Wednesday"
    },
    {
-    "cardId": "call-nirmala-after-workflow-session",
-    "mins": 15,
-    "start": "09:30",
-    "why": "Reach her before the 1:30 finance hour"
-   },
-   {
     "cardId": "finance-jd-finalize-dec18",
-    "mins": 45,
-    "start": "10:00",
-    "why": "Finance role cover is on the 1:30 agenda"
-   },
-   {
-    "cardId": "c-mxpc2ws2-35piz",
-    "mins": 30,
-    "start": "11:00",
-    "why": "Overdue since Friday"
+    "mins": 60,
+    "start": "10:45",
+    "why": "Interviews start the first week of January"
    },
    {
     "cardId": "cal-camps-summer-summer-camp-registration-opens",
     "mins": 60,
-    "start": "11:45",
+    "start": "13:00",
     "why": "Needed for Tuesday's 10:00 camp call"
+   }
+  ],
+  "later": [
+   {
+    "cardId": "call-nirmala-after-workflow-session",
+    "date": "2026-12-21",
+    "why": "Reach her before Monday's 1:30 finance hour"
+   },
+   {
+    "cardId": "c-mxpc2ws2-35piz",
+    "date": "2026-12-21",
+    "why": "Overdue since Friday; a short send"
    },
    {
     "cardId": "indeed-teamwork-camp-coach-posting",
-    "mins": 30,
-    "start": "15:00",
+    "date": "2026-12-21",
     "why": "Camp coach posting comes up Tuesday"
    },
    {
     "cardId": "nyu-coaches-summer-camp-assistants",
-    "mins": 15,
-    "start": "15:45",
+    "date": "2026-12-21",
     "why": "One short email before Tuesday's camp call"
-   }
-  ],
-  "later": [
+   },
    {
     "cardId": "finance-streamlining-plan",
     "date": "2026-12-22",
@@ -128,7 +124,7 @@
     "why": "The Bill.com demo is at 2:00"
    }
   ],
-  "summary": "Monday turns on the 1:30 finance hour with Nirmala and the 2:00 Kyle 1:1. Clear the Schneps eblast, the finance job description and the offer letter by lunch, and summer registration prep before Tuesday's camp call."
+  "summary": "Nothing is on the calendar today. If you work, send the overdue Schneps eblast content and finish the finance job description; summer registration prep is needed before Tuesday's 10:00 camp call."
  },
  "inbox": {
   "added": 0,
@@ -238,16 +234,16 @@
     "text": "Send Schneps Media the billing details and eblast content; the urgent card has been overdue since Wednesday."
    },
    {
-    "label": "Today",
-    "text": "Finish the finance job description so interviews can start the first week of January."
+    "label": "Mon 12/21",
+    "text": "Finish the finance job description, overdue since Friday, so interviews can start the first week of January."
    },
    {
     "label": "Mon 12/21",
     "text": "Check and send the agenda drafts for Monday's Finance Weekly with Nirmala and your 1:1 with Kyle."
    },
    {
-    "label": "Mon 12/21",
-    "text": "Get summer camp registration ready before Tuesday's Rec/Class/Camp call: prices, discounts and the page must be live for Jan 4."
+    "label": "Tue 12/22",
+    "text": "Get summer camp registration ready before Tuesday's 10:00 camp call: prices, discounts and the page must be live for Jan 4."
    },
    {
     "label": "Wed 12/23",
@@ -257,46 +253,6 @@
   "cardsAdded": 0,
   "cardsCompleted": 0,
   "deadlines": [
-   {
-    "date": "2026-12-18",
-    "label": "Finance job description finalized (not covered at the 10:00 call with Andy and Paul)",
-    "who": "KP"
-   },
-   {
-    "date": "2026-12-18",
-    "label": "Summer camp registration ready to open: prices, discounts, registration page",
-    "who": "KP"
-   },
-   {
-    "date": "2026-12-18",
-    "label": "Indeed and Teamwork Online accounts set up for the camp coach posting",
-    "who": "KP"
-   },
-   {
-    "date": "2026-12-18",
-    "label": "NYU coaches contacted about summer camp assistant coaches",
-    "who": "KP"
-   },
-   {
-    "date": "2026-12-18",
-    "label": "Send the offer letter (your card)",
-    "who": "KP"
-   },
-   {
-    "date": "2026-12-18",
-    "label": "Academy fall season ends; outdoor training under the HRPT permit stops",
-    "who": "Leanne"
-   },
-   {
-    "date": "2026-12-18",
-    "label": "Academy coaches to email their teams the winter Rec link with the Academy discount",
-    "who": "TBD"
-   },
-   {
-    "date": "2026-12-18",
-    "label": "Call or text Nirmala about the items left from Thursday's workflow session",
-    "who": "KP"
-   },
    {
     "date": "2026-12-23",
     "label": "Bill.com demo (2:00) with Nirmala",
@@ -478,9 +434,9 @@
     "who": "Oumou, Cristian"
    }
   ],
-  "headline": "Andy and Paul set the audit closeout call from Jan 4 and asked you to draft an FP&A decision tool; the job description and the Bill.com go-ahead still need closing before the holidays.",
-  "lastRun": "2026-12-18T20:55:00Z",
-  "lastRunStatus": "ok — no Drive doc changed since the midday run and the calendar sheet is unchanged; no day-before agenda or recap was due. Added the Jan 1 call with Andy and Paul; Monday's day plan is written.",
+  "headline": "Last week before the holidays: close the finance job description, the overdue Schneps eblast and the Bill.com go-ahead before Wednesday's demo; the audit closeout call is set from Jan 4.",
+  "lastRun": "2026-12-19T10:49:21Z",
+  "lastRunStatus": "ok — no Drive doc changed since yesterday afternoon's run and the calendar sheet is unchanged; no day-before agenda (Tuesday's are due Monday) or recap was due. Saturday's day plan is written.",
   "meetingsRefreshed": 13,
   "notesScanned": 72,
   "themes": [
@@ -494,11 +450,11 @@
    },
    {
     "name": "Finance systems and staffing",
-    "text": "Bill.com for cards and reimbursements from January still needs Andy and Paul's go-ahead; demo Dec 23. The job description is due today; interviews start early January."
+    "text": "Bill.com for cards and reimbursements from January still needs Andy and Paul's go-ahead; demo Wed Dec 23. The job description, due Friday, is still open; interviews start early January."
    },
    {
     "name": "Community programs",
-    "text": "Summer registration opens Jan 4 with 10% sibling and early-bird discounts; its prep, the Indeed setup and the NYU coach outreach were due today. Winter Rec starts Jan 9/10."
+    "text": "Summer registration opens Jan 4 with 10% sibling and early-bird discounts; its prep, the Indeed setup and the NYU coach outreach, due Friday, are still open. Winter Rec starts Jan 9/10."
    },
    {
     "name": "Fields and permits",
