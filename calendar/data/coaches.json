@@ -511,6 +511,26 @@
    "order": 50
   },
   {
+   "id": "1216",
+   "section": "Academy",
+   "group": "MLS NEXT (U13-U19 HG)",
+   "title": "Home vs NEFC (MLS NEXT HG)",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "tentative": false,
+   "order": 51
+  },
+  {
+   "id": "1217",
+   "section": "Academy",
+   "group": "MLS NEXT (U13-U19 HG)",
+   "title": "Away at The Island FC East (MLS NEXT HG)",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "tentative": false,
+   "order": 52
+  },
+  {
    "id": "1072",
    "section": "General",
    "group": "",
@@ -518,7 +538,7 @@
    "start": "2027-03-03",
    "end": "2027-03-03",
    "tentative": false,
-   "order": 51
+   "order": 53
   },
   {
    "id": "1073",
@@ -528,7 +548,27 @@
    "start": "2027-03-04",
    "end": "2027-03-04",
    "tentative": false,
-   "order": 52
+   "order": 54
+  },
+  {
+   "id": "1218",
+   "section": "Academy",
+   "group": "MLS NEXT (U13-U19 HG)",
+   "title": "Away at Ironbound Soccer Club (MLS NEXT HG)",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "tentative": false,
+   "order": 55
+  },
+  {
+   "id": "1229",
+   "section": "Academy",
+   "group": "Girls Academy (GA U13-U19)",
+   "title": "Home vs Seacoast United (Girls Academy)",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "tentative": false,
+   "order": 56
   },
   {
    "id": "1074",
@@ -538,7 +578,17 @@
    "start": "2027-03-06",
    "end": "2027-05-22",
    "tentative": false,
-   "order": 53
+   "order": 57
+  },
+  {
+   "id": "1230",
+   "section": "Academy",
+   "group": "Girls Academy (GA U13-U19)",
+   "title": "Home vs NEFC Navy (Girls Academy)",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "tentative": false,
+   "order": 58
   },
   {
    "id": "1075",
@@ -548,7 +598,7 @@
    "start": "2027-03-07",
    "end": "2027-05-09",
    "tentative": false,
-   "order": 54
+   "order": 59
   },
   {
    "id": "1076",
@@ -558,7 +608,7 @@
    "start": "2027-03-09",
    "end": "2027-03-09",
    "tentative": false,
-   "order": 55
+   "order": 60
   },
   {
    "id": "1077",
@@ -568,7 +618,7 @@
    "start": "2027-03-09",
    "end": "2027-03-09",
    "tentative": true,
-   "order": 56
+   "order": 61
   },
   {
    "id": "1078",
@@ -578,7 +628,17 @@
    "start": "2027-03-14",
    "end": "2027-03-14",
    "tentative": false,
-   "order": 57
+   "order": 62
+  },
+  {
+   "id": "1219",
+   "section": "Academy",
+   "group": "MLS NEXT (U13-U19 HG)",
+   "title": "Home vs FA Euro New York (MLS NEXT HG)",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "tentative": false,
+   "order": 63
   },
   {
    "id": "1080",
@@ -588,7 +648,7 @@
    "start": "2027-03-15",
    "end": "2027-03-19",
    "tentative": false,
-   "order": 58
+   "order": 64
   },
   {
    "id": "1081",
@@ -598,7 +658,37 @@
    "start": "2027-03-19",
    "end": "2027-03-19",
    "tentative": false,
-   "order": 59
+   "order": 65
+  },
+  {
+   "id": "1231",
+   "section": "Academy",
+   "group": "Girls Academy (GA U13-U19)",
+   "title": "Home vs RNY FC Youth (Girls Academy)",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "tentative": false,
+   "order": 66
+  },
+  {
+   "id": "1220",
+   "section": "Academy",
+   "group": "MLS NEXT (U13-U19 HG)",
+   "title": "Home vs Blau Weiss Gottschee (MLS NEXT HG)",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "tentative": false,
+   "order": 67
+  },
+  {
+   "id": "1232",
+   "section": "Academy",
+   "group": "Girls Academy (GA U13-U19)",
+   "title": "Home vs Syracuse Development Academy (Girls Academy)",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "tentative": false,
+   "order": 68
   },
   {
    "id": "1083",
@@ -608,7 +698,7 @@
    "start": "2027-03-22",
    "end": "2027-03-25",
    "tentative": true,
-   "order": 60
+   "order": 69
   },
   {
    "id": "1084",
@@ -618,7 +708,7 @@
    "start": "2027-03-22",
    "end": "2027-03-26",
    "tentative": false,
-   "order": 61
+   "order": 70
   },
   {
    "id": "1085",
@@ -628,7 +718,7 @@
    "start": "2027-03-25",
    "end": "2027-04-02",
    "tentative": false,
-   "order": 62
+   "order": 71
   },
   {
    "id": "1086",
@@ -638,7 +728,7 @@
    "start": "2027-03-26",
    "end": "2027-03-26",
    "tentative": false,
-   "order": 63
+   "order": 72
   },
   {
    "id": "1087",
@@ -648,7 +738,17 @@
    "start": "2027-03-26",
    "end": "2027-03-26",
    "tentative": true,
-   "order": 64
+   "order": 73
+  },
+  {
+   "id": "1221",
+   "section": "Academy",
+   "group": "MLS NEXT (U13-U19 HG)",
+   "title": "Away at The Island FC West (MLS NEXT HG)",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "tentative": false,
+   "order": 74
   },
   {
    "id": "1088",
@@ -658,7 +758,7 @@
    "start": "2027-03-28",
    "end": "2027-03-28",
    "tentative": false,
-   "order": 65
+   "order": 75
   },
   {
    "id": "1090",
@@ -668,7 +768,7 @@
    "start": "2027-04-01",
    "end": "2027-04-01",
    "tentative": false,
-   "order": 66
+   "order": 76
   },
   {
    "id": "1091",
@@ -678,7 +778,47 @@
    "start": "2027-04-01",
    "end": "2027-04-01",
    "tentative": false,
-   "order": 67
+   "order": 77
+  },
+  {
+   "id": "1222",
+   "section": "Academy",
+   "group": "MLS NEXT (U13-U19 HG)",
+   "title": "Home vs The Island FC East (MLS NEXT HG)",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "tentative": false,
+   "order": 78
+  },
+  {
+   "id": "1223",
+   "section": "Academy",
+   "group": "MLS NEXT (U13-U19 HG)",
+   "title": "Home vs Intercontinental Football Academy of New England (MLS NEXT HG)",
+   "start": "2027-04-10",
+   "end": "2027-04-10",
+   "tentative": false,
+   "order": 79
+  },
+  {
+   "id": "1224",
+   "section": "Academy",
+   "group": "MLS NEXT (U13/U14 HG)",
+   "title": "Home vs New York City FC (MLS NEXT HG)",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "tentative": false,
+   "order": 80
+  },
+  {
+   "id": "1233",
+   "section": "Academy",
+   "group": "Girls Academy (GA U13-U19)",
+   "title": "Home vs Island FC (Girls Academy)",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "tentative": false,
+   "order": 81
   },
   {
    "id": "1096",
@@ -688,7 +828,7 @@
    "start": "2027-04-21",
    "end": "2027-04-29",
    "tentative": false,
-   "order": 68
+   "order": 82
   },
   {
    "id": "1097",
@@ -698,7 +838,7 @@
    "start": "2027-04-22",
    "end": "2027-04-23",
    "tentative": true,
-   "order": 69
+   "order": 83
   },
   {
    "id": "1098",
@@ -708,7 +848,7 @@
    "start": "2027-04-22",
    "end": "2027-04-30",
    "tentative": false,
-   "order": 70
+   "order": 84
   },
   {
    "id": "1099",
@@ -718,7 +858,7 @@
    "start": "2027-04-22",
    "end": "2027-04-30",
    "tentative": false,
-   "order": 71
+   "order": 85
   },
   {
    "id": "1100",
@@ -728,7 +868,27 @@
    "start": "2027-04-23",
    "end": "2027-04-26",
    "tentative": false,
-   "order": 72
+   "order": 86
+  },
+  {
+   "id": "1225",
+   "section": "Academy",
+   "group": "MLS NEXT (U13-U19 HG)",
+   "title": "Away at Bayside FC (MLS NEXT HG)",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "tentative": false,
+   "order": 87
+  },
+  {
+   "id": "1234",
+   "section": "Academy",
+   "group": "Girls Academy (GA U13-U19)",
+   "title": "Home vs Cedar Stars Academy Bergen (Girls Academy)",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "tentative": false,
+   "order": 88
   },
   {
    "id": "1102",
@@ -738,7 +898,7 @@
    "start": "2027-04-26",
    "end": "2027-04-30",
    "tentative": true,
-   "order": 73
+   "order": 89
   },
   {
    "id": "1103",
@@ -748,7 +908,7 @@
    "start": "2027-04-26",
    "end": "2027-04-30",
    "tentative": true,
-   "order": 74
+   "order": 90
   },
   {
    "id": "1104",
@@ -758,7 +918,7 @@
    "start": "2027-04-29",
    "end": "2027-05-04",
    "tentative": false,
-   "order": 75
+   "order": 91
   },
   {
    "id": "1105",
@@ -768,7 +928,7 @@
    "start": "2027-04-30",
    "end": "2027-04-30",
    "tentative": false,
-   "order": 76
+   "order": 92
   },
   {
    "id": "1109",
@@ -778,7 +938,17 @@
    "start": "2027-04-30",
    "end": "2027-05-03",
    "tentative": false,
-   "order": 77
+   "order": 93
+  },
+  {
+   "id": "1226",
+   "section": "Academy",
+   "group": "MLS NEXT (U13/U14 HG)",
+   "title": "Home vs New England Revolution (MLS NEXT HG)",
+   "start": "2027-05-08",
+   "end": "2027-05-08",
+   "tentative": false,
+   "order": 94
   },
   {
    "id": "1110",
@@ -788,7 +958,37 @@
    "start": "2027-05-09",
    "end": "2027-05-09",
    "tentative": false,
-   "order": 78
+   "order": 95
+  },
+  {
+   "id": "1227",
+   "section": "Academy",
+   "group": "MLS NEXT (U13-U19 HG)",
+   "title": "Home vs Cedar Stars Academy Bergen (MLS NEXT HG)",
+   "start": "2027-05-15",
+   "end": "2027-05-15",
+   "tentative": false,
+   "order": 96
+  },
+  {
+   "id": "1228",
+   "section": "Academy",
+   "group": "MLS NEXT (U13-U19 HG)",
+   "title": "Home vs New York SC (MLS NEXT HG)",
+   "start": "2027-05-16",
+   "end": "2027-05-16",
+   "tentative": false,
+   "order": 97
+  },
+  {
+   "id": "1235",
+   "section": "Academy",
+   "group": "Girls Academy (GA U13-U19)",
+   "title": "Home vs The Football Academy NJ (Girls Academy)",
+   "start": "2027-05-16",
+   "end": "2027-05-16",
+   "tentative": false,
+   "order": 98
   },
   {
    "id": "1113",
@@ -798,7 +998,7 @@
    "start": "2027-05-17",
    "end": "2027-05-17",
    "tentative": false,
-   "order": 79
+   "order": 99
   },
   {
    "id": "1114",
@@ -808,7 +1008,7 @@
    "start": "2027-05-17",
    "end": "2027-05-17",
    "tentative": true,
-   "order": 80
+   "order": 100
   },
   {
    "id": "1115",
@@ -818,7 +1018,7 @@
    "start": "2027-05-22",
    "end": "2027-05-23",
    "tentative": false,
-   "order": 81
+   "order": 101
   },
   {
    "id": "1118",
@@ -828,7 +1028,7 @@
    "start": "2027-05-31",
    "end": "2027-05-31",
    "tentative": false,
-   "order": 82
+   "order": 102
   },
   {
    "id": "1119",
@@ -838,7 +1038,7 @@
    "start": "2027-05-31",
    "end": "2027-05-31",
    "tentative": false,
-   "order": 83
+   "order": 103
   },
   {
    "id": "1122",
@@ -848,7 +1048,7 @@
    "start": "2027-06-05",
    "end": "2027-06-13",
    "tentative": false,
-   "order": 84
+   "order": 104
   },
   {
    "id": "1123",
@@ -858,7 +1058,7 @@
    "start": "2027-06-07",
    "end": "2027-06-11",
    "tentative": false,
-   "order": 85
+   "order": 105
   },
   {
    "id": "1124",
@@ -868,7 +1068,7 @@
    "start": "2027-06-08",
    "end": "2027-06-08",
    "tentative": false,
-   "order": 86
+   "order": 106
   },
   {
    "id": "1125",
@@ -878,7 +1078,7 @@
    "start": "2027-06-08",
    "end": "2027-06-08",
    "tentative": true,
-   "order": 87
+   "order": 107
   },
   {
    "id": "1126",
@@ -888,7 +1088,7 @@
    "start": "2027-06-10",
    "end": "2027-06-10",
    "tentative": false,
-   "order": 88
+   "order": 108
   },
   {
    "id": "1127",
@@ -898,7 +1098,7 @@
    "start": "2027-06-10",
    "end": "2027-06-10",
    "tentative": true,
-   "order": 89
+   "order": 109
   },
   {
    "id": "1128",
@@ -908,7 +1108,7 @@
    "start": "2027-06-14",
    "end": "2027-06-18",
    "tentative": false,
-   "order": 90
+   "order": 110
   },
   {
    "id": "1130",
@@ -918,7 +1118,7 @@
    "start": "2027-06-15",
    "end": "2027-06-25",
    "tentative": false,
-   "order": 91
+   "order": 111
   },
   {
    "id": "1131",
@@ -928,7 +1128,7 @@
    "start": "2027-06-18",
    "end": "2027-06-18",
    "tentative": false,
-   "order": 92
+   "order": 112
   },
   {
    "id": "1132",
@@ -938,7 +1138,7 @@
    "start": "2027-06-20",
    "end": "2027-06-20",
    "tentative": false,
-   "order": 93
+   "order": 113
   },
   {
    "id": "1133",
@@ -948,7 +1148,7 @@
    "start": "2027-06-21",
    "end": "2027-06-25",
    "tentative": false,
-   "order": 94
+   "order": 114
   },
   {
    "id": "1134",
@@ -958,7 +1158,7 @@
    "start": "2027-06-28",
    "end": "2027-06-28",
    "tentative": false,
-   "order": 95
+   "order": 115
   },
   {
    "id": "1135",
@@ -968,7 +1168,7 @@
    "start": "2027-06-28",
    "end": "2027-07-02",
    "tentative": true,
-   "order": 96
+   "order": 116
   },
   {
    "id": "1137",
@@ -978,7 +1178,7 @@
    "start": "2027-07-05",
    "end": "2027-07-05",
    "tentative": false,
-   "order": 97
+   "order": 117
   },
   {
    "id": "1138",
@@ -988,7 +1188,7 @@
    "start": "2027-07-06",
    "end": "2027-07-09",
    "tentative": true,
-   "order": 98
+   "order": 118
   },
   {
    "id": "1139",
@@ -998,7 +1198,7 @@
    "start": "2027-07-12",
    "end": "2027-07-16",
    "tentative": true,
-   "order": 99
+   "order": 119
   },
   {
    "id": "1141",
@@ -1008,7 +1208,7 @@
    "start": "2027-07-19",
    "end": "2027-07-23",
    "tentative": true,
-   "order": 100
+   "order": 120
   },
   {
    "id": "1142",
@@ -1018,7 +1218,7 @@
    "start": "2027-07-26",
    "end": "2027-07-30",
    "tentative": true,
-   "order": 101
+   "order": 121
   },
   {
    "id": "1143",
@@ -1028,7 +1228,7 @@
    "start": "2027-07-31",
    "end": "2027-07-31",
    "tentative": false,
-   "order": 102
+   "order": 122
   },
   {
    "id": "1145",
@@ -1038,7 +1238,7 @@
    "start": "2027-08-02",
    "end": "2027-08-06",
    "tentative": true,
-   "order": 103
+   "order": 123
   },
   {
    "id": "1146",
@@ -1048,7 +1248,7 @@
    "start": "2027-08-09",
    "end": "2027-08-09",
    "tentative": false,
-   "order": 104
+   "order": 124
   },
   {
    "id": "1147",
@@ -1058,7 +1258,7 @@
    "start": "2027-08-09",
    "end": "2027-08-13",
    "tentative": true,
-   "order": 105
+   "order": 125
   },
   {
    "id": "1149",
@@ -1068,7 +1268,7 @@
    "start": "2027-08-16",
    "end": "2027-08-20",
    "tentative": true,
-   "order": 106
+   "order": 126
   },
   {
    "id": "1150",
@@ -1078,7 +1278,7 @@
    "start": "2027-08-23",
    "end": "2027-08-27",
    "tentative": true,
-   "order": 107
+   "order": 127
   },
   {
    "id": "1151",
@@ -1088,7 +1288,7 @@
    "start": "2027-08-30",
    "end": "2027-09-03",
    "tentative": true,
-   "order": 108
+   "order": 128
   },
   {
    "id": "1154",
@@ -1098,11 +1298,11 @@
    "start": "2027-09-06",
    "end": "2027-09-06",
    "tentative": false,
-   "order": 109
+   "order": 129
   }
  ],
  "meta": {
-  "total": 110,
-  "updatedAt": "2026-12-14T03:06:11Z"
+  "total": 130,
+  "updatedAt": "2026-12-19T19:46:21Z"
  }
 }
