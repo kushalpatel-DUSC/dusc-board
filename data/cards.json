@@ -776,6 +776,31 @@
   "waitingOn": null,
   "waitingSince": null
  },
+ "bryan-media-website-talks": {
+  "cats": [
+   "ops"
+  ],
+  "createdAt": "2026-12-19T16:40:00Z",
+  "doneAt": null,
+  "due": null,
+  "id": "bryan-media-website-talks",
+  "note": "Kyle said yes to your offer: the current setup takes too much staff time; he's unsure Bryan can cover it long term.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": "Media team",
+  "raised": "2026-12-19",
+  "source": "Email: inspiresport London Opportunity",
+  "sourceKind": "email",
+  "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1884954561551519406",
+  "status": "todo",
+  "title": "Start negotiating with Bryan on taking on more of the social media, marketing and website work",
+  "updatedAt": "2026-12-19T16:40:00Z",
+  "userEdited": false,
+  "waitingOn": null,
+  "waitingSince": null
+ },
  "budget-model-field-units": {
   "area": "Finance",
   "cats": [
@@ -2761,6 +2786,31 @@
   "title": "Put together the full winter indoor space budget over the break: every contract, hours and cost",
   "updatedAt": "2026-12-06T18:17:11.173Z",
   "userEdited": true,
+  "waitingOn": null,
+  "waitingSince": null
+ },
+ "inspiresport-london-trip-commit": {
+  "cats": [
+   "academy"
+  ],
+  "createdAt": "2026-12-19T16:40:00Z",
+  "doneAt": null,
+  "due": "2026-12-27",
+  "id": "inspiresport-london-trip-commit",
+  "note": "Kyle doesn't expect to go and told Steven you may; Steven needs a firm commitment before his Dec 28 airline deadline.",
+  "owner": "KP",
+  "pinned": false,
+  "pinnedAt": null,
+  "priority": null,
+  "project": null,
+  "raised": "2026-12-19",
+  "source": "Email: inspiresport London Opportunity",
+  "sourceKind": "email",
+  "sourceUrl": "https://mail.google.com/mail/?authuser=kushal.patel@dusc.net#all/thread-f:1884954561551519406",
+  "status": "todo",
+  "title": "Confirm to Steven Macdonald (inspiresport) whether you can take DUSC's spot on the London IV trip, Feb 26 to Mar 4",
+  "updatedAt": "2026-12-19T16:40:00Z",
+  "userEdited": false,
   "waitingOn": null,
   "waitingSince": null
  },
