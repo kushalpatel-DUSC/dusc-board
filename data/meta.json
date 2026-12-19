@@ -60,25 +60,25 @@
   "updatedAt": "2026-11-28T01:29:43Z"
  },
  "dayplan": {
-  "at": "2026-12-19T10:49:21Z",
+  "at": "2026-12-19T16:52:00Z",
   "date": "2026-12-19",
   "items": [
    {
     "cardId": "schneps-eblast-content",
     "mins": 30,
-    "start": "10:00",
+    "start": "12:15",
     "why": "Urgent and overdue since Wednesday"
    },
    {
     "cardId": "finance-jd-finalize-dec18",
     "mins": 60,
-    "start": "10:45",
+    "start": "13:00",
     "why": "Interviews start the first week of January"
    },
    {
     "cardId": "cal-camps-summer-summer-camp-registration-opens",
     "mins": 60,
-    "start": "13:00",
+    "start": "14:15",
     "why": "Needed for Tuesday's 10:00 camp call"
    }
   ],
@@ -104,6 +104,11 @@
     "why": "One short email before Tuesday's camp call"
    },
    {
+    "cardId": "inspiresport-london-trip-commit",
+    "date": "2026-12-22",
+    "why": "After Monday's Kyle 1:1; Steven needs it by Dec 27"
+   },
+   {
     "cardId": "finance-streamlining-plan",
     "date": "2026-12-22",
     "why": "Send to Andy and Paul before the Dec 25 call"
@@ -124,7 +129,7 @@
     "why": "The Bill.com demo is at 2:00"
    }
   ],
-  "summary": "Nothing is on the calendar today. If you work, send the overdue Schneps eblast content and finish the finance job description; summer registration prep is needed before Tuesday's 10:00 camp call."
+  "summary": "Nothing is on the calendar today. If you work this afternoon, send the overdue Schneps eblast content and finish the finance job description; summer registration prep is needed before Tuesday's 10:00 camp call."
  },
  "inbox": {
   "added": 0,
@@ -238,16 +243,16 @@
     "text": "Finish the finance job description, overdue since Friday, so interviews can start the first week of January."
    },
    {
-    "label": "Mon 12/21",
-    "text": "Check and send the agenda drafts for Monday's Finance Weekly with Nirmala and your 1:1 with Kyle."
-   },
-   {
     "label": "Tue 12/22",
     "text": "Get summer camp registration ready before Tuesday's 10:00 camp call: prices, discounts and the page must be live for Jan 4."
    },
    {
     "label": "Wed 12/23",
     "text": "Get Andy and Paul's go-ahead for Bill.com from January before Wednesday's 2:00 demo with Nirmala."
+   },
+   {
+    "label": "Sun 12/27",
+    "text": "Decide whether you take DUSC's spot on the London IV trip, Feb 26–Mar 4, and tell Steven at inspiresport by Dec 27."
    }
   ],
   "cardsAdded": 0,
@@ -267,6 +272,11 @@
     "date": "2026-12-25",
     "label": "Weekly Finance Call with Andy and Paul still on the calendar for Christmas Day (2:00)",
     "who": "KP, Andy, Paul"
+   },
+   {
+    "date": "2026-12-27",
+    "label": "Tell Steven at inspiresport whether you take DUSC's London IV trip spot (Feb 26–Mar 4)",
+    "who": "KP"
    },
    {
     "date": "2026-12-28",
@@ -435,8 +445,8 @@
    }
   ],
   "headline": "Last week before the holidays: close the finance job description, the overdue Schneps eblast and the Bill.com go-ahead before Wednesday's demo; the audit closeout call is set from Jan 4.",
-  "lastRun": "2026-12-19T10:49:21Z",
-  "lastRunStatus": "ok — no Drive doc changed since yesterday afternoon's run and the calendar sheet is unchanged; no day-before agenda (Tuesday's are due Monday) or recap was due. Saturday's day plan is written.",
+  "lastRun": "2026-12-19T16:52:00Z",
+  "lastRunStatus": "ok — no Drive doc changed since this morning's run and the calendar sheet is unchanged; Kyle 1:1 prep now carries this morning's London trip and media cards; no day-before agenda (Tuesday's are due Monday) or recap was due; today's plan moved to the afternoon.",
   "meetingsRefreshed": 13,
   "notesScanned": 72,
   "themes": [
@@ -461,8 +471,8 @@
     "text": "The Parks new-permit window opens Dec 30 and your application card is overdue. The St. Luke's roof rental draft still needs your review with Mal; HRPK's winter permit runs to Mar 31."
    },
    {
-    "name": "Website requests",
-    "text": "You briefed Cole at Thursday's call; one running list now holds every website change, from the Talent ID events to 28 broken links. Many rows wait on DUSC for dates, links or prices."
+    "name": "Website and media",
+    "text": "One running list for Cole now holds every website change; many rows wait on DUSC for dates, links or prices. Kyle backs talks with Bryan on taking more media and website work."
    }
   ],
   "waitingLong": []
